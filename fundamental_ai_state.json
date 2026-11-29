@@ -872,6 +872,74 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "demig33k/mina-shielded-pool": {
+      "analyzed_at_utc": "2026-11-29T06:09:08+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/DemiG33k/mina-shielded-pool",
+              "https://github.com/DemiG33k/mina-shielded-pool/commit/c994fd2d0531cefce5e37660f0d1a47b03c84135",
+              "https://github.com/DemiG33k/mina-shielded-pool/commit/55e6dd26b0996a7c2453601f1e6ae694e8d46a44",
+              "https://github.com/DemiG33k/mina-shielded-pool/commit/47bd08540c64656b2c9a6a6f1db3c216d2b1be03"
+            ],
+            "missing_evidence": "Independent usage statistics, third‑party integrations, or real‑world deployments.",
+            "rationale": "Only minimal GitHub activity (1 star, few commits) is shown; no external user metrics or deployments are verified.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/corda/corda",
+              "https://github.com/horizontalsystems/unstoppable-wallet-android",
+              "https://github.com/P20-ORG/P-20-Blockchain",
+              "https://github.com/ScopeLift/umbra-protocol",
+              "https://github.com/cardano-foundation/jormungandr"
+            ],
+            "missing_evidence": "Independent side‑by‑side analysis of features, security, and usability.",
+            "rationale": "Potential competitors are listed without any objective comparison or evaluation.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/DemiG33k/mina-shielded-pool#readme"
+            ],
+            "missing_evidence": "External performance/security audits or comparative benchmarks.",
+            "rationale": "Claims of ZK, AES‑256‑GCM, and stealth relayer lack third‑party benchmarks or audits.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/DemiG33k/mina-shielded-pool#readme"
+            ],
+            "missing_evidence": "Economic model, tokenomics, or market data supporting value capture.",
+            "rationale": "No evidence is provided on how the project captures token value or creates economic incentives.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/DemiG33k/mina-shielded-pool#readme"
+            ],
+            "missing_evidence": "Independent analysis of privacy gaps in Mina or comparable ecosystems.",
+            "rationale": "Repo asserts a privacy need but provides no external validation that the problem exists or is unmet.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "The Mina Shielded Pool repo claims a zero‑knowledge privacy pool with gasless relayer and client‑side encryption, but no independent evidence confirms the problem addressed, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "DemiG33k/mina-shielded-pool",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "dhruptel/ubc-2026-probability-oracle": {
       "analyzed_at_utc": "2026-11-20T22:59:53+00:00",
       "assessment": {
@@ -1358,6 +1426,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "elon00/minotaur-maze-router",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "elon00/panthera-stealth-zkp": {
+      "analyzed_at_utc": "2026-11-29T06:09:08+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/elon00/panthera-stealth-zkp#readme"
+            ],
+            "missing_evidence": "Verified production deployments, user adoption figures, or external endorsements confirming real‑world use.",
+            "rationale": "Repository shows code and tests only; no third‑party deployments, user metrics, or endorsements are documented.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/elon00/panthera-stealth-zkp#readme",
+              "https://github.com/corda/corda",
+              "https://github.com/horizontalsystems/unstoppable-wallet-android",
+              "https://github.com/P20-ORG/P-20-Blockchain",
+              "https://github.com/ScopeLift/umbra-protocol"
+            ],
+            "missing_evidence": "Objective side‑by‑side analysis (e.g., security, performance, usability) against established privacy protocols.",
+            "rationale": "Only a list of unrelated projects is given; no systematic comparison or metric is presented.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/elon00/panthera-stealth-zkp#readme"
+            ],
+            "missing_evidence": "External security audits, performance benchmarks, or peer‑reviewed validation of the claimed cryptographic techniques.",
+            "rationale": "ZKP and post‑quantum cryptography implementations are only asserted in code; no third‑party audit or benchmark is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/elon00/panthera-stealth-zkp#readme"
+            ],
+            "missing_evidence": "Independent tokenomics analysis, market data, or usage statistics demonstrating how value is captured.",
+            "rationale": "Token contract is present but no evidence of economic model, market activity, or value‑capture mechanisms is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/elon00/panthera-stealth-zkp#readme"
+            ],
+            "missing_evidence": "Independent market research or academic studies showing demand for this specific privacy solution.",
+            "rationale": "No external sources confirm a need for nocturnal transaction cloaking or that existing solutions are inadequate.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Repo claims a zero‑knowledge privacy protocol on Avalanche Fuji, but provides no independent evidence of a real problem, technical edge, competitor analysis, token economics, or genuine adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "elon00/panthera-stealth-zkp",
       "source_readme_available": true,
       "token_contract_verified": false
     },
