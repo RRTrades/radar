@@ -3,7 +3,7 @@
     "https://github.com/ethereum-optimism/optimism/issues/23551": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-10-21T12:02:00Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "crosschain-fragmentation",
       "source_url": "https://github.com/ethereum-optimism/optimism/issues/23551",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -12,7 +12,7 @@
     "https://github.com/ethereum-optimism/optimism/issues/24014": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-09T21:39:56Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "crosschain-fragmentation",
       "source_url": "https://github.com/ethereum-optimism/optimism/issues/24014",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -30,7 +30,7 @@
     "https://github.com/ethereum-optimism/optimism/issues/24336": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-22T00:56:49Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "crosschain-fragmentation",
       "source_url": "https://github.com/ethereum-optimism/optimism/issues/24336",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -39,7 +39,7 @@
     "https://github.com/ethereum-optimism/optimism/issues/24337": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-22T00:57:43Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "crosschain-fragmentation",
       "source_url": "https://github.com/ethereum-optimism/optimism/issues/24337",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -48,7 +48,7 @@
     "https://github.com/ethereum-optimism/optimism/issues/24397": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-24T12:39:36Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "crosschain-fragmentation",
       "source_url": "https://github.com/ethereum-optimism/optimism/issues/24397",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -66,11 +66,20 @@
     "https://github.com/ethereum/go-ethereum/issues/35625": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-09-01T08:40:26Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "onchain-risk",
       "source_url": "https://github.com/ethereum/go-ethereum/issues/35625",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
       "title": "v1.17.2: withdrawals-only payload state root matches recipient balance from three blocks earlier"
+    },
+    "https://github.com/ethereum/go-ethereum/issues/35783": {
+      "finding": "Open issue; unresolved systemic problem NOT established",
+      "issue_created_at": "2026-09-23T19:33:56Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "problem_id": "mev-execution",
+      "source_url": "https://github.com/ethereum/go-ethereum/issues/35783",
+      "status": "UNVERIFIED_PROBLEM_EVIDENCE",
+      "title": "frames-devnet-0 (EIP-8141): frame tx JSON-RPC drops frames/frameReceipts/payer, wrong receipt status, intermittent 'rlp: uint overflow'"
     },
     "https://github.com/ethereum/go-ethereum/issues/36173": {
       "finding": "Open issue; unresolved systemic problem NOT established",
@@ -111,7 +120,7 @@
     "https://github.com/ethereum/go-ethereum/issues/36185": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-20T15:27:00Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "mev-execution",
       "source_url": "https://github.com/ethereum/go-ethereum/issues/36185",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -120,7 +129,7 @@
     "https://github.com/ethereum/go-ethereum/issues/36188": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-20T17:01:55Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "mev-execution",
       "source_url": "https://github.com/ethereum/go-ethereum/issues/36188",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -129,7 +138,7 @@
     "https://github.com/ethereum/go-ethereum/issues/36193": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-21T12:31:29Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "mev-execution",
       "source_url": "https://github.com/ethereum/go-ethereum/issues/36193",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -138,7 +147,7 @@
     "https://github.com/ethereum/go-ethereum/issues/36254": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-11-28T06:32:40Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "mev-execution",
       "source_url": "https://github.com/ethereum/go-ethereum/issues/36254",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -147,7 +156,7 @@
     "https://github.com/smartcontractkit/chainlink/issues/24123": {
       "finding": "Open issue; unresolved systemic problem NOT established",
       "issue_created_at": "2026-10-31T21:10:50Z",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "problem_id": "oracle-integrity",
       "source_url": "https://github.com/smartcontractkit/chainlink/issues/24123",
       "status": "UNVERIFIED_PROBLEM_EVIDENCE",
@@ -187,7 +196,7 @@
           "url": "https://github.com/tempoxyz/mpp"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "crosschain-fragmentation": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -221,7 +230,7 @@
           "url": "https://github.com/anyswap/CrossChain-Bridge"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "mev-execution": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -255,7 +264,7 @@
           "url": "https://github.com/lawmaster10/howcryptoworksbook"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "onchain-risk": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -289,7 +298,7 @@
           "url": "https://github.com/nascentxyz/simple-security-toolkit"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "oracle-integrity": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -308,7 +317,7 @@
           "url": "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "privacy-compliance": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -342,7 +351,7 @@
           "url": "https://github.com/cardano-foundation/jormungandr"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "stablecoin-resilience": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -376,7 +385,7 @@
           "url": "https://github.com/LedgityLabs/LedgityYield"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     },
     "wallet-usability": {
       "competitors_status": "SUGGESTIONS_ONLY_NOT_COMPARATIVE_ASSESSMENT",
@@ -410,7 +419,7 @@
           "url": "https://github.com/dawnwallet/erc4337-wallet"
         }
       ],
-      "updated_at": "2026-11-29T06:08:18+00:00"
+      "updated_at": "2026-11-30T06:30:39+00:00"
     }
   },
   "project_research_queue": {
@@ -467,8 +476,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T06:29:55Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:33:10Z",
       "repository": "ATULPANDEYIITR/cryptography-blockchain-and-decentralized-technologies-learning-journey",
       "repository_url": "https://github.com/ATULPANDEYIITR/cryptography-blockchain-and-decentralized-technologies-learning-journey",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -554,6 +563,29 @@
         "description publique"
       ]
     },
+    "Adrian001-Crypt/agentprocure": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-30T04:46:38Z",
+      "description": "AgentProcure: a spending desk for agents. HSK Chain India hackathon (Agent Payments & A2A). HSP payment flow tested against a local mock only.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T04:46:40Z",
+      "repository": "Adrian001-Crypt/agentprocure",
+      "repository_url": "https://github.com/Adrian001-Crypt/agentprocure",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "agent-payments"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
     "AnasticHUB/orbinum-privacy-explorer": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-28T20:56:43Z",
@@ -623,29 +655,6 @@
         "description publique"
       ]
     },
-    "Anon-HP/Aletheia": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-09-28T15:36:24Z",
-      "description": "Aletheia is a tiered SPV ledger for lightweight clients to independently verify transaction inclusion without storing the full blockchain. Built in Go and C++, it combines custom data structures, cryptographic verification, concurrent processing, and client-server coordination.",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T11:20:41Z",
-      "repository": "Anon-HP/Aletheia",
-      "repository_url": "https://github.com/Anon-HP/Aletheia",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "Assitankimbiry/EtherShield": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-24T08:56:31Z",
@@ -700,8 +709,8 @@
       "first_seen": "2026-11-23T06:17:08+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T00:08:40Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T23:19:18Z",
       "repository": "Bechir-kh/EtherShield",
       "repository_url": "https://github.com/Bechir-kh/EtherShield",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -739,29 +748,6 @@
         "description publique"
       ]
     },
-    "BrianLiu0531/aevum-settle": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-23T02:15:00Z",
-      "description": "Settlement assurance for AI-agent payments on QDay Aevum: mandates, x402, trusted/virtual/verified webhooks",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T02:19:30Z",
-      "repository": "BrianLiu0531/aevum-settle",
-      "repository_url": "https://github.com/BrianLiu0531/aevum-settle",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "agent-payments"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "Chainaremancipate/Spideroak-One-2026": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-18T14:50:18Z",
@@ -769,8 +755,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-29T04:16:54Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T04:37:49Z",
       "repository": "Chainaremancipate/Spideroak-One-2026",
       "repository_url": "https://github.com/Chainaremancipate/Spideroak-One-2026",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -838,7 +824,7 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "https://citrate.ai",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-29T01:10:50Z",
       "repository": "CitrateNetwork/citrate-bundler",
       "repository_url": "https://github.com/CitrateNetwork/citrate-bundler",
@@ -855,6 +841,53 @@
         "page projet déclarée"
       ]
     },
+    "CoachyBit/apix402data-mcp": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-21T20:54:27Z",
+      "description": "x402Pilot — Trust, Discovery Transport & Execution Layer for x402 AI-Agent Payments (122k+ probed, 97k+ live, 24k+ blocked) + 76 live endpoints & 19 MCP tools (Solana & Base USDC)",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "https://apix402data.com",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T03:16:47Z",
+      "repository": "CoachyBit/apix402data-mcp",
+      "repository_url": "https://github.com/CoachyBit/apix402data-mcp",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "agent-payments"
+      ],
+      "triage_priority_0_to_5": 4,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique",
+        "page projet déclarée"
+      ]
+    },
+    "Deffi69/kasir-agen": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-29T10:32:41Z",
+      "description": "Kasir Agen (Agent Cashier) — agent-to-agent payment escrow on HashKey Chain (HSK). DoraHacks HSK Chain Horizon, Agent Payments track.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T04:48:48Z",
+      "repository": "Deffi69/kasir-agen",
+      "repository_url": "https://github.com/Deffi69/kasir-agen",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "agent-payments"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
     "DemiG33k/mina-shielded-pool": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-28T19:05:15Z",
@@ -862,8 +895,8 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T22:16:41Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T19:54:53Z",
       "repository": "DemiG33k/mina-shielded-pool",
       "repository_url": "https://github.com/DemiG33k/mina-shielded-pool",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -885,7 +918,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-20T00:20:49Z",
       "repository": "DhruPtel/UBC-2026-Probability-Oracle",
       "repository_url": "https://github.com/DhruPtel/UBC-2026-Probability-Oracle",
@@ -908,7 +941,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-26T16:18:24Z",
       "repository": "DrianOps/BinaryLiquid",
       "repository_url": "https://github.com/DrianOps/BinaryLiquid",
@@ -954,7 +987,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://anagu-web-one.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-23T15:01:11Z",
       "repository": "Ekenmisireyakakum/Anagu",
       "repository_url": "https://github.com/Ekenmisireyakakum/Anagu",
@@ -971,30 +1004,6 @@
         "page projet déclarée"
       ]
     },
-    "Footloose9/hyperfabric-evolution": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-20T08:30:02Z",
-      "description": "Open-source research lab for blockchain, AI agents, automation, security, privacy, cryptography, and communication protocols. Reproducible tests, synthetic evidence tools, and a manual read-only XRPL preview.",
-      "first_seen": "2026-11-22T06:06:17+00:00",
-      "homepage_claim": "https://footloose9.github.io/hyperfabric-evolution/",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T04:55:11Z",
-      "repository": "Footloose9/hyperfabric-evolution",
-      "repository_url": "https://github.com/Footloose9/hyperfabric-evolution",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_priority_0_to_5": 4,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique",
-        "page projet déclarée"
-      ]
-    },
     "Freebielife/TONNEL": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-26T18:22:21Z",
@@ -1002,8 +1011,8 @@
       "first_seen": "2026-11-27T06:12:37+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-29T06:03:41Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T06:03:41Z",
       "repository": "Freebielife/TONNEL",
       "repository_url": "https://github.com/Freebielife/TONNEL",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -1041,21 +1050,21 @@
         "description publique"
       ]
     },
-    "Harsha7235/Cryptocurrency-and-Blockchain-in-Decentralized-Transactions": {
+    "Ibnu3456787/aevum-pay": {
       "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-22T13:07:30Z",
-      "description": "A Computational Thinking project exploring Cryptocurrency and Blockchain in Decentralized Transactions. Covers decentralized ledgers, peer-to-peer payments, cryptographic hashing, consensus mechanisms, transaction security, and blockchain-based financial systems using Python and MATLAB.",
-      "first_seen": "2026-11-23T06:17:08+00:00",
+      "created_at": "2026-11-30T06:03:52Z",
+      "description": "Aevum Pay — stablecoin payment links and AI agent payments on Aevum testnet (QDay hackathon)",
+      "first_seen": "2026-11-30T06:30:39+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T13:11:32Z",
-      "repository": "Harsha7235/Cryptocurrency-and-Blockchain-in-Decentralized-Transactions",
-      "repository_url": "https://github.com/Harsha7235/Cryptocurrency-and-Blockchain-in-Decentralized-Transactions",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T06:26:58Z",
+      "repository": "Ibnu3456787/aevum-pay",
+      "repository_url": "https://github.com/Ibnu3456787/aevum-pay",
       "status": "UNVERIFIED_RESEARCH_LEAD",
       "token_status": "UNKNOWN_NOT_CHECKED",
       "topics_to_review": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+        "agent-payments"
       ],
       "triage_priority_0_to_5": 3,
       "triage_reasons": [
@@ -1071,8 +1080,8 @@
       "first_seen": "2026-11-21T06:04:09+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-24T06:08:53+00:00",
-      "pushed_at": "2026-11-23T10:42:23Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T02:03:41Z",
       "repository": "Isleem-goui/EtherShield",
       "repository_url": "https://github.com/Isleem-goui/EtherShield",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -1118,7 +1127,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://rwa-fuel.blockchain.giuseppebosi.com",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-02T18:07:27Z",
       "repository": "JoeBosi/fuel-token-demo",
       "repository_url": "https://github.com/JoeBosi/fuel-token-demo",
@@ -1188,8 +1197,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://keel.codes",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T11:47:36Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T11:58:07Z",
       "repository": "Keelcodes/keel",
       "repository_url": "https://github.com/Keelcodes/keel",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -1235,7 +1244,7 @@
       "first_seen": "2026-11-26T06:08:08+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-27T20:39:03Z",
       "repository": "KerserkGTR/l2-inventory-rebalancer",
       "repository_url": "https://github.com/KerserkGTR/l2-inventory-rebalancer",
@@ -1423,7 +1432,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://dusd-web.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T05:05:59Z",
       "repository": "Men6d656e/dusd-stablecoin",
       "repository_url": "https://github.com/Men6d656e/dusd-stablecoin",
@@ -1447,7 +1456,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-18T15:25:37Z",
       "repository": "Miles-GU/stableproof",
       "repository_url": "https://github.com/Miles-GU/stableproof",
@@ -1470,7 +1479,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-18T15:43:48Z",
       "repository": "Miles-GU/stableproof-V2",
       "repository_url": "https://github.com/Miles-GU/stableproof-V2",
@@ -1516,7 +1525,7 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T14:34:08Z",
       "repository": "MrOkwor/blockchain-sdk-php",
       "repository_url": "https://github.com/MrOkwor/blockchain-sdk-php",
@@ -1563,7 +1572,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-25T15:46:51Z",
       "repository": "Nearx-Labs/abstraction-stellar",
       "repository_url": "https://github.com/Nearx-Labs/abstraction-stellar",
@@ -1633,7 +1642,7 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T08:06:02Z",
       "repository": "OmLanke/Ghost",
       "repository_url": "https://github.com/OmLanke/Ghost",
@@ -1656,7 +1665,7 @@
       "first_seen": "2026-11-21T06:04:09+00:00",
       "homepage_claim": "https://koraguard-stellar.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-22T23:07:42Z",
       "repository": "Paulos-ui/koraguard-stellar",
       "repository_url": "https://github.com/Paulos-ui/koraguard-stellar",
@@ -1703,8 +1712,8 @@
       "first_seen": "2026-11-25T06:08:53+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-26T06:08:08+00:00",
-      "pushed_at": "2026-11-25T19:09:55Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T04:20:13Z",
       "repository": "Qrygent/Qrygent",
       "repository_url": "https://github.com/Qrygent/Qrygent",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -1750,7 +1759,7 @@
       "first_seen": "2026-11-28T06:10:51+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-27T14:26:08Z",
       "repository": "RePublikEco/xcad-architecture",
       "repository_url": "https://github.com/RePublikEco/xcad-architecture",
@@ -1821,8 +1830,8 @@
       "first_seen": "2026-11-26T06:08:08+00:00",
       "homepage_claim": "https://nyatetgan.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-26T06:08:08+00:00",
-      "pushed_at": "2026-11-26T04:06:52Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T13:06:22Z",
       "repository": "Riskypr/Nyatet-gan",
       "repository_url": "https://github.com/Riskypr/Nyatet-gan",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -1915,8 +1924,8 @@
       "first_seen": "2026-11-25T06:08:53+00:00",
       "homepage_claim": "https://covenant-sable.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-29T06:00:59Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T04:44:30Z",
       "repository": "Sharon-dev-create/covenant",
       "repository_url": "https://github.com/Sharon-dev-create/covenant",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -2009,8 +2018,8 @@
       "first_seen": "2026-11-27T06:12:37+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-28T06:10:51+00:00",
-      "pushed_at": "2026-11-27T13:16:09Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T21:19:10Z",
       "repository": "Tazorx7/OFPAY",
       "repository_url": "https://github.com/Tazorx7/OFPAY",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -2032,7 +2041,7 @@
       "first_seen": "2026-11-21T06:04:09+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-21T00:32:34Z",
       "repository": "Techsentri/sentri",
       "repository_url": "https://github.com/Techsentri/sentri",
@@ -2055,8 +2064,8 @@
       "first_seen": "2026-11-25T06:08:53+00:00",
       "homepage_claim": "https://ciphra-eta.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-29T05:58:40Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T17:48:17Z",
       "repository": "Tejanadh/ciphra",
       "repository_url": "https://github.com/Tejanadh/ciphra",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -2079,8 +2088,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://bushido-dapp.onrender.com/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T23:56:31Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T21:18:47Z",
       "repository": "Tgood91/Monad-OPSTACK-DEX",
       "repository_url": "https://github.com/Tgood91/Monad-OPSTACK-DEX",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -2103,7 +2112,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-09-22T16:37:31Z",
       "repository": "Tom910117/cex-dex-arb-engine-public",
       "repository_url": "https://github.com/Tom910117/cex-dex-arb-engine-public",
@@ -2125,7 +2134,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://trust-link-tsn.mintlify.site/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T20:14:37Z",
       "repository": "Trustlink-Labs/TSN-Protocol",
       "repository_url": "https://github.com/Trustlink-Labs/TSN-Protocol",
@@ -2172,7 +2181,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-17T07:17:54Z",
       "repository": "WyrmMoonPassage/stablecoin-compare",
       "repository_url": "https://github.com/WyrmMoonPassage/stablecoin-compare",
@@ -2180,6 +2189,52 @@
       "token_status": "UNKNOWN_NOT_CHECKED",
       "topics_to_review": [
         "stablecoin-resilience"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
+    "Xnuva-Blockchain-Project/Xnuva-QuantumShield": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-29T09:24:00Z",
+      "description": "An independent, modular post-quantum cryptography research and development framework for the XNUVA Blockchain Project, focusing on quantum-resistant digital signatures, wallet protection, secure communications and backward-compatible blockchain migration.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T09:31:01Z",
+      "repository": "Xnuva-Blockchain-Project/Xnuva-QuantumShield",
+      "repository_url": "https://github.com/Xnuva-Blockchain-Project/Xnuva-QuantumShield",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
+    "YamiNoKen/EtherShield": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-08T20:48:03Z",
+      "description": "Projet de Blockchain & Cybersecurite - Ethereum Smart Contract Security & Exploitation Lab",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T23:49:23Z",
+      "repository": "YamiNoKen/EtherShield",
+      "repository_url": "https://github.com/YamiNoKen/EtherShield",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "onchain-risk"
       ],
       "triage_priority_0_to_5": 3,
       "triage_reasons": [
@@ -2211,29 +2266,6 @@
         "description publique"
       ]
     },
-    "a415635511-alt/qday-agent-escrow": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-23T00:44:55Z",
-      "description": "Programmable tUSD8 escrow for AI-agent payments on QDay Aevum: Confirmation of Payee, spending caps, instant revocation, verifiable deliverables. Aevum Builder Challenge #1.",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T01:28:57Z",
-      "repository": "a415635511-alt/qday-agent-escrow",
-      "repository_url": "https://github.com/a415635511-alt/qday-agent-escrow",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "agent-payments"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "aaron11998/mev-protection-scanner": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-10-12T04:26:50Z",
@@ -2241,7 +2273,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-10-12T04:27:41Z",
       "repository": "aaron11998/mev-protection-scanner",
       "repository_url": "https://github.com/aaron11998/mev-protection-scanner",
@@ -2286,7 +2318,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://tryledgerly.up.railway.app/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-12T14:33:53Z",
       "repository": "adevty/Ledgerly",
       "repository_url": "https://github.com/adevty/Ledgerly",
@@ -2326,29 +2358,6 @@
         "description publique"
       ]
     },
-    "akhil9381/DigiLocker-Using-Blockchain": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-22T13:59:52Z",
-      "description": "A blockchain-based DigiLocker system for secure digital document management using Solidity, IPFS, and Zero-Knowledge Proofs (ZKP). Enables encrypted document storage, tamper-proof credential verification, secure sharing, and privacy-preserving authentication without exposing sensitive personal information.",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T15:32:48Z",
-      "repository": "akhil9381/DigiLocker-Using-Blockchain",
-      "repository_url": "https://github.com/akhil9381/DigiLocker-Using-Blockchain",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "privacy-compliance"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "andedauda2-alt/Anagu": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-17T08:59:40Z",
@@ -2356,7 +2365,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://anagu-lyart.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-17T09:49:54Z",
       "repository": "andedauda2-alt/Anagu",
       "repository_url": "https://github.com/andedauda2-alt/Anagu",
@@ -2373,6 +2382,30 @@
         "page projet déclarée"
       ]
     },
+    "annatchijova/veridra": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-10-01T22:03:58Z",
+      "description": "Payment verification infrastructure for onchain commerce — verify what actually happened, not what a screenshot claims.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "https://veridra-zeta.vercel.app",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T19:51:28Z",
+      "repository": "annatchijova/veridra",
+      "repository_url": "https://github.com/annatchijova/veridra",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_priority_0_to_5": 4,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique",
+        "page projet déclarée"
+      ]
+    },
     "apelevel/whisper": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-10-28T06:49:33Z",
@@ -2380,7 +2413,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-03T10:57:13Z",
       "repository": "apelevel/whisper",
       "repository_url": "https://github.com/apelevel/whisper",
@@ -2446,7 +2479,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-16T16:36:53Z",
       "repository": "apoorv-xs/valence-sol-capital-agent",
       "repository_url": "https://github.com/apoorv-xs/valence-sol-capital-agent",
@@ -2492,8 +2525,8 @@
       "first_seen": "2026-11-28T06:10:51+00:00",
       "homepage_claim": "https://atlasboard.dev",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-28T06:10:51+00:00",
-      "pushed_at": "2026-11-28T03:38:32Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:30:59Z",
       "repository": "atlasboard/atlasboard.github.io",
       "repository_url": "https://github.com/atlasboard/atlasboard.github.io",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -2516,7 +2549,7 @@
       "first_seen": "2026-11-28T06:10:51+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-27T10:01:03Z",
       "repository": "azkamaulanaaa/Stablecoin-Stability-and-Decentralized-Finance-Risk",
       "repository_url": "https://github.com/azkamaulanaaa/Stablecoin-Stability-and-Decentralized-Finance-Risk",
@@ -2539,7 +2572,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://v4-volatility-fee-hook.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-03T18:03:11Z",
       "repository": "basantzp/v4-volatility-fee-hook",
       "repository_url": "https://github.com/basantzp/v4-volatility-fee-hook",
@@ -2585,7 +2618,7 @@
       "first_seen": "2026-11-28T06:10:51+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-09-12T11:37:56Z",
       "repository": "blando-dz/AETHER-L2",
       "repository_url": "https://github.com/blando-dz/AETHER-L2",
@@ -2631,7 +2664,7 @@
       "first_seen": "2026-11-26T06:08:08+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T12:09:25Z",
       "repository": "cochinoraptor/Truslay-Docs",
       "repository_url": "https://github.com/cochinoraptor/Truslay-Docs",
@@ -2842,7 +2875,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://elon00.github.io/ethmumbai-erc4337-paymaster-ai/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-25T13:15:50Z",
       "repository": "elon00/ethmumbai-erc4337-paymaster-ai",
       "repository_url": "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai",
@@ -2986,7 +3019,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://qmoosa-nexus-platform.netlify.app/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-24T11:24:45Z",
       "repository": "elon00/qmoosa-nexus-platform",
       "repository_url": "https://github.com/elon00/qmoosa-nexus-platform",
@@ -3010,7 +3043,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-24T17:08:58Z",
       "repository": "ergrato-dev/bc-smartcontracts",
       "repository_url": "https://github.com/ergrato-dev/bc-smartcontracts",
@@ -3079,7 +3112,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-27T02:36:59Z",
       "repository": "farawayuplift/kite-agent-arbitrage-scanner",
       "repository_url": "https://github.com/farawayuplift/kite-agent-arbitrage-scanner",
@@ -3168,6 +3201,28 @@
         "page projet déclarée"
       ]
     },
+    "frankYanez/blockchain": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-10-27T13:28:15Z",
+      "description": "Blockchain coursework: Chainlink price oracle and USDC store",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-10-27T13:28:22Z",
+      "repository": "frankYanez/blockchain",
+      "repository_url": "https://github.com/frankYanez/blockchain",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "oracle-integrity"
+      ],
+      "triage_priority_0_to_5": 2,
+      "triage_reasons": [
+        "dépôt récent",
+        "description publique"
+      ]
+    },
     "freshstart2066-create/prismdex": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-09-30T05:51:11Z",
@@ -3175,7 +3230,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-10-07T06:57:51Z",
       "repository": "freshstart2066-create/prismdex",
       "repository_url": "https://github.com/freshstart2066-create/prismdex",
@@ -3197,7 +3252,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-13T15:40:38Z",
       "repository": "gsmart2k/EGIDE",
       "repository_url": "https://github.com/gsmart2k/EGIDE",
@@ -3358,7 +3413,7 @@
       "first_seen": "2026-11-24T06:08:53+00:00",
       "homepage_claim": "https://oikonomia-platform.com",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-26T23:06:47Z",
       "repository": "joeiko3424-svg/oikonomia-genius-act-occ-fpga",
       "repository_url": "https://github.com/joeiko3424-svg/oikonomia-genius-act-occ-fpga",
@@ -3422,52 +3477,6 @@
         "page projet déclarée"
       ]
     },
-    "kanchanasa815-a11y/privacy-preserving-multimedia-steganography": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-22T02:08:57Z",
-      "description": "A privacy-preserving multimedia steganography system using Python Flask, cryptographic encryption, and blockchain technology to securely hide and retrieve sensitive information in text, images, audio, and video.",
-      "first_seen": "2026-11-22T06:06:17+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T02:12:53Z",
-      "repository": "kanchanasa815-a11y/privacy-preserving-multimedia-steganography",
-      "repository_url": "https://github.com/kanchanasa815-a11y/privacy-preserving-multimedia-steganography",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
-    "kerne-protocol/reserve-circuit-breaker": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-14T02:26:09Z",
-      "description": "Reactive contract that trips an on-chain alarm when a stablecoin's reserves fall below its supply. Reactive Omni Buildathon, Set It and Forget It. Lasna + Base Sepolia.",
-      "first_seen": "2026-11-20T16:59:30+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-14T20:25:10Z",
-      "repository": "kerne-protocol/reserve-circuit-breaker",
-      "repository_url": "https://github.com/kerne-protocol/reserve-circuit-breaker",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "stablecoin-resilience"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "khalegh2131/web3-contract-auditor-cli": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-28T15:30:16Z",
@@ -3491,44 +3500,21 @@
         "description publique"
       ]
     },
-    "kkgg123600/blackreefsec": {
+    "kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE": {
       "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-22T18:47:23Z",
-      "description": "Blackreef Security website: Astro + Tailwind static site for smart contract audits, incident forensics, and AppSec services",
-      "first_seen": "2026-11-23T06:17:08+00:00",
+      "created_at": "2026-11-30T05:23:52Z",
+      "description": "Advanced Multi-Chain AI Intelligence Platform integrating dynamic development, blockchain analytics, smart contract engineering, automated security auditing, and intelligent decision support. Starting with Polygon PoS, operating in secure Preview Mode with read-only blockchain access and isolated development workflows.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T18:47:29Z",
-      "repository": "kkgg123600/blackreefsec",
-      "repository_url": "https://github.com/kkgg123600/blackreefsec",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:23:54Z",
+      "repository": "kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
+      "repository_url": "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
       "status": "UNVERIFIED_RESEARCH_LEAD",
       "token_status": "UNKNOWN_NOT_CHECKED",
       "topics_to_review": [
         "onchain-risk"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
-    "kreditsh/x403": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-10-20T20:11:38Z",
-      "description": "x403: a signed risk decision before an agent payment executes. Sits between x401 (identity) and x402 (payment).",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T02:30:15Z",
-      "repository": "kreditsh/x403",
-      "repository_url": "https://github.com/kreditsh/x403",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "agent-payments"
       ],
       "triage_priority_0_to_5": 3,
       "triage_reasons": [
@@ -3544,7 +3530,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-14T17:33:49Z",
       "repository": "ksuklondon/oracle-mongo-neo4j-blockchain-database-models-comparison",
       "repository_url": "https://github.com/ksuklondon/oracle-mongo-neo4j-blockchain-database-models-comparison",
@@ -3591,8 +3577,8 @@
       "first_seen": "2026-11-23T06:17:08+00:00",
       "homepage_claim": "https://sentinelfleet.tech",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T15:32:19Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T00:27:34Z",
       "repository": "lamaaguilar9-web/elizaos-plugin-sentinel",
       "repository_url": "https://github.com/lamaaguilar9-web/elizaos-plugin-sentinel",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -3755,8 +3741,8 @@
       "first_seen": "2026-11-25T06:08:53+00:00",
       "homepage_claim": "https://www.manojachari.com",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-25T06:08:53+00:00",
-      "pushed_at": "2026-11-25T04:37:18Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:58:57Z",
       "repository": "manojacharix/governed-agent-payments",
       "repository_url": "https://github.com/manojacharix/governed-agent-payments",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -3795,29 +3781,6 @@
         "description publique"
       ]
     },
-    "maxwelldagadu/EasyPay": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-19T12:14:09Z",
-      "description": "AI-powered agentic payment platform",
-      "first_seen": "2026-11-20T16:59:30+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-23T01:36:34Z",
-      "repository": "maxwelldagadu/EasyPay",
-      "repository_url": "https://github.com/maxwelldagadu/EasyPay",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "agent-payments"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "maya-thorne/github-org-map": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-10-09T21:13:01Z",
@@ -3825,33 +3788,10 @@
       "first_seen": "2026-11-21T06:04:09+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T22:13:46Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T22:15:42Z",
       "repository": "maya-thorne/github-org-map",
       "repository_url": "https://github.com/maya-thorne/github-org-map",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "privacy-compliance"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
-    "mcyb13/CBDC-Starter-Model-in-Tamarin-Prover": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-22T13:23:17Z",
-      "description": "A small symbolic model of a central bank digital currency (CBDC) payment, built in the [Tamarin prover]as a first step toward modelling privacy-preserving CBDC schemes with zero-knowledge proofs and threshold signatures.  This is a learning project. The model is deliberately small and does not claim to capture the secu",
-      "first_seen": "2026-11-23T06:17:08+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-23T06:17:08+00:00",
-      "pushed_at": "2026-11-22T13:43:47Z",
-      "repository": "mcyb13/CBDC-Starter-Model-in-Tamarin-Prover",
-      "repository_url": "https://github.com/mcyb13/CBDC-Starter-Model-in-Tamarin-Prover",
       "status": "UNVERIFIED_RESEARCH_LEAD",
       "token_status": "UNKNOWN_NOT_CHECKED",
       "topics_to_review": [
@@ -3894,7 +3834,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-14T07:35:33Z",
       "repository": "murisco/near-autonomous-research",
       "repository_url": "https://github.com/murisco/near-autonomous-research",
@@ -3908,6 +3848,53 @@
         "dépôt récent",
         "activité récente",
         "description publique"
+      ]
+    },
+    "ndus/hsk-payments": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-30T01:24:58Z",
+      "description": "Agent Payments & A2A Settlement (HSP) — HSK Chain Horizon Hackathon, Seoul. Participant @clizt.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T01:25:28Z",
+      "repository": "ndus/hsk-payments",
+      "repository_url": "https://github.com/ndus/hsk-payments",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "agent-payments"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
+    "ninja-protocol-labs/go-lib-cryptography": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-08-25T12:56:38Z",
+      "description": "Pure Go cryptographic primitives for blockchain services: curves, signatures, hashes, KDFs, and encodings.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "https://pkg.go.dev/github.com/ninja-protocol-labs/go-lib-cryptography",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T12:24:34Z",
+      "repository": "ninja-protocol-labs/go-lib-cryptography",
+      "repository_url": "https://github.com/ninja-protocol-labs/go-lib-cryptography",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_priority_0_to_5": 4,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique",
+        "page projet déclarée"
       ]
     },
     "nmatt1/paymnts-trail-head-conformance": {
@@ -4081,7 +4068,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://go-release.xyz/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-17T08:31:07Z",
       "repository": "ohmbrewerglorify/stablecoin-compare",
       "repository_url": "https://github.com/ohmbrewerglorify/stablecoin-compare",
@@ -4152,7 +4139,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-10-10T10:57:53Z",
       "repository": "pprofithacks-hub/Apex-Mev-Shield",
       "repository_url": "https://github.com/pprofithacks-hub/Apex-Mev-Shield",
@@ -4220,7 +4207,7 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T18:32:44Z",
       "repository": "raj761132/TruthLens-",
       "repository_url": "https://github.com/raj761132/TruthLens-",
@@ -4266,7 +4253,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-17T00:16:53Z",
       "repository": "ralphcompute-dev/Ralph-Compute",
       "repository_url": "https://github.com/ralphcompute-dev/Ralph-Compute",
@@ -4289,7 +4276,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-25T08:02:28Z",
       "repository": "red-cup-engineering/account-abstraction-engineering-services-section",
       "repository_url": "https://github.com/red-cup-engineering/account-abstraction-engineering-services-section",
@@ -4420,6 +4407,29 @@
         "description publique"
       ]
     },
+    "rzmayssa02-droid/EtherShield": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-11-22T21:22:59Z",
+      "description": "Ethereum Smart Contract Security & Exploitation Lab",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T20:12:10Z",
+      "repository": "rzmayssa02-droid/EtherShield",
+      "repository_url": "https://github.com/rzmayssa02-droid/EtherShield",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "onchain-risk"
+      ],
+      "triage_priority_0_to_5": 3,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique"
+      ]
+    },
     "secrypta/invariant": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-12T08:21:37Z",
@@ -4451,7 +4461,7 @@
       "first_seen": "2026-11-29T06:08:18+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-29T04:21:54Z",
       "repository": "selenophile04/Block-chain-PrizeBond-",
       "repository_url": "https://github.com/selenophile04/Block-chain-PrizeBond-",
@@ -4499,8 +4509,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-29T03:23:45Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T06:08:20Z",
       "repository": "shabbiryk/institutional-ai-fieldnotes",
       "repository_url": "https://github.com/shabbiryk/institutional-ai-fieldnotes",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -4545,7 +4555,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-10-19T19:28:57Z",
       "repository": "sparkx313/blockchain-defi-yield-optimizer",
       "repository_url": "https://github.com/sparkx313/blockchain-defi-yield-optimizer",
@@ -4631,6 +4641,30 @@
         "page projet déclarée"
       ]
     },
+    "stealthbridge-labs/stealthbridge-backend": {
+      "competitor_comparison_status": "NOT_DONE",
+      "created_at": "2026-10-08T00:28:23Z",
+      "description": "StealthBridge is an open-source, Stellar-powered financial infrastructure platform building privacy-preserving cross-border payments and confidential financial services for individuals and businesses. Combining Soroban smart contracts, smart-account technology, zero-knowledge proofs, and privacy-focused infrastructure.",
+      "first_seen": "2026-11-30T06:30:39+00:00",
+      "homepage_claim": "https://stealthbridge-backend.vercel.app",
+      "innovation_assessment": "NOT_DONE",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:55:43Z",
+      "repository": "stealthbridge-labs/stealthbridge-backend",
+      "repository_url": "https://github.com/stealthbridge-labs/stealthbridge-backend",
+      "status": "UNVERIFIED_RESEARCH_LEAD",
+      "token_status": "UNKNOWN_NOT_CHECKED",
+      "topics_to_review": [
+        "privacy-compliance"
+      ],
+      "triage_priority_0_to_5": 4,
+      "triage_reasons": [
+        "dépôt récent",
+        "activité récente",
+        "description publique",
+        "page projet déclarée"
+      ]
+    },
     "stealthbridge-labs/stealthbridge-frontend": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-10-08T00:28:46Z",
@@ -4638,8 +4672,8 @@
       "first_seen": "2026-11-26T06:08:08+00:00",
       "homepage_claim": "https://stealthbridge.vercel.app",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-28T06:10:51+00:00",
-      "pushed_at": "2026-11-27T22:40:26Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T05:58:46Z",
       "repository": "stealthbridge-labs/stealthbridge-frontend",
       "repository_url": "https://github.com/stealthbridge-labs/stealthbridge-frontend",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -4685,7 +4719,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-28T12:08:02Z",
       "repository": "stellar-abstraction-labs/stellar-account-abstraction-sdk",
       "repository_url": "https://github.com/stellar-abstraction-labs/stellar-account-abstraction-sdk",
@@ -4800,7 +4834,7 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
+      "last_seen": "2026-11-30T06:30:39+00:00",
       "pushed_at": "2026-11-23T20:34:51Z",
       "repository": "vaishnavigiri1210/Blockchain-Style-Database-Audit-Trail",
       "repository_url": "https://github.com/vaishnavigiri1210/Blockchain-Style-Database-Audit-Trail",
@@ -4886,29 +4920,6 @@
         "description publique"
       ]
     },
-    "viratpaudel/blockchain-explained": {
-      "competitor_comparison_status": "NOT_DONE",
-      "created_at": "2026-11-11T14:05:12Z",
-      "description": "A comprehensive deep dive explaining everything about blockchain architecture, cryptography, consensus mechanisms, smart contracts, and practical implementations.",
-      "first_seen": "2026-11-24T06:08:53+00:00",
-      "homepage_claim": "",
-      "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-24T06:08:53+00:00",
-      "pushed_at": "2026-11-23T15:41:26Z",
-      "repository": "viratpaudel/blockchain-explained",
-      "repository_url": "https://github.com/viratpaudel/blockchain-explained",
-      "status": "UNVERIFIED_RESEARCH_LEAD",
-      "token_status": "UNKNOWN_NOT_CHECKED",
-      "topics_to_review": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_priority_0_to_5": 3,
-      "triage_reasons": [
-        "dépôt récent",
-        "activité récente",
-        "description publique"
-      ]
-    },
     "vlovichot/internet-court-x402-demo": {
       "competitor_comparison_status": "NOT_DONE",
       "created_at": "2026-11-16T10:04:10Z",
@@ -4939,8 +4950,8 @@
       "first_seen": "2026-11-20T16:59:30+00:00",
       "homepage_claim": "https://voidtrace-ai.github.io/crypto-liquidity-intelligence/",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-29T06:08:18+00:00",
-      "pushed_at": "2026-11-28T17:17:08Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-29T17:21:51Z",
       "repository": "voidtrace-ai/crypto-liquidity-intelligence",
       "repository_url": "https://github.com/voidtrace-ai/crypto-liquidity-intelligence",
       "status": "UNVERIFIED_RESEARCH_LEAD",
@@ -5009,8 +5020,8 @@
       "first_seen": "2026-11-28T06:10:51+00:00",
       "homepage_claim": "",
       "innovation_assessment": "NOT_DONE",
-      "last_seen": "2026-11-28T06:10:51+00:00",
-      "pushed_at": "2026-11-28T05:44:10Z",
+      "last_seen": "2026-11-30T06:30:39+00:00",
+      "pushed_at": "2026-11-30T02:58:50Z",
       "repository": "xuansinh4567-web/-momo-mira-copilot",
       "repository_url": "https://github.com/xuansinh4567-web/-momo-mira-copilot",
       "status": "UNVERIFIED_RESEARCH_LEAD",

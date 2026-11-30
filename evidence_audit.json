@@ -1,16 +1,17 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-11-29T06:08:56+00:00",
+  "audited_at_utc": "2026-11-30T06:31:17+00:00",
   "audited_count": 11,
   "entries": [
     {
-      "audited_at_utc": "2026-11-20T22:34:31+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/0xgoryu/security-research-lab",
-        "https://github.com/0xgoryu/security-research-lab/commit/7a2144a6b2b21e0ad41a6b1b2499cfb8d7394e9b",
-        "https://github.com/0xgoryu/security-research-lab/commit/c91a5bfbbf7e5cacc76bdc4e2ce193c73b4be396"
+        "https://github.com/0xgoryu/security-research-lab/commit/be7f9f709cc43a3342d323de8f35b1d3a18b9bf3",
+        "https://github.com/0xgoryu/security-research-lab/commit/de95f167d5e459b3d64a080d8066a7d20c823efa",
+        "https://github.com/0xgoryu/security-research-lab/commit/32060413a5e86ca1b50d2a1df50f35f4c4f9568a"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -31,7 +32,7 @@
         "has_readme_at_root": true,
         "has_source_directory_at_root": false,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 2
+        "recent_commit_objects_returned": 3
       },
       "repository": "0xgoryu/security-research-lab",
       "repository_url": "https://github.com/0xgoryu/security-research-lab",
@@ -74,7 +75,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:34:31+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/aaron11998/mev-protection-scanner",
@@ -246,7 +247,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:34:31+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/andedauda2-alt/Anagu",
@@ -384,7 +385,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:34:31+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/apelevel/whisper",
@@ -419,7 +420,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:34:31+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/api-evangelist/redstone",
@@ -867,6 +868,41 @@
       },
       "repository": "CitrateNetwork/citrate-bundler",
       "repository_url": "https://github.com/CitrateNetwork/citrate-bundler",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/CoachyBit/apix402data-mcp",
+        "https://github.com/CoachyBit/apix402data-mcp/commit/1b6a40f345c0b53a5ce91a12dd02edb68ad7246d",
+        "https://github.com/CoachyBit/apix402data-mcp/commit/a1e13a0252a99f0b36c24cc304d8f4b603537a01",
+        "https://github.com/CoachyBit/apix402data-mcp/commit/b405a9c3de04bceb4c8e615b1c9094ce098c9baa"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "CoachyBit/apix402data-mcp",
+      "repository_url": "https://github.com/CoachyBit/apix402data-mcp",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1736,6 +1772,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Ibnu3456787/aevum-pay",
+        "https://github.com/Ibnu3456787/aevum-pay/commit/9dfa8b43535995e1571629278e37e69ecc803665",
+        "https://github.com/Ibnu3456787/aevum-pay/commit/c386ade13317a71134572ac705183f0ff64023ac",
+        "https://github.com/Ibnu3456787/aevum-pay/commit/7e02d47c36f4c2725b11bd2de69ca69bf70e25e5"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Ibnu3456787/aevum-pay",
+      "repository_url": "https://github.com/Ibnu3456787/aevum-pay",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-22T06:06:54+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2181,6 +2252,39 @@
       },
       "repository": "KhadriImran/sentryx",
       "repository_url": "https://github.com/KhadriImran/sentryx",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
+        "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE/commit/3c7b265aa7454ef23114451225285f2b9f0e441d"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
+      "repository_url": "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3991,6 +4095,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/stealthbridge-labs/stealthbridge-backend",
+        "https://github.com/stealthbridge-labs/stealthbridge-backend/commit/b1eecb25433256b4468d120f4150338b3009c5dd",
+        "https://github.com/stealthbridge-labs/stealthbridge-backend/commit/979b2fb78f79e5b452555cfcd5d8038da885d4f1",
+        "https://github.com/stealthbridge-labs/stealthbridge-backend/commit/91b75d0b2151e7a879135ba92d8b3fdc6703da55"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 4,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "stealthbridge-labs/stealthbridge-backend",
+      "repository_url": "https://github.com/stealthbridge-labs/stealthbridge-backend",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-26T06:08:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4719,7 +4858,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:20:26+00:00",
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/WyrmMoonPassage/stablecoin-compare",
@@ -4750,6 +4889,41 @@
       },
       "repository": "WyrmMoonPassage/stablecoin-compare",
       "repository_url": "https://github.com/WyrmMoonPassage/stablecoin-compare",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/YamiNoKen/EtherShield",
+        "https://github.com/YamiNoKen/EtherShield/commit/95f005d671d7e32dc360b56907ec935aa460afd0",
+        "https://github.com/YamiNoKen/EtherShield/commit/11e0693ea90cc2d446f33dc8c10c510baa13d327",
+        "https://github.com/YamiNoKen/EtherShield/commit/188a27b6fe806227795b01f5aaf722972820c92f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "YamiNoKen/EtherShield",
+      "repository_url": "https://github.com/YamiNoKen/EtherShield",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4870,5 +5044,5 @@
   "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 140
+  "total_audited_unique": 145
 }
