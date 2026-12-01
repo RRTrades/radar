@@ -685,6 +685,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "chettz/easydefi": {
+      "analyzed_at_utc": "2026-12-01T07:29:36+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/chettz/EasyDeFi#readme"
+            ],
+            "missing_evidence": "Live deployment URLs, user statistics, or third‑party validation",
+            "rationale": "Repository lacks usage metrics, user testimonials, or deployment evidence beyond a local dev setup.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/chettz/EasyDeFi#readme"
+            ],
+            "missing_evidence": "Side‑by‑side feature or performance comparison with identified competitors",
+            "rationale": "Only unrelated GitHub search matches are listed; no direct comparison to existing DeFi wallets or AA solutions.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/chettz/EasyDeFi#readme"
+            ],
+            "missing_evidence": "Technical specifications, performance data, or comparative analysis",
+            "rationale": "No code or benchmarks demonstrating novel account abstraction or social‑login mechanisms are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/chettz/EasyDeFi#readme"
+            ],
+            "missing_evidence": "Tokenomics documentation, smart‑contract code, or financial model",
+            "rationale": "No token contract, economics, or revenue model is presented in the repository.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/chettz/EasyDeFi#readme"
+            ],
+            "missing_evidence": "User pain points, market need analysis, or problem definition documentation",
+            "rationale": "Readme shows only a starter template; no evidence of a specific DeFi problem being addressed.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Project claims a non‑custodial DeFi earn app with social login and account abstraction, but only a generic Next.js scaffold is visible; no independent evidence supports problem relevance, technical edge, competition, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "chettz/EasyDeFi",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "chichuzxy/aevum-pay": {
       "analyzed_at_utc": "2026-11-26T06:08:57+00:00",
       "assessment": {
@@ -1749,6 +1810,67 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "fathiaomar/SolGuard-AI",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "freshstart2066-create/prismdex": {
+      "analyzed_at_utc": "2026-12-01T07:29:36+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/freshstart2066-create/prismdex#readme"
+            ],
+            "missing_evidence": "User statistics, mainnet deployment proof, or community/activity metrics",
+            "rationale": "No evidence of real users, deployments, or integrations beyond the source code itself.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/freshstart2066-create/prismdex#readme"
+            ],
+            "missing_evidence": "Side‑by‑side feature/benchmark comparison with established competitors",
+            "rationale": "No comparative study or data against existing DEX simulators or routing engines is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/freshstart2066-create/prismdex#readme"
+            ],
+            "missing_evidence": "Independent benchmarks, security audits, or peer‑reviewed performance analysis",
+            "rationale": "Performance, slippage optimization, and MEV protection claims lack third‑party benchmarks, audits, or code‑level proof.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/freshstart2066-create/prismdex#readme"
+            ],
+            "missing_evidence": "Token contract address, tokenomics documentation, or economic model",
+            "rationale": "The repository contains no token contract, economics, or mechanism for value capture.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/freshstart2066-create/prismdex#readme"
+            ],
+            "missing_evidence": "Market research, user surveys, or third‑party problem validation",
+            "rationale": "No independent data or analysis demonstrates a real market problem that the described visualizer solves.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "PrismDEX claims to be a cross‑chain multi‑hop routing and concentrated‑liquidity visualizer, but no independent evidence of market need, technical edge, adoption, token economics, or competitor superiority is provided."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "freshstart2066-create/prismdex",
       "source_readme_available": true,
       "token_contract_verified": false
     }

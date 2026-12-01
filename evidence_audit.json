@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-11-30T06:31:17+00:00",
+  "audited_at_utc": "2026-12-01T07:29:23+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -802,6 +802,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/chettz/EasyDeFi",
+        "https://github.com/chettz/EasyDeFi/commit/3333ae07c1755c2e8402af56484d3b3f4ed6abf6",
+        "https://github.com/chettz/EasyDeFi/commit/11dd900321fbdb3eb3268c105fd2787bdf55dd6f",
+        "https://github.com/chettz/EasyDeFi/commit/8f453df26a42c31a8a8c9d7775b2d43f9ecf01da"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "chettz/EasyDeFi",
+      "repository_url": "https://github.com/chettz/EasyDeFi",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-26T06:08:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1495,6 +1530,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/farrellindizafran123-maker/Smart-Contract-Audits",
+        "https://github.com/farrellindizafran123-maker/Smart-Contract-Audits/commit/1b3675a8c5d4ea7a9d88359d0a08f1c04137fb4e",
+        "https://github.com/farrellindizafran123-maker/Smart-Contract-Audits/commit/4c9cf4a665f84fca561e08788a2e4476406c8d7a",
+        "https://github.com/farrellindizafran123-maker/Smart-Contract-Audits/commit/450faf14969ff0cf6101b0011ccc42c272bfa2cd"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "farrellindizafran123-maker/Smart-Contract-Audits",
+      "repository_url": "https://github.com/farrellindizafran123-maker/Smart-Contract-Audits",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:43:45+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1635,6 +1705,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/FreiLine/terminsuche",
+        "https://github.com/FreiLine/terminsuche/commit/8281d8ed2421e1b8a5c9b07dd465d8e351fef409",
+        "https://github.com/FreiLine/terminsuche/commit/ded3f35318f12dca286a6712ec8b423a4e10366b",
+        "https://github.com/FreiLine/terminsuche/commit/9eca271e2cc948cfec8415e03660ca6ce2dc5099"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "FreiLine/terminsuche",
+      "repository_url": "https://github.com/FreiLine/terminsuche",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:43:45+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1700,6 +1805,41 @@
       },
       "repository": "GhaithBM/EtherShield",
       "repository_url": "https://github.com/GhaithBM/EtherShield",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/harishkannanjs/protex-agent",
+        "https://github.com/harishkannanjs/protex-agent/commit/b486a18a76ef6cb0b7dd32aaf05bccc5ebdc6f4c",
+        "https://github.com/harishkannanjs/protex-agent/commit/3b0f819d4bd48a4ea036a1e3fcf096a97f8f9390",
+        "https://github.com/harishkannanjs/protex-agent/commit/93df9bb065e07ba4eac1143ad904de2d78cef549"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "harishkannanjs/protex-agent",
+      "repository_url": "https://github.com/harishkannanjs/protex-agent",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1803,6 +1943,41 @@
       },
       "repository": "Ibnu3456787/aevum-pay",
       "repository_url": "https://github.com/Ibnu3456787/aevum-pay",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Ibnu3456787/aevumpay-hsk",
+        "https://github.com/Ibnu3456787/aevumpay-hsk/commit/e21d22ff6cb6158454110d9b1d3c38c272d1c631",
+        "https://github.com/Ibnu3456787/aevumpay-hsk/commit/a578f05416cf638c85a27c88deadcdf84bb24fe3",
+        "https://github.com/Ibnu3456787/aevumpay-hsk/commit/db0bc20bcd7e9e2a4f7ced227c79b8e64a322317"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Ibnu3456787/aevumpay-hsk",
+      "repository_url": "https://github.com/Ibnu3456787/aevumpay-hsk",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -2428,6 +2603,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/LESOM-Dynamics/chainrivals-community",
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/7dcd41ad2907c2dcb3431cd5026c33b0fd1d4d05",
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/c11b7b0600da387ba3c0133a6038a688b3c87595",
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/74fa03809f2cfe309766296a7f6ae0cffe242049"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "LESOM-Dynamics/chainrivals-community",
+      "repository_url": "https://github.com/LESOM-Dynamics/chainrivals-community",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-25T06:09:32+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2812,6 +3022,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ninefish051/vaultchain",
+        "https://github.com/ninefish051/vaultchain/commit/6c1aeb0fbd313d30c357b0222370c4aac0b72e47",
+        "https://github.com/ninefish051/vaultchain/commit/40e489494a486a558b1d71b1ac03c184c551d918",
+        "https://github.com/ninefish051/vaultchain/commit/6eb1c448fef6d5c92bd784e6a19b81f5dd896431"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "ninefish051/vaultchain",
+      "repository_url": "https://github.com/ninefish051/vaultchain",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:59:41+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2982,6 +3227,41 @@
       },
       "repository": "nuvoraxis/security-audit-lending-pool",
       "repository_url": "https://github.com/nuvoraxis/security-audit-lending-pool",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio",
+        "https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio/commit/1922246b4de4c774043735d04d973582acd4a09d",
+        "https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio/commit/de38fadee217ee1d2832ec2c334f6658abb88c2b",
+        "https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio/commit/fbdbdad1f520409db65d76d376bac889e534d6d1"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Obi1Web3/web3-ecosystem-grants-portfolio",
+      "repository_url": "https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3255,6 +3535,75 @@
       },
       "repository": "phee24/mandatesettle",
       "repository_url": "https://github.com/phee24/mandatesettle",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/popopx-chat/popopx-service-suite",
+        "https://github.com/popopx-chat/popopx-service-suite/commit/08ae8a901ae82552c6bf13247b413326cef56b81",
+        "https://github.com/popopx-chat/popopx-service-suite/commit/e8b0eb24a4708530f8838503c676c94c9e7b8d5f",
+        "https://github.com/popopx-chat/popopx-service-suite/commit/4003bf3658093dc8a28f513901ee0c8841dc89d2"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "popopx-chat/popopx-service-suite",
+      "repository_url": "https://github.com/popopx-chat/popopx-service-suite",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/predgeAI/predge-solana-escrow",
+        "https://github.com/predgeAI/predge-solana-escrow/commit/b90364f444c4432aeb5ac34b77b14aa3d5047d15",
+        "https://github.com/predgeAI/predge-solana-escrow/commit/73be0d606f861b58cbbb87cfcfe166e2bc91bfac"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "predgeAI/predge-solana-escrow",
+      "repository_url": "https://github.com/predgeAI/predge-solana-escrow",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3953,6 +4302,41 @@
       },
       "repository": "Sharon-dev-create/covenant",
       "repository_url": "https://github.com/Sharon-dev-create/covenant",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/shreyakudale/Medx_Privacy-Preserving-Blockchain",
+        "https://github.com/shreyakudale/Medx_Privacy-Preserving-Blockchain/commit/2851a71cc387c6e7a51dbc97a8340d6d7723c28b",
+        "https://github.com/shreyakudale/Medx_Privacy-Preserving-Blockchain/commit/420fee87dc7775dabde78dff956eb1db8d16bb75",
+        "https://github.com/shreyakudale/Medx_Privacy-Preserving-Blockchain/commit/4ecd0cbf87b6493d9674397bafffe9225e430aa1"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "shreyakudale/Medx_Privacy-Preserving-Blockchain",
+      "repository_url": "https://github.com/shreyakudale/Medx_Privacy-Preserving-Blockchain",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5041,8 +5425,8 @@
       "repository": "azkamaulanaaa/Stablecoin-Stability-and-Decentralized-Finance-Risk"
     }
   ],
-  "remaining_unaudited_priority": 1,
+  "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 145
+  "total_audited_unique": 156
 }
