@@ -61,6 +61,69 @@
       "source_readme_available": false,
       "token_contract_verified": false
     },
+    "abhaykumarsahu1/aetherpq": {
+      "analyzed_at_utc": "2026-12-02T07:32:03+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Abhaykumarsahu1/AetherPQ"
+            ],
+            "missing_evidence": "Independent user statistics, external mentions, or real‑world deployments.",
+            "rationale": "Repository shows zero stars, forks, tests, and no external usage evidence; adoption claims are unverified.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/Abhaykumarsahu1/AetherPQ#readme",
+              "https://github.com/dawnwallet/erc4337-wallet"
+            ],
+            "missing_evidence": "Side‑by‑side feature/benchmark comparison with other ERC‑4337 or PQ wallets.",
+            "rationale": "Project lists potential competitors but provides no comparative data or analysis.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Abhaykumarsahu1/AetherPQ#readme",
+              "https://github.com/Abhaykumarsahu1/AetherPQ/commit/d6bb950ab303f053372ae6f5e107c71b5b4d7499"
+            ],
+            "missing_evidence": "Independent performance measurements and security audit reports.",
+            "rationale": "Gas usage and hybrid signature claims are only self‑reported; no external benchmarks or audits.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Abhaykumarsahu1/AetherPQ#readme"
+            ],
+            "missing_evidence": "Information on any native token, its utility, and economic incentives.",
+            "rationale": "No token or economic model is described, so token value capture cannot be assessed.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Abhaykumarsahu1/AetherPQ#readme"
+            ],
+            "missing_evidence": "Third‑party security research quantifying quantum risk to ECDSA wallets.",
+            "rationale": "No independent analysis shows that quantum attacks on current wallets are a pressing issue.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "AetherPQ claims a hybrid quantum‑resistant ERC‑4337 wallet and scanner, but lacks independent evidence of the problem’s relevance, technical advantage, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Abhaykumarsahu1/AetherPQ",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "aceop-001/fiangshi": {
       "analyzed_at_utc": "2026-11-25T06:09:44+00:00",
       "assessment": {
@@ -556,6 +619,69 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Bojest001/Sanctifier",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "calyxmarkets/contracts": {
+      "analyzed_at_utc": "2026-12-02T07:32:03+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/calyxmarkets/contracts#readme"
+            ],
+            "missing_evidence": "Third‑party analytics or on‑chain metrics demonstrating active deployment and user activity.",
+            "rationale": "Contract addresses are shown, but no independent data on usage, transaction volume, or user base is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/corda/corda",
+              "https://github.com/ScopeLift/umbra-protocol"
+            ],
+            "missing_evidence": "Comparative studies or benchmarks against established privacy or DeFi protocols.",
+            "rationale": "Only generic GitHub search matches are listed; no analysis shows how Calyx differs from or outperforms them.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/calyxmarkets/contracts",
+              "https://github.com/calyxmarkets/contracts/commit/68fb32c8a2921b43a550aafdd280a69e94034f19"
+            ],
+            "missing_evidence": "Independent performance or security audits comparing the ZK implementation to alternatives.",
+            "rationale": "Claims of zero‑knowledge proofs, Groth16/PLONK verifiers and Uniswap v4 integration are unverified without benchmarks or peer review.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/calyxmarkets/contracts#readme"
+            ],
+            "missing_evidence": "Documentation of tokenomics, fee structures, or revenue mechanisms.",
+            "rationale": "No token or economic model is described; any claim of value capture is absent.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/calyxmarkets/contracts#readme"
+            ],
+            "missing_evidence": "External studies or reports demonstrating demand for private balances, swaps, or baskets.",
+            "rationale": "Readme asserts a privacy need but provides no independent data or third‑party analysis confirming a market problem.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Calyx contracts claim privacy‑preserving DeFi primitives on Robinhood Chain, but independent evidence for problem relevance, technical edge, competition, token economics, or real adoption is lacking."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "calyxmarkets/contracts",
       "source_readme_available": true,
       "token_contract_verified": false
     },
