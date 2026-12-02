@@ -1225,6 +1225,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "solana:3rzeruhqvalrp8uz8x7vsobf49ezxdemdn4ncqqspump": {
+      "chain": "solana",
+      "contract": "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump",
+      "description_excerpt": "A tribute to Warren Buffett, the legendary Oracle of Omaha. From Wall Street to Solana, decades of wisdom meet the power of meme culture. Markets change, but legends never fade. $RIPB — Forever on-chain. 🕊️",
+      "first_seen": "2026-12-02T16:21:56+00:00",
+      "last_seen": "2026-12-02T16:21:56+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "oracle"
+          ],
+          "id": "oracle-integrity"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "solana:439nprreuaawb4nmfnb8y9ahpekdrr5mpeflse7r6hkj": {
       "chain": "solana",
       "contract": "439nprrEUAawb4nmfnB8Y9AhpEKdRr5MpEfLse7R6HkJ",
@@ -2163,6 +2180,23 @@
       "description_excerpt": "limit orders on pumpfun coins, sealed in a privacy ring until they fill.",
       "first_seen": "2026-11-24T18:58:00+00:00",
       "last_seen": "2026-11-24T18:58:00+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "privacy"
+          ],
+          "id": "privacy-compliance"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
+    "solana:stowgddguz9j4cb79cvz9u3hx7xycqpyu7sowmoncan": {
+      "chain": "solana",
+      "contract": "StowGdDGuz9J4Cb79CvZ9U3hx7XYCqpYU7SowmoNCAn",
+      "description_excerpt": "STOW is a private balance account on Solana Privacy Rings, held in hSOL. Amounts received inside the ring are encrypted, and the balance earns staking yield. A fee paid in $STOW is burned.",
+      "first_seen": "2026-12-02T16:21:56+00:00",
+      "last_seen": "2026-12-02T16:21:56+00:00",
       "matched_problems": [
         {
           "hits": [
