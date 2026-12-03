@@ -61,6 +61,67 @@
       "source_readme_available": false,
       "token_contract_verified": false
     },
+    "abdulwalidal/secure-backup": {
+      "analyzed_at_utc": "2026-12-03T07:36:53+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/abdulwalidal/secure-backup#readme"
+            ],
+            "missing_evidence": "Verified download counts, independent user feedback, or media coverage of actual deployments.",
+            "rationale": "Claims of pre‑built installers and early development lack independent download statistics, user testimonials, or external reviews confirming real‑world use.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/abdulwalidal/secure-backup#readme"
+            ],
+            "missing_evidence": "Third‑party comparative evaluations or feature‑parity studies.",
+            "rationale": "Readme lists advantages over generic tools, but provides no objective side‑by‑side analysis against alternatives such as Restic, Borg, or commercial solutions.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/abdulwalidal/secure-backup#readme"
+            ],
+            "missing_evidence": "Independent security audit reports or benchmark comparisons with peer backup tools.",
+            "rationale": "Encryption scheme, Argon2id key derivation and Tauri‑based UI are described, yet no external security audit, performance benchmark, or code review validates superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/abdulwalidal/secure-backup"
+            ],
+            "missing_evidence": "Any token contract, whitepaper, or tokenomics documentation.",
+            "rationale": "No token, cryptocurrency, or economic model is present in the repository or documentation, so token value capture cannot be claimed.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/abdulwalidal/secure-backup#readme"
+            ],
+            "missing_evidence": "Third‑party studies or surveys showing a gap in existing backup solutions.",
+            "rationale": "Project asserts a need for verified, privacy‑preserving backups, but no independent data or industry reports confirm the problem is unmet.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Secure Backup claims client‑side AES‑256‑GCM encryption, verified restores and Google Drive sync, but no independent evidence of problem relevance, technical advantage, competitor standing, tokenomics or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "abdulwalidal/secure-backup",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "abhaykumarsahu1/aetherpq": {
       "analyzed_at_utc": "2026-12-02T07:32:03+00:00",
       "assessment": {
@@ -930,6 +991,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Chichuzxy/aevum-pay",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "codeswithroh/aevum-clearing-house": {
+      "analyzed_at_utc": "2026-12-03T07:36:53+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/codeswithroh/aevum-clearing-house#readme"
+            ],
+            "missing_evidence": "Third‑party usage statistics, audits, or community adoption evidence.",
+            "rationale": "Live demo links are self‑hosted; there is no independent verification of user numbers, transaction volume, or external usage.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel",
+              "https://github.com/wevm/mppx",
+              "https://github.com/tempoxyz/mpp-specs",
+              "https://github.com/tempoxyz/mpp-rs"
+            ],
+            "missing_evidence": "Objective side‑by‑side evaluation against existing clearing or payment solutions.",
+            "rationale": "Repository lists vague competitor links without any comparative analysis or data.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/codeswithroh/aevum-clearing-house#readme"
+            ],
+            "missing_evidence": "External performance comparisons, security audits, or peer‑reviewed evaluations.",
+            "rationale": "Gas‑saving and netting claims are based on internal measurements; no third‑party benchmarks or audits are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/codeswithroh/aevum-clearing-house#readme"
+            ],
+            "missing_evidence": "Real‑world token economics, market data, or value‑capture mechanisms.",
+            "rationale": "tUSD8 is described as a testnet token with no real value; no evidence of economic capture or token utility is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/codeswithroh/aevum-clearing-house#readme"
+            ],
+            "missing_evidence": "Independent analysis or third‑party reports on agent‑payment gas costs and demand for netting.",
+            "rationale": "Problem statement is only self‑described in the README; no external sources confirm the need for such a clearing house on QDay/Aevum.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Repo describes a multilateral netting prototype for AI‑agent payments on Aevum testnet, but independent evidence for problem relevance, technical edge, competition, token economics, or real adoption is lacking."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "codeswithroh/aevum-clearing-house",
       "source_readme_available": true,
       "token_contract_verified": false
     },
