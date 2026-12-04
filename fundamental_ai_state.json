@@ -2065,6 +2065,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "fiderail/fiderail": {
+      "analyzed_at_utc": "2026-12-04T06:14:42+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/fiderail/fiderail#readme"
+            ],
+            "missing_evidence": "Independent usage statistics, customer case studies, or ecosystem integration confirmations.",
+            "rationale": "No third‑party usage metrics, customer testimonials, or integration evidence are available.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/fiderail/fiderail#readme"
+            ],
+            "missing_evidence": "Objective comparative studies against similar projects or industry benchmarks.",
+            "rationale": "No independent comparison to existing payment guardrail or anti‑sybil solutions is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/fiderail/fiderail#readme"
+            ],
+            "missing_evidence": "Independent performance benchmarks, security audit reports, or peer‑reviewed evaluations.",
+            "rationale": "Claims of novel guardrails and trust radar lack independent benchmarks, security audits, or peer‑reviewed validation.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/fiderail/fiderail#readme"
+            ],
+            "missing_evidence": "Proof of any token economics, revenue model, or value‑capture mechanism, if applicable.",
+            "rationale": "Project states zero token issuance; there is no evidence of any token model or revenue‑capture mechanism.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/fiderail/fiderail#readme"
+            ],
+            "missing_evidence": "Independent market research or third‑party analysis identifying the target problem.",
+            "rationale": "No external sources verify the existence or significance of the problem the project addresses.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "FideRail claims a non‑custodial multi‑chain AI payment guardrail with anti‑sybil trust, but no independent evidence confirms the problem, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "fiderail/fiderail",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "freshstart2066-create/prismdex": {
       "analyzed_at_utc": "2026-12-01T07:29:36+00:00",
       "assessment": {
@@ -2123,6 +2184,68 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "freshstart2066-create/prismdex",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "ibnu3456787/aevum-pay": {
+      "analyzed_at_utc": "2026-12-04T06:14:42+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Ibnu3456787/aevum-pay#readme"
+            ],
+            "missing_evidence": "Verified on‑chain usage statistics, independent user testimonials, or adoption reports.",
+            "rationale": "Demo video and testnet links are internal; no independent user metrics, on‑chain analytics, or external endorsements are presented.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/Ibnu3456787/aevum-pay#readme"
+            ],
+            "missing_evidence": "Objective comparison metrics against verified competing solutions.",
+            "rationale": "Only a list of unrelated GitHub projects is provided; no analysis shows how Aevum Pay outperforms them.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Ibnu3456787/aevum-pay#readme",
+              "https://github.com/Ibnu3456787/aevum-pay/commit/9dfa8b43535995e1571629278e37e69ecc803665"
+            ],
+            "missing_evidence": "External security audits, benchmark comparisons, or peer‑reviewed performance data.",
+            "rationale": "Claims of gasless payments, netting, and attack resistance are unverified outside the repo’s own tests.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Ibnu3456787/aevum-pay#readme"
+            ],
+            "missing_evidence": "Transparent tokenomics, financial projections, or third‑party economic analysis.",
+            "rationale": "No token economics, revenue model, or token‑based incentives are substantiated beyond internal mentions of tUSD8 usage.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Ibnu3456787/aevum-pay#readme"
+            ],
+            "missing_evidence": "Independent market research or user surveys demonstrating demand.",
+            "rationale": "Project states a payment solution need but provides no third‑party validation of the problem’s significance.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Aevum Pay claims stablecoin invoice and AI‑agent payments on Aevum testnet, but no independent evidence confirms its problem relevance, technical edge, competitor standing, token value capture, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Ibnu3456787/aevum-pay",
       "source_readme_available": true,
       "token_contract_verified": false
     }
