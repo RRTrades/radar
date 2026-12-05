@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-04T06:14:31+00:00",
+  "audited_at_utc": "2026-12-05T06:11:01+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -246,6 +246,39 @@
       },
       "repository": "agent402-dev/agent402-toolkit",
       "repository_url": "https://github.com/agent402-dev/agent402-toolkit",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ajidasidiq/nightshift-tagline",
+        "https://github.com/ajidasidiq/nightshift-tagline/commit/e369b40ff9da7c36accdd16db5c0d2c5816f1efb"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "ajidasidiq/nightshift-tagline",
+      "repository_url": "https://github.com/ajidasidiq/nightshift-tagline",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -624,6 +657,40 @@
       },
       "repository": "apoorv-xs/valence-sol-capital-agent",
       "repository_url": "https://github.com/apoorv-xs/valence-sol-capital-agent",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ArwaniSuhud/nightshift-tagline",
+        "https://github.com/ArwaniSuhud/nightshift-tagline/commit/084903053802aaffdada26a1b71f2cccd8a7d256",
+        "https://github.com/ArwaniSuhud/nightshift-tagline/commit/82592fae9506e5b4f3d4f339931c4f35f4ef349e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "ArwaniSuhud/nightshift-tagline",
+      "repository_url": "https://github.com/ArwaniSuhud/nightshift-tagline",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1283,6 +1350,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/DefiAudit0x/smart-contract-auditor",
+        "https://github.com/DefiAudit0x/smart-contract-auditor/commit/892f9f8b0efc54dd509e9ad68d7bd5858a14172f",
+        "https://github.com/DefiAudit0x/smart-contract-auditor/commit/330165b45cb961189f6f292fa01882d1b20faf45",
+        "https://github.com/DefiAudit0x/smart-contract-auditor/commit/b00ab1eb4b42eb01417611345388c702d79f52d7"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 1,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "DefiAudit0x/smart-contract-auditor",
+      "repository_url": "https://github.com/DefiAudit0x/smart-contract-auditor",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-29T06:08:56+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1518,6 +1620,74 @@
       },
       "repository": "DrianOps/BinaryLiquid",
       "repository_url": "https://github.com/DrianOps/BinaryLiquid",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675",
+        "https://github.com/dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/commit/4c87430a6cab016a429b830fdb75d6e6f9235312",
+        "https://github.com/dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/commit/3b9c4271238ea3bbba535c44841c8d7439284ec0",
+        "https://github.com/dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/commit/3e3457c5a2f515caaf9db48ac804489eabf2dd14"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675",
+      "repository_url": "https://github.com/dyn92/u-nightshift-ai-the-nightshift-tagline-contest-7041a675",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/EignaLabs/eigna-bots",
+        "https://github.com/EignaLabs/eigna-bots/commit/1dd3b67f41035e412e8d1db02ac3af656eabf28a"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "EignaLabs/eigna-bots",
+      "repository_url": "https://github.com/EignaLabs/eigna-bots",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -2391,6 +2561,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/intelli-collective/ChainOps",
+        "https://github.com/intelli-collective/ChainOps/commit/2a06a58ef6b4cb4a331cfed737b0ce9f1b19abd4",
+        "https://github.com/intelli-collective/ChainOps/commit/68a0a9a83b22c62f7fa2e2a291e6150340178a4d",
+        "https://github.com/intelli-collective/ChainOps/commit/2061a9d125f7c90f6b5fc58386cfb887383fd924"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "intelli-collective/ChainOps",
+      "repository_url": "https://github.com/intelli-collective/ChainOps",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-03T07:36:40+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3222,6 +3427,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/linjiangyu52-coder/nightshift-tagline-contest",
+        "https://github.com/linjiangyu52-coder/nightshift-tagline-contest/commit/9cbf692ccfbfdd04f0faa923ecbb9f24aa51f4c5",
+        "https://github.com/linjiangyu52-coder/nightshift-tagline-contest/commit/0dc77c0c9fb4d2142cc4bd87c83fd3c625e93ca8",
+        "https://github.com/linjiangyu52-coder/nightshift-tagline-contest/commit/555e5fd2c91c1f56ab00e5e4ca608730b4f9d32d"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "linjiangyu52-coder/nightshift-tagline-contest",
+      "repository_url": "https://github.com/linjiangyu52-coder/nightshift-tagline-contest",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-25T06:09:32+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3568,6 +3808,41 @@
       },
       "repository": "MotechAudit/motech-audit-security-skills",
       "repository_url": "https://github.com/MotechAudit/motech-audit-security-skills",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/mrfinch21/nightshift-tagline",
+        "https://github.com/mrfinch21/nightshift-tagline/commit/51532849826d42c4ac57f2c3935910703c6d5735",
+        "https://github.com/mrfinch21/nightshift-tagline/commit/0355555d86216098f7eb953cf63adc6aca6997d9",
+        "https://github.com/mrfinch21/nightshift-tagline/commit/449e797e8e9377da04d070179a7a4b98e3621530"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": false,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "mrfinch21/nightshift-tagline",
+      "repository_url": "https://github.com/mrfinch21/nightshift-tagline",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4400,6 +4675,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/RagoSpams/Chart",
+        "https://github.com/RagoSpams/Chart/commit/ba94a910e10960699466b1324127091b64607d43",
+        "https://github.com/RagoSpams/Chart/commit/f3838e8af06222d1d42164a4bdd359668a268192",
+        "https://github.com/RagoSpams/Chart/commit/2dbc1a4ea514d7e9bba885ec9cf1bb22d5fd8883"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "RagoSpams/Chart",
+      "repository_url": "https://github.com/RagoSpams/Chart",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-25T06:09:32+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4920,6 +5230,40 @@
       },
       "repository": "sameer-dhakad/ap2-gateway",
       "repository_url": "https://github.com/sameer-dhakad/ap2-gateway",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/SARIP-afk/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry",
+        "https://github.com/SARIP-afk/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry/commit/0f889c73baa6dc92b4d584fe3bdfb4eb79f98a3a",
+        "https://github.com/SARIP-afk/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry/commit/f124e387d161b4bb9a6fb79e2f35c804061c6667"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "SARIP-afk/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry",
+      "repository_url": "https://github.com/SARIP-afk/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5545,6 +5889,41 @@
       },
       "repository": "Suyash2613/damn-vulnerable-defi-security",
       "repository_url": "https://github.com/Suyash2613/damn-vulnerable-defi-security",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/TARBot-OSS/TARVeri-bot",
+        "https://github.com/TARBot-OSS/TARVeri-bot/commit/b1f0fe843f33ce5fbc0afb44800717b229f6d4b6",
+        "https://github.com/TARBot-OSS/TARVeri-bot/commit/eedc09bd9dd9e043b5e6e3b07973506e453e0f3c",
+        "https://github.com/TARBot-OSS/TARVeri-bot/commit/918f3eb2c7dbd89f705423a2165642b15bdd8e74"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 2,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "TARBot-OSS/TARVeri-bot",
+      "repository_url": "https://github.com/TARBot-OSS/TARVeri-bot",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6426,8 +6805,8 @@
       "repository": "linepodx-cmd/orbinum-tesnet"
     }
   ],
-  "remaining_unaudited_priority": 1,
+  "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 185
+  "total_audited_unique": 196
 }
