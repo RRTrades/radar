@@ -377,15 +377,15 @@
       "token_contract_verified": false
     },
     "apelevel/whisper": {
-      "analyzed_at_utc": "2026-11-20T22:20:40+00:00",
+      "analyzed_at_utc": "2026-12-06T06:08:36+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Independent usage metrics, case studies, or community reports.",
-            "rationale": "No evidence of real users, integrations, or adoption beyond the repository itself.",
+            "missing_evidence": "User metrics, audit reports, or case studies",
+            "rationale": "No independent proof of users, audits, or real‑world deployment",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
@@ -393,36 +393,36 @@
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Independent comparison showing how this project differs from or outperforms listed competitors.",
-            "rationale": "Only unvalidated search matches are listed; no evidence of direct competition or superiority.",
+            "missing_evidence": "Comparative study showing advantages or differences",
+            "rationale": "Only unverified search matches are listed; no analysis of competitors",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Benchmarks, audits, or comparative studies of the infrastructure.",
-            "rationale": "No third‑party evaluation of the claimed technical features or safeguards.",
+            "missing_evidence": "Performance metrics, architecture details, or third‑party evaluations",
+            "rationale": "No independent benchmarks or technical comparisons are provided",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Token specifications, economic models, or third‑party analysis of value capture.",
-            "rationale": "No token contract, economics, or value‑capture mechanisms are documented or verified.",
+            "missing_evidence": "Token contract address, tokenomics documentation, or economic analysis",
+            "rationale": "No token contract, tokenomics, or financial model is presented",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Independent analysis or reports describing the Whisper Market problem.",
-            "rationale": "No external sources verify a market need or problem being solved.",
+            "missing_evidence": "Evidence of market need or user pain points",
+            "rationale": "Problem the project solves is not independently demonstrated",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "The repository claims to provide open‑source infrastructure for a Whisper Market linking game events to Polygon, but there is no independent evidence of a real problem, technical edge, competition, token economics, or user adoption."
+        "summary": "The Whisper repo claims to provide open‑source market infrastructure for a game, but no independent evidence of problem, technical edge, competition, token economics, or adoption is provided."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -1257,41 +1257,52 @@
       "token_contract_verified": false
     },
     "dhruptel/ubc-2026-probability-oracle": {
-      "analyzed_at_utc": "2026-11-20T22:59:53+00:00",
+      "analyzed_at_utc": "2026-12-06T06:08:36+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
-            "citations": [],
-            "missing_evidence": "Independent usage statistics, third‑party analytics, or user testimonials",
-            "rationale": "Demo links and transaction hashes are unverified and not corroborated by external usage metrics.",
+            "citations": [
+              "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
+            ],
+            "missing_evidence": "Third‑party usage statistics or independent user testimonials",
+            "rationale": "User adoption claims rely on internal demo links; no external usage metrics are available.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
-            "citations": [],
-            "missing_evidence": "Objective comparison studies or head‑to‑head tests",
-            "rationale": "Potential competitors are listed without analysis of relative performance or features.",
+            "citations": [
+              "https://github.com/tacoinfra/harbinger",
+              "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
+            ],
+            "missing_evidence": "Objective side‑by‑side evaluation against alternatives",
+            "rationale": "Only speculative competitor links are provided; no comparative analysis is shown.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
-            "citations": [],
-            "missing_evidence": "Benchmarks, audits, or peer reviews from independent entities",
-            "rationale": "Claims of unique architecture and low‑cost gas usage lack third‑party validation.",
+            "citations": [
+              "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
+            ],
+            "missing_evidence": "Independent performance tests or peer reviews",
+            "rationale": "Claims of low‑cost gas and unique architecture lack external validation or benchmarks.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
-            "citations": [],
-            "missing_evidence": "Audited financial models or on‑chain fee data",
-            "rationale": "No verifiable data on token economics, fee collection, or value capture mechanisms.",
+            "citations": [
+              "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
+            ],
+            "missing_evidence": "Independent tokenomics audit or market data",
+            "rationale": "No verifiable token model, economics, or demand data are presented.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
-            "citations": [],
-            "missing_evidence": "Independent market analysis or user demand data",
-            "rationale": "No external sources confirm a genuine need for this oracle solution.",
+            "citations": [
+              "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
+            ],
+            "missing_evidence": "Independent market analysis or user research",
+            "rationale": "No third‑party sources confirm the market need or problem being solved.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "The repository claims to provide a probability oracle linking Gemini prediction markets to Arc testnet contracts, with AI agent insurance demos, but no independent evidence verifies the problem addressed, technical edge, competition, token economics, or real adoption."
+        "summary": "The repo claims a probability oracle linking Gemini prediction markets to Arc testnet, with AI agents and a demo pool, but no independent evidence verifies its problem relevance, technical edge, competitor standing, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
