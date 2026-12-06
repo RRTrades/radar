@@ -1190,6 +1190,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "solana:2anl2q7ocgfjxm9fyzfoigacvatuyteg4xih2fzjfr8v": {
+      "chain": "solana",
+      "contract": "2aNL2q7oCGfjXm9fyZFoiGAcvatUYTEG4xiH2fZjFR8V",
+      "description_excerpt": "QLOUD (Quantum Cloud) is a self-custody app on Solana for holding and moving money across chains, with a quantum vault for what you keep long term.\n\nQuantum vault: a second lock on your funds that doesn't rely on your wallet key. Every withdrawal also needs a one-time hash-based signature (WOTS+ under a Merkle tree), made in your browser and verifi",
+      "first_seen": "2026-12-06T19:52:59+00:00",
+      "last_seen": "2026-12-06T19:52:59+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "stablecoin"
+          ],
+          "id": "stablecoin-resilience"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "solana:2fys4vapfj4ersggpfdfzmv1wvxnyiltznej84ms6tlh": {
       "chain": "solana",
       "contract": "2FYs4vApfj4ErsggpFDfzMv1WvxnyiLtzNEj84mS6TLh",
