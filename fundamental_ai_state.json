@@ -1,5 +1,68 @@
 {
   "entries": {
+    "0xdopewilly/veto": {
+      "analyzed_at_utc": "2026-12-07T06:31:49+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/0xdopewilly/veto#readme"
+            ],
+            "missing_evidence": "Independent usage metrics, third‑party analytics, or audit of the claimed live demo activity.",
+            "rationale": "Adoption numbers (e.g., 172 decisions) are self‑reported in the README with no external verification or analytics.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel"
+            ],
+            "missing_evidence": "Objective side‑by‑side evaluations against identified competitors.",
+            "rationale": "Only a list of loosely related GitHub projects is given; no comparative analysis or evidence of superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/0xdopewilly/veto#readme",
+              "https://github.com/0xdopewilly/veto/commit/2b7870491c6219771fc55d1854ef32d8d10d6395"
+            ],
+            "missing_evidence": "Independent security audits, benchmark results, or peer‑reviewed analysis of the enclave AI screening.",
+            "rationale": "Repository shows code for caps and enclave integration, but no third‑party validation of security, performance, or correctness.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/0xdopewilly/veto"
+            ],
+            "missing_evidence": "Token contract code, distribution plan, or economic model.",
+            "rationale": "The repository contains no token contract, tokenomics, or any mechanism for value capture; claim of token value is unsupported.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/0xdopewilly/veto#readme"
+            ],
+            "missing_evidence": "Independent studies or industry reports on AI‑driven payment fraud.",
+            "rationale": "No external data confirming AI‑agent payment fraud is an unresolved issue; only internal description is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Veto is a NEAR vault that adds AI enclave screening to payments; all problem statements, technical claims, competitor relevance, token economics and adoption figures lack independent verification."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "0xdopewilly/veto",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "aaron11998/mev-protection-scanner": {
       "analyzed_at_utc": "2026-12-05T06:11:12+00:00",
       "assessment": {
@@ -1380,15 +1443,15 @@
       "token_contract_verified": false
     },
     "ekenmisireyakakum/anagu": {
-      "analyzed_at_utc": "2026-11-20T22:59:53+00:00",
+      "analyzed_at_utc": "2026-12-07T06:31:49+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Independent adoption reports, user metrics, or case studies",
-            "rationale": "No external proof of pilots, users, or deployments beyond the repo itself",
+            "missing_evidence": "Third‑party validation of deployments, user metrics, or partnership announcements.",
+            "rationale": "No independent evidence of pilots, users, or partnerships is presented; readme claims are unverified.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
@@ -1396,36 +1459,34 @@
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Independent comparison of features, performance, and adoption with listed competitors",
-            "rationale": "Only unverified search matches listed; no side‑by‑side evaluation provided",
+            "missing_evidence": "Objective market or technical comparison studies between ANAGU and established land‑registry or oracle platforms.",
+            "rationale": "Only raw GitHub links to unrelated projects are provided; no analysis shows how ANAGU compares to existing solutions.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Performance/security audits, comparative technical analyses",
-            "rationale": "No benchmarks, audits, or third‑party validation of the claimed tech stack advantages",
+            "missing_evidence": "Independent security audits, performance benchmarks, or comparative analyses of the chosen technologies.",
+            "rationale": "Technical stack is listed without third‑party benchmarks, audits, or performance metrics to substantiate superiority.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
-            "citations": [
-              "https://github.com/Ekenmisireyakakum/Anagu"
-            ],
-            "missing_evidence": "Token specifications, whitepaper, or market data",
-            "rationale": "Repository contains no token contract or economic model to assess value capture",
+            "citations": [],
+            "missing_evidence": "Token contract, economic design documents, or any token‑related disclosures.",
+            "rationale": "No token or economic model is described, so token‑value capture cannot be evaluated.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Independent studies or reports on Lagos land title challenges",
-            "rationale": "No external data confirming the land title registration problem or need for blockchain solution",
+            "missing_evidence": "Independent studies or reports on land‑title registration challenges in Lagos/Nigeria.",
+            "rationale": "Project description asserts a land‑title issue but provides no external data confirming the problem’s scope or urgency.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "ANAGU claims a blockchain‑GIS‑NFT land title system for Lagos, but no independent evidence supports its problem relevance, technical edge, competitor standing, token economics, or real adoption."
+        "summary": "ANAGU claims a blockchain‑GIS‑NFT land title platform, yet no independent evidence supports the problem relevance, technical edge, competitor standing, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",

@@ -1,9 +1,44 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-06T06:08:26+00:00",
+  "audited_at_utc": "2026-12-07T06:31:35+00:00",
   "audited_count": 11,
   "entries": [
+    {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/0xdopewilly/veto",
+        "https://github.com/0xdopewilly/veto/commit/2b7870491c6219771fc55d1854ef32d8d10d6395",
+        "https://github.com/0xdopewilly/veto/commit/4d28851062c801abc2d603e9b79dfb042283303d",
+        "https://github.com/0xdopewilly/veto/commit/61300fb64f92b2004b5e7ac4e971524ac87c573a"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 2,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "0xdopewilly/veto",
+      "repository_url": "https://github.com/0xdopewilly/veto",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
     {
       "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
@@ -1931,13 +1966,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:43:45+00:00",
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai",
-        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/d29c2004297e9487b55510a70a70fd8697ad84b7",
-        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/2f577e48265fae5d91003e48e0d783d95fbb1a4e",
-        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/66e18ac14cee451baf56b76e78c0259065dd673f"
+        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/8e87d9a9c47c5277e15af137a456c4bc90d8fe91",
+        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/34cb6463f145827a6c1b13b3b81789d2f8ca5176",
+        "https://github.com/elon00/ethmumbai-erc4337-paymaster-ai/commit/8dfc06a97d14ed17c92a84225ba6c62290ef27cf"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -1966,13 +2001,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:43:45+00:00",
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/elon00/hashkey-crosschain-bridge-ai",
-        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/f4accb3132cafeabab28055520ce29c52a026002",
-        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/c08248e06cb75b106f35425945ea8029de765037",
-        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/f4b98cc6965c7725e68d9fb5158e9c187cd2a8f0"
+        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/dd8633ba4d1c646ec9aca9da1c26ddf4245a3971",
+        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/cc780729c9074f781f31c7cbcff9f48ca5f3621a",
+        "https://github.com/elon00/hashkey-crosschain-bridge-ai/commit/6cb1d5c05784f6d9fae6cc639d0b6341a9b091b5"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2106,12 +2141,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:43:45+00:00",
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/ergrato-dev/bc-smartcontracts",
-        "https://github.com/ergrato-dev/bc-smartcontracts/commit/f074823ed178e1d433890a00b8a1f1a4e25c879f",
-        "https://github.com/ergrato-dev/bc-smartcontracts/commit/3efd80c82e7b2b60581ce3019610ed20d07fd38a"
+        "https://github.com/ergrato-dev/bc-smartcontracts/commit/d7f19c35d25f27e14f0f57df85c579467f96465a",
+        "https://github.com/ergrato-dev/bc-smartcontracts/commit/179bc95b4446f605870867d53ed0caeb62af2c34",
+        "https://github.com/ergrato-dev/bc-smartcontracts/commit/10557f7157490a023ceef35e82274506b7e6a0a9"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2132,7 +2168,7 @@
         "has_readme_at_root": true,
         "has_source_directory_at_root": false,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 2
+        "recent_commit_objects_returned": 3
       },
       "repository": "ergrato-dev/bc-smartcontracts",
       "repository_url": "https://github.com/ergrato-dev/bc-smartcontracts",
@@ -3320,6 +3356,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/khoap1220-hue/a2a-x402-guard-mcp",
+        "https://github.com/khoap1220-hue/a2a-x402-guard-mcp/commit/a5417fb9893697bb913e9f9dca9b3b1c2b946d95",
+        "https://github.com/khoap1220-hue/a2a-x402-guard-mcp/commit/83525d4f6946639f9dfff8c00c93ebeb1a05ae5e",
+        "https://github.com/khoap1220-hue/a2a-x402-guard-mcp/commit/edc2020abc7ea1a2797683f5e13f8780f0c09476"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "khoap1220-hue/a2a-x402-guard-mcp",
+      "repository_url": "https://github.com/khoap1220-hue/a2a-x402-guard-mcp",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-30T06:31:17+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3874,6 +3945,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/makeporium/s2scan-satellite-collision-avoidance",
+        "https://github.com/makeporium/s2scan-satellite-collision-avoidance/commit/4d86142acdece4de60af43bf6c160695845c5572",
+        "https://github.com/makeporium/s2scan-satellite-collision-avoidance/commit/79eb86e14c22b1365513394725680f303d0e4a95",
+        "https://github.com/makeporium/s2scan-satellite-collision-avoidance/commit/97fab64ca7047762bb09fe8c349e6e5a8cebe1ce"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "makeporium/s2scan-satellite-collision-avoidance",
+      "repository_url": "https://github.com/makeporium/s2scan-satellite-collision-avoidance",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-21T06:04:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4080,6 +4186,39 @@
       },
       "repository": "mrfinch21/nightshift-tagline",
       "repository_url": "https://github.com/mrfinch21/nightshift-tagline",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/mstfmert/dongu-showcase",
+        "https://github.com/mstfmert/dongu-showcase/commit/e5c6e920e4d898126cee2b83e62441fab7d1ac28"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "mstfmert/dongu-showcase",
+      "repository_url": "https://github.com/mstfmert/dongu-showcase",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6340,6 +6479,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/theluckystrike/debridge-dln-crosschain-mcp",
+        "https://github.com/theluckystrike/debridge-dln-crosschain-mcp/commit/875e0729bcc933da7547677122753d88f2339c38"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "theluckystrike/debridge-dln-crosschain-mcp",
+      "repository_url": "https://github.com/theluckystrike/debridge-dln-crosschain-mcp",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-26T06:08:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6826,6 +6998,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/web3from2distribution-source/smart-contract-audit-research",
+        "https://github.com/web3from2distribution-source/smart-contract-audit-research/commit/372c2e9bc7ff5b849b7d0b702f964a72a4ff7a8f",
+        "https://github.com/web3from2distribution-source/smart-contract-audit-research/commit/fb763bfdee6714edb80000690b67c0c736a1e93f",
+        "https://github.com/web3from2distribution-source/smart-contract-audit-research/commit/4fcbd633d75baa00820703066f110f680a329eba"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "web3from2distribution-source/smart-contract-audit-research",
+      "repository_url": "https://github.com/web3from2distribution-source/smart-contract-audit-research",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-29T06:08:56+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6999,6 +7206,76 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/zalechan1/celo-gatekeeper-wallet",
+        "https://github.com/zalechan1/celo-gatekeeper-wallet/commit/68f6b339439eb4478b7dd850bae85c80469dc7e4",
+        "https://github.com/zalechan1/celo-gatekeeper-wallet/commit/0f56d32ee9932c8fd64cf6e3de187f641850735a",
+        "https://github.com/zalechan1/celo-gatekeeper-wallet/commit/3fb33ca06b90e10410a29380b63550b1f9fa0340"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "zalechan1/celo-gatekeeper-wallet",
+      "repository_url": "https://github.com/zalechan1/celo-gatekeeper-wallet",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-07T06:31:35+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Zerovant-Labs/ZekCap",
+        "https://github.com/Zerovant-Labs/ZekCap/commit/60cbab13a67cd3e8fa93ede01d1ceade0608ccea",
+        "https://github.com/Zerovant-Labs/ZekCap/commit/d197c7fb8477351fd576fc0f9f4324d3aa2ca5ce",
+        "https://github.com/Zerovant-Labs/ZekCap/commit/edebd73a67b085f86a4c8a85f6dcb2da04cbc8b0"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Zerovant-Labs/ZekCap",
+      "repository_url": "https://github.com/Zerovant-Labs/ZekCap",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-27T06:13:17+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -7150,5 +7427,5 @@
   "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 206
+  "total_audited_unique": 214
 }
