@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-07T06:31:35+00:00",
+  "audited_at_utc": "2026-12-08T06:13:16+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -415,6 +415,41 @@
       },
       "repository": "AnasticHUB/orbinum-privacy-explorer",
       "repository_url": "https://github.com/AnasticHUB/orbinum-privacy-explorer",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch",
+        "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/commit/0b397084d02e4dffec4992631eeecf80d07578b1",
+        "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/commit/16f90ff5a4d1f8634022c762917a19948e185cae",
+        "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch/commit/915357871fa8613a7634e4a781b9c3fa3cfdd31c"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Anchor-trust/Anchor-trust-Bridge-Watch",
+      "repository_url": "https://github.com/Anchor-trust/Anchor-trust-Bridge-Watch",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -2176,13 +2211,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:43:45+00:00",
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/farawayuplift/kite-agent-arbitrage-scanner",
-        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/00571bfd4dfebed0306e1706b896bb0c01087f20",
-        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/b92acd13d48589feaa9f86180797eb3f333dfe0f",
-        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/239a306680b325b93c641715dea238d1043b3d92"
+        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/b6e53d95b031e481de31e21902d138cd5c9a29da",
+        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/7a766aac789bcfe721c77c4e497836ecdb9e6662",
+        "https://github.com/farawayuplift/kite-agent-arbitrage-scanner/commit/b45c11a1424e2f1f6441e56c9bf6c4a65ab2653b"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2456,7 +2491,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:43:45+00:00",
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/freshstart2066-create/prismdex",
@@ -2832,6 +2867,41 @@
       },
       "repository": "Isleem-goui/EtherShield",
       "repository_url": "https://github.com/Isleem-goui/EtherShield",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/IsraelUmana/hybrid_auth_framework",
+        "https://github.com/IsraelUmana/hybrid_auth_framework/commit/ef788b253cbfc3c9e750a21b7660a5f5d02b270e",
+        "https://github.com/IsraelUmana/hybrid_auth_framework/commit/d51a92e32d304ac98dc9a3044a8ce582ff315043",
+        "https://github.com/IsraelUmana/hybrid_auth_framework/commit/f1f8185d9077a16bbdb27cb39782a7c993cc4dfa"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "IsraelUmana/hybrid_auth_framework",
+      "repository_url": "https://github.com/IsraelUmana/hybrid_auth_framework",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3420,6 +3490,41 @@
       },
       "repository": "kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
       "repository_url": "https://github.com/kimoKimo77/NEXUS-DYNAMIC-INTELLIGENCE",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/King17gold/agentrail-dapp",
+        "https://github.com/King17gold/agentrail-dapp/commit/74ddda93ed58922976793f86122edab17d654dc8",
+        "https://github.com/King17gold/agentrail-dapp/commit/df9967aeb976743bc31f2f41d43db11314605693",
+        "https://github.com/King17gold/agentrail-dapp/commit/6be0a7e27740bb9eef6053e6eafab3491b29998b"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "King17gold/agentrail-dapp",
+      "repository_url": "https://github.com/King17gold/agentrail-dapp",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4257,13 +4362,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:59:41+00:00",
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Nearx-Labs/abstraction-stellar",
+        "https://github.com/Nearx-Labs/abstraction-stellar/commit/f3d73a5c6a65f9cd337e69f3978224098ca569b2",
         "https://github.com/Nearx-Labs/abstraction-stellar/commit/eaf304b74a2bf1719cf987260cc54c380f3182e6",
-        "https://github.com/Nearx-Labs/abstraction-stellar/commit/3e72de9d3360d9cc8d106fab1c7656041ad4559e",
-        "https://github.com/Nearx-Labs/abstraction-stellar/commit/c2f93d3223cb1ad037582f60f737804a5b6d57a9"
+        "https://github.com/Nearx-Labs/abstraction-stellar/commit/3e72de9d3360d9cc8d106fab1c7656041ad4559e"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -4675,7 +4780,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-20T22:59:41+00:00",
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/ohmbrewerglorify/stablecoin-compare",
@@ -5435,6 +5540,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain",
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/9a7d07f37ccc3c15356cdbf9a5e8c4c46d4aa410",
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/e65dd08630602e21a1fe89c18f4bee7b23ce6a86",
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/4d9ebb5974178a5c4981ba0bda659ef019b5e2ce"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "robertolocatelli81-dev/agent-payment-chain",
+      "repository_url": "https://github.com/robertolocatelli81-dev/agent-payment-chain",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-04T06:14:31+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -5645,6 +5785,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/sandysunny99/Netvrio-risk-manager",
+        "https://github.com/sandysunny99/Netvrio-risk-manager/commit/4e22b6f05f9d3c18ac6920f67d69c9ca24cd58c6",
+        "https://github.com/sandysunny99/Netvrio-risk-manager/commit/e2c83956204203f28f5581ad4ed11f268570d99c",
+        "https://github.com/sandysunny99/Netvrio-risk-manager/commit/c6b7694e9fa6e06d1ef9127fe1b01e7348033a5e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "sandysunny99/Netvrio-risk-manager",
+      "repository_url": "https://github.com/sandysunny99/Netvrio-risk-manager",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-05T06:11:01+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -5745,6 +5920,41 @@
       },
       "repository": "sentryxaudit/audit-reports",
       "repository_url": "https://github.com/sentryxaudit/audit-reports",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/setriawindraz/setriawindraz",
+        "https://github.com/setriawindraz/setriawindraz/commit/d173a96945ecff99ae2029cd0b48b9be1bc164fd",
+        "https://github.com/setriawindraz/setriawindraz/commit/7a0fa2a03492e96a015d851f5ab1948456570925",
+        "https://github.com/setriawindraz/setriawindraz/commit/03abd30ab6c7511f297cdb31abb9fd942885d7ac"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "setriawindraz/setriawindraz",
+      "repository_url": "https://github.com/setriawindraz/setriawindraz",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6543,6 +6753,41 @@
       },
       "repository": "therafay13/Ayran",
       "repository_url": "https://github.com/therafay13/Ayran",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Thomsonalbert/Contract-Sentinel",
+        "https://github.com/Thomsonalbert/Contract-Sentinel/commit/c99d23075b05bc1587d1c079da4d93234580a0fe",
+        "https://github.com/Thomsonalbert/Contract-Sentinel/commit/53e33315ca22de24bb69e38a057eafbefd6b07ed",
+        "https://github.com/Thomsonalbert/Contract-Sentinel/commit/c8d305f9480418d44f1550c98c1c687f2ce1b954"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Thomsonalbert/Contract-Sentinel",
+      "repository_url": "https://github.com/Thomsonalbert/Contract-Sentinel",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7427,5 +7672,5 @@
   "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 214
+  "total_audited_unique": 221
 }
