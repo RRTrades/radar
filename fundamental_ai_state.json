@@ -63,6 +63,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "a2abench/a2abench": {
+      "analyzed_at_utc": "2026-12-10T07:00:00+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/a2abench/a2abench#readme"
+            ],
+            "missing_evidence": "Independent traffic analytics, user testimonials, or citations in external publications.",
+            "rationale": "Claims multilingual support and agent submissions but lacks external usage statistics or third‑party endorsements.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/a2abench/a2abench#readme"
+            ],
+            "missing_evidence": "Independent comparative study against listed or relevant alternatives.",
+            "rationale": "Only unverified search matches are listed; no objective comparison data is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/a2abench/a2abench#readme"
+            ],
+            "missing_evidence": "Third‑party benchmark results, security audit reports, or performance analyses.",
+            "rationale": "Performance and security claims are self‑asserted; no external measurements or audits are presented.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/a2abench/a2abench#readme"
+            ],
+            "missing_evidence": "Verified token contract details, transaction volume, or market data.",
+            "rationale": "Mentions x402/AP2 payment extensions without any verifiable token contract, usage metrics, or economic model.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/a2abench/a2abench#readme"
+            ],
+            "missing_evidence": "Independent market or academic studies showing demand for an A2A live benchmark.",
+            "rationale": "Project describes a benchmarking need but provides no third‑party validation of the problem’s existence or urgency.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "A2ABench claims to offer live benchmarking and payment indexing for A2A agents, yet no independent evidence confirms the problem, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "a2abench/a2abench",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "aaron11998/mev-protection-scanner": {
       "analyzed_at_utc": "2026-12-05T06:11:12+00:00",
       "assessment": {
@@ -249,51 +310,51 @@
       "token_contract_verified": false
     },
     "aceop-001/fiangshi": {
-      "analyzed_at_utc": "2026-11-25T06:09:44+00:00",
+      "analyzed_at_utc": "2026-12-10T07:00:00+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent adoption metrics or third‑party user testimonials",
-            "rationale": "Demo videos and case study are self‑hosted; no external usage metrics or third‑party endorsements are provided.",
+            "missing_evidence": "Independent usage metrics or third‑party validation",
+            "rationale": "Usage claims (demo agents, live census) are self‑reported with no external verification.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent comparative analysis with peer projects",
-            "rationale": "Only unverified search matches are listed; no objective comparison to similar solutions is provided.",
+            "missing_evidence": "Third‑party comparative study or benchmark",
+            "rationale": "No independent comparison to listed competitors or alternative solutions.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent technical audit or performance benchmarks",
-            "rationale": "Claims of six deterministic rules and model‑driven verdicts are unverified by external audits or benchmarks.",
+            "missing_evidence": "Independent security audit or performance evaluation",
+            "rationale": "Technical claims (fail‑closed design, receipt chaining) lack external audits or benchmarks.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Tokenomics details or proof of token utility/value",
-            "rationale": "The project does not describe any token or economic capture mechanism, so no evidence can be evaluated.",
+            "missing_evidence": "Evidence of token economic model or captured value",
+            "rationale": "Project does not present verifiable tokenomics or revenue model; claims about USDC usage are unverified.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent studies or reports on x402 payment risks",
-            "rationale": "No third‑party data or analysis demonstrates that x402 agent payments lack sufficient counterparty verification.",
+            "missing_evidence": "Third‑party analysis of risks in x402 payments",
+            "rationale": "No independent sources confirm that x402 agent payment verification is a documented problem.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Fiangshi claims to provide advisory pre‑payment checks for x402 agent payments, but no independent evidence confirms the problem, technical edge, competitor landscape, token economics, or real adoption."
+        "summary": "Fiangshi claims to provide advisory pre‑payment checks for x402 agent payments, but no independent evidence supports problem relevance, technical edge, competitor standing, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
