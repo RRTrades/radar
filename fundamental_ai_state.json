@@ -688,6 +688,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "barisparlakk/chaingravity": {
+      "analyzed_at_utc": "2026-12-11T06:49:43+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/barisparlakk/ChainGravity#readme"
+            ],
+            "missing_evidence": "External usage statistics or third‑party adoption reports.",
+            "rationale": "Adoption metrics are presented without corroborating user or market data from outside the project.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/barisparlakk/ChainGravity#readme"
+            ],
+            "missing_evidence": "Objective side‑by‑side analysis against listed projects.",
+            "rationale": "Potential competitors are listed without any comparative evaluation or evidence of advantage.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/barisparlakk/ChainGravity#readme"
+            ],
+            "missing_evidence": "Third‑party validation or comparative performance analysis.",
+            "rationale": "Methodology and fingerprinting are described, but no external benchmarks or audits prove superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/barisparlakk/ChainGravity#readme"
+            ],
+            "missing_evidence": "Independent audit of token holdings and liquidity figures.",
+            "rationale": "Claims about token value on Solana rely solely on internal calculations; no external verification is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/barisparlakk/ChainGravity#readme"
+            ],
+            "missing_evidence": "Independent studies or market data confirming the significance of ghost bridges.",
+            "rationale": "The repo only asserts a cross‑chain liquidity issue without external data or third‑party verification.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "ChainGravity claims to measure cross‑chain token liquidity on Solana, but no independent evidence validates its problem relevance, technical edge, competitor standing, token value capture, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "barisparlakk/ChainGravity",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "bechir-kh/ethershield": {
       "analyzed_at_utc": "2026-11-23T06:17:56+00:00",
       "assessment": {
@@ -872,6 +933,69 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Bojest001/Sanctifier",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "buanakeling12/soroban-sentinel": {
+      "analyzed_at_utc": "2026-12-11T06:49:43+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/buanakeling12/soroban-sentinel"
+            ],
+            "missing_evidence": "Independent user testimonials, integration announcements, or usage metrics.",
+            "rationale": "No external references, user counts, or third‑party endorsements are provided to confirm adoption.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/buanakeling12/soroban-sentinel",
+              "https://github.com/ConsenSysDiligence/smart-contract-best-practices"
+            ],
+            "missing_evidence": "Independent comparative study or usage statistics versus competitors.",
+            "rationale": "No evidence is presented that compares Soroban Sentinel to listed competitors or demonstrates superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/buanakeling12/soroban-sentinel",
+              "https://github.com/ConsenSysDiligence/mythril"
+            ],
+            "missing_evidence": "Performance metrics, feature comparisons, or independent security audits.",
+            "rationale": "The repository provides no benchmarks or third‑party validation that its scanner outperforms alternatives.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/buanakeling12/soroban-sentinel"
+            ],
+            "missing_evidence": "Token contract, whitepaper, or any financial incentive structure.",
+            "rationale": "The project description and repository contain no token, economic model, or value‑capture mechanism.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/buanakeling12/soroban-sentinel#readme"
+            ],
+            "missing_evidence": "Third‑party analysis of Soroban security challenges or demand for scanning tools.",
+            "rationale": "No independent sources verify a need for a Soroban-specific scanner or that the project addresses a real security gap.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Soroban Sentinel claims to be a security scanner for Soroban contracts, but no independent evidence confirms the problem, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "buanakeling12/soroban-sentinel",
       "source_readme_available": true,
       "token_contract_verified": false
     },
