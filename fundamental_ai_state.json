@@ -63,6 +63,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "574710939lb-design/solana-stablecoin-liquidity-dashboard": {
+      "analyzed_at_utc": "2026-12-12T06:40:34+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
+            ],
+            "missing_evidence": "Independent metrics of user adoption or deployment",
+            "rationale": "Demo URL and unit tests are mentioned, but no independent proof of user adoption or real‑world usage",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
+            ],
+            "missing_evidence": "Objective comparison with competing solutions",
+            "rationale": "Project lists potential competitors without independent assessment of relative performance",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
+            ],
+            "missing_evidence": "Benchmark or comparative technical analysis",
+            "rationale": "No independent evidence that the approach (CoinGecko + Solana RPC) is technically superior to alternatives",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
+            ],
+            "missing_evidence": "Evidence of token economics or value capture mechanism",
+            "rationale": "No token or economic model is presented; claim of value capture cannot be verified",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
+            ],
+            "missing_evidence": "External validation of the problem's significance",
+            "rationale": "Readme claims analysis of liquidity vs turnover, but no independent verification that this is an unresolved problem",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Project provides a dashboard to rank Solana stablecoin pools by turnover using CoinGecko and RPC data, but independent evidence for problem relevance, technical edge, competition, token value capture, or real adoption is lacking."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "574710939lb-design/solana-stablecoin-liquidity-dashboard",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "a2abench/a2abench": {
       "analyzed_at_utc": "2026-12-10T07:00:00+00:00",
       "assessment": {
