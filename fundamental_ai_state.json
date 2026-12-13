@@ -124,6 +124,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "6figuresdev/-locust": {
+      "analyzed_at_utc": "2026-12-13T07:13:47+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/6figuresdev/-locust"
+            ],
+            "missing_evidence": "User metrics, integration announcements, or third‑party usage reports.",
+            "rationale": "Repository shows zero stars, forks, and no external usage evidence; adoption claims are unsubstantiated.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/6figuresdev/-locust#readme"
+            ],
+            "missing_evidence": "Objective analysis or third‑party reports contrasting features and performance.",
+            "rationale": "No evidence comparing Locust to listed competitors; only search matches are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/6figuresdev/-locust#readme"
+            ],
+            "missing_evidence": "Independent performance tests, code audits, or comparative benchmarks.",
+            "rationale": "Technical claims (simulation, stress‑test, hash‑verifiable passport) are unverified by external benchmarks or audits.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/6figuresdev/-locust#readme"
+            ],
+            "missing_evidence": "Token model documentation, on‑chain data, or independent economic analysis.",
+            "rationale": "No token economics or value‑capture mechanisms are described or verified externally.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/6figuresdev/-locust#readme"
+            ],
+            "missing_evidence": "Independent market analysis or user surveys confirming the problem.",
+            "rationale": "Problem of lacking exitability for tokenized equities is asserted only in README, no third‑party validation.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Locust claims to provide Solana-native exitability intelligence for tokenized equities, but no independent evidence supports problem relevance, technical edge, competitor standing, token economics, or adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "6figuresdev/-locust",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "a2abench/a2abench": {
       "analyzed_at_utc": "2026-12-10T07:00:00+00:00",
       "assessment": {

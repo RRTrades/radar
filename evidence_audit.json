@@ -1,8 +1,8 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-12T06:40:22+00:00",
-  "audited_count": 12,
+  "audited_at_utc": "2026-12-13T07:13:33+00:00",
+  "audited_count": 11,
   "entries": [
     {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
@@ -139,6 +139,41 @@
       },
       "repository": "574710939lb-design/solana-stablecoin-liquidity-dashboard",
       "repository_url": "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/6figuresdev/-locust",
+        "https://github.com/6figuresdev/-locust/commit/1f4dcfd5d934d56a518b177f8d65b17450c8ca05",
+        "https://github.com/6figuresdev/-locust/commit/9a88b2b1d9748700c2d22e02f966de03d4e92ad8",
+        "https://github.com/6figuresdev/-locust/commit/296af9448844911f42f7b31691455535612efc0f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "6figuresdev/-locust",
+      "repository_url": "https://github.com/6figuresdev/-locust",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1174,7 +1209,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-28T06:11:28+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/blando-dz/AETHER-L2",
@@ -1450,12 +1485,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-28T06:11:28+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/ChedjouJohan/Solidity",
-        "https://github.com/ChedjouJohan/Solidity/commit/294fdf2ade4914f268b2b46817db62c9d2c15e4c",
-        "https://github.com/ChedjouJohan/Solidity/commit/1f1397cfa49cc639f0cb30e38c1a1e119da08646"
+        "https://github.com/ChedjouJohan/Solidity/commit/7abe9ad588a87e4c68337151b1c43affc33ca978",
+        "https://github.com/ChedjouJohan/Solidity/commit/f8f08b0d58a916471470cd74203b4fb7d7cdbde5",
+        "https://github.com/ChedjouJohan/Solidity/commit/aa0e587c61db342ecbc24ba13901a80be8752ab2"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -1476,7 +1512,7 @@
         "has_readme_at_root": true,
         "has_source_directory_at_root": false,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 2
+        "recent_commit_objects_returned": 3
       },
       "repository": "ChedjouJohan/Solidity",
       "repository_url": "https://github.com/ChedjouJohan/Solidity",
@@ -2520,6 +2556,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/eurocleartoken/weur",
+        "https://github.com/eurocleartoken/weur/commit/d7ad412b6ab9d88b209d7801a1e080fc6de63e47",
+        "https://github.com/eurocleartoken/weur/commit/2ab79f821c015c972b7502587b57e50841ac08f5",
+        "https://github.com/eurocleartoken/weur/commit/accc4443be3720cd0e39e65f952f74c203f08501"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "eurocleartoken/weur",
+      "repository_url": "https://github.com/eurocleartoken/weur",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2551,6 +2622,41 @@
       },
       "repository": "farawayuplift/kite-agent-arbitrage-scanner",
       "repository_url": "https://github.com/farawayuplift/kite-agent-arbitrage-scanner",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/faridaasoliman/BugBountyX",
+        "https://github.com/faridaasoliman/BugBountyX/commit/759b210394c86804cb7789685e26aeb00cf90a9b5660a8162c37cfb0a5de76a2",
+        "https://github.com/faridaasoliman/BugBountyX/commit/04491153920c7e7c8029d6963626d742ec2420de74c61a85e0cd1f4a61ef04e5",
+        "https://github.com/faridaasoliman/BugBountyX/commit/0726f87abee820f6e3bad6fbe1c6d2c353b1f7b9e45b5725b65759604857d596"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "faridaasoliman/BugBountyX",
+      "repository_url": "https://github.com/faridaasoliman/BugBountyX",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -2765,13 +2871,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-27T06:13:17+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Freebielife/TONNEL",
-        "https://github.com/Freebielife/TONNEL/commit/9c7922df066449c61ac8c4dc9314f66be0ed89de",
-        "https://github.com/Freebielife/TONNEL/commit/40629f0e780d7b20756dacb6d31ba1dfdd8273bc",
-        "https://github.com/Freebielife/TONNEL/commit/b63dee9f8b2456e89e30cca462920af271f8080b"
+        "https://github.com/Freebielife/TONNEL/commit/f1caac93ae0aa01e80b973eccf32dd1e963ad25d",
+        "https://github.com/Freebielife/TONNEL/commit/67f1980d8f8002198f068fcc0b1099e69bf6351c",
+        "https://github.com/Freebielife/TONNEL/commit/e307d31f307ca16641c4e06928d1789ac0e6aea4"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -3073,6 +3179,41 @@
       },
       "repository": "hgdttf/decentralized-voting-system",
       "repository_url": "https://github.com/hgdttf/decentralized-voting-system",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Iamdevair/Recoil",
+        "https://github.com/Iamdevair/Recoil/commit/fdfed98865234b35a45edbe93906b9c3a7893716",
+        "https://github.com/Iamdevair/Recoil/commit/8cd7b827ebd8b1b004251dee9ce98a20bde6b0c2",
+        "https://github.com/Iamdevair/Recoil/commit/8642e2786a579243f8d7ab6ffebbff94f0b0b1d8"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Iamdevair/Recoil",
+      "repository_url": "https://github.com/Iamdevair/Recoil",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3876,13 +4017,12 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-26T06:08:46+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/KernelNyx/web3-security-case-studies",
-        "https://github.com/KernelNyx/web3-security-case-studies/commit/24d5db926cbe00ce1a7df4ee4c390ebd265a59fb",
-        "https://github.com/KernelNyx/web3-security-case-studies/commit/33a5aaab6ffa4e5ea678bffade08f29686dae600",
-        "https://github.com/KernelNyx/web3-security-case-studies/commit/613e43380200cc4e32b5e59aeac84400b1b0c351"
+        "https://github.com/KernelNyx/web3-security-case-studies/commit/67ae8b01ee71ada8ca0d3b8b860a10e6b4237075",
+        "https://github.com/KernelNyx/web3-security-case-studies/commit/4f365ef4ae1e2a1ed6f6da1dbc6bb27309b0ff66"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -3896,14 +4036,14 @@
         "archived": false,
         "fork": false,
         "github_forks_public": 0,
-        "github_stars_public": 0,
+        "github_stars_public": 1,
         "has_build_manifest_at_root": false,
         "has_ci_directory_or_config_at_root": false,
         "has_license_at_root": false,
         "has_readme_at_root": true,
-        "has_source_directory_at_root": false,
+        "has_source_directory_at_root": true,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 3
+        "recent_commit_objects_returned": 2
       },
       "repository": "KernelNyx/web3-security-case-studies",
       "repository_url": "https://github.com/KernelNyx/web3-security-case-studies",
@@ -8003,13 +8143,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-28T06:11:28+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Trustlink-Labs/TSN-Protocol",
-        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/0142594f8b6f43bfb6f1c934e54689a3f018b4da",
-        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/e96fb93fb90288cb85d8b847754d512d60ab5422",
-        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/5339be0f1257c2b5edfb0c85719fa1d258d247d2"
+        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/120ec5dafd88aab0342311048d564c44087f25e9",
+        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/2039d381cb2cb1fe18a6b733f9a47ff07c92bdd9",
+        "https://github.com/Trustlink-Labs/TSN-Protocol/commit/b48e59e2e8aaae98dd6695471e97009e8df9e00d"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -8023,7 +8163,7 @@
         "archived": false,
         "fork": false,
         "github_forks_public": 1,
-        "github_stars_public": 1,
+        "github_stars_public": 2,
         "has_build_manifest_at_root": true,
         "has_ci_directory_or_config_at_root": true,
         "has_license_at_root": false,
@@ -8034,6 +8174,41 @@
       },
       "repository": "Trustlink-Labs/TSN-Protocol",
       "repository_url": "https://github.com/Trustlink-Labs/TSN-Protocol",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ubiiii/defi-audit-lab",
+        "https://github.com/ubiiii/defi-audit-lab/commit/e19f1d504b678efbfe93fd704c30cdad37e72f3f",
+        "https://github.com/ubiiii/defi-audit-lab/commit/7337804c682f676e5505e1bb70c8af23a9487d6f",
+        "https://github.com/ubiiii/defi-audit-lab/commit/67fae1b03f451fbd0104d8406f9c1fd7dc4ca1ef"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "ubiiii/defi-audit-lab",
+      "repository_url": "https://github.com/ubiiii/defi-audit-lab",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -8143,7 +8318,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-28T06:11:28+00:00",
+      "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/vaishnavigiri1210/Blockchain-Style-Database-Audit-Trail",
@@ -8909,10 +9084,16 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     }
   ],
-  "error_count": 0,
-  "errors": [],
+  "error_count": 1,
+  "errors": [
+    {
+      "detail": "GitHub API request failed: HTTPError",
+      "reason": "RuntimeError",
+      "repository": "ZeyadAmr-16005823/Treasury-Project"
+    }
+  ],
   "remaining_unaudited_priority": 0,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 257
+  "total_audited_unique": 262
 }
