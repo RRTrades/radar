@@ -749,6 +749,71 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "aphrodelme/sdk": {
+      "analyzed_at_utc": "2026-12-14T07:14:22+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/aphrodelme/sdk#readme"
+            ],
+            "missing_evidence": "Third‑party reports, user testimonials, or on‑chain data confirming active deployment of the SDK.",
+            "rationale": "No external references, case studies, or usage metrics are presented to verify real‑world adoption.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/aphrodelme/sdk#readme",
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel",
+              "https://github.com/wevm/mppx",
+              "https://github.com/tempoxyz/mpp-specs"
+            ],
+            "missing_evidence": "Objective comparison data (features, security, adoption) between Aphrodel SDK and listed competitors.",
+            "rationale": "Only a list of loosely related projects is provided; no comparative study or evidence of superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/aphrodelme/sdk#readme"
+            ],
+            "missing_evidence": "Independent technical evaluations or performance metrics versus competing solutions.",
+            "rationale": "No third‑party analysis or benchmarks compare the SDK’s performance or features to alternatives.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/aphrodelme/sdk#readme"
+            ],
+            "missing_evidence": "Independent documentation of tokenomics, usage statistics, or financial flows demonstrating value capture.",
+            "rationale": "The SDK mentions tokens (e.g., USDG) but provides no evidence of token economic model or value capture mechanisms.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/aphrodelme/sdk#readme"
+            ],
+            "missing_evidence": "Independent market or user research showing demand for x402 agent payments.",
+            "rationale": "Repo only states a payment use‑case; no external validation that such a problem exists or is significant.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Aphrodel SDK claims to enable agent‑driven x402 payments on Robinhood Chain, but no independent evidence confirms the problem addressed, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "aphrodelme/sdk",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "assitankimbiry/ethershield": {
       "analyzed_at_utc": "2026-11-27T06:13:29+00:00",
       "assessment": {
