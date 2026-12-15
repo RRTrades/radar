@@ -687,6 +687,67 @@
       "source_readme_available": false,
       "token_contract_verified": false
     },
+    "anirban4ru/govease": {
+      "analyzed_at_utc": "2026-12-15T06:51:23+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Anirban4ru/GovEase#readme"
+            ],
+            "missing_evidence": "Independent usage statistics, user testimonials, or third‑party adoption reports.",
+            "rationale": "Adoption metrics are absent; claims of user benefit are unverified by external sources.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/Anirban4ru/GovEase#readme"
+            ],
+            "missing_evidence": "Comparative study against similar platforms (e.g., government portals aggregators) showing unique value.",
+            "rationale": "No independent analysis comparing GovEase to existing civic navigation tools; listed competitors are unrelated blockchain projects.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Anirban4ru/GovEase#readme"
+            ],
+            "missing_evidence": "Independent benchmarks, security audits, or code reviews confirming zero‑knowledge claims and search accuracy.",
+            "rationale": "Performance, privacy, and offline capabilities are asserted without third‑party verification or audits.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Anirban4ru/GovEase#readme"
+            ],
+            "missing_evidence": "Evidence of a token contract, tokenomics, or revenue model.",
+            "rationale": "Project provides no token, economic model, or value‑capture mechanism, contradicting any token‑related claim.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Anirban4ru/GovEase#readme"
+            ],
+            "missing_evidence": "Independent studies or surveys showing citizen difficulty accessing Indian government services.",
+            "rationale": "Problem description relies solely on project claims; no external data on portal fragmentation or user need.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "GovEase claims to be an India‑first zero‑knowledge civic navigation PWA, but no independent evidence confirms the problem, technical edge, competition, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Anirban4ru/GovEase",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "apelevel/whisper": {
       "analyzed_at_utc": "2026-12-06T06:08:36+00:00",
       "assessment": {
