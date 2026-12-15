@@ -1087,6 +1087,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": {
+      "chain": "base",
+      "contract": "0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9",
+      "description_excerpt": "GenLayer is a decentralized Layer 2 blockchain where Intelligent Contracts natively invoke large language models, enabling on-chain applications that process natural language, access live web data, and make subjective judgments without external oracles or human arbiters.\n\nThe GenLayer Chain is built on the Arbitrum stack and settles to Ethereum, wh",
+      "first_seen": "2026-12-15T15:57:26+00:00",
+      "last_seen": "2026-12-15T15:57:26+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "oracle"
+          ],
+          "id": "oracle-integrity"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "ethereum:0x542bf39e1d087543693014e52d048cd87e378805": {
       "chain": "ethereum",
       "contract": "0x542bF39E1D087543693014E52D048cD87e378805",
