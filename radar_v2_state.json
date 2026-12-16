@@ -57,6 +57,55 @@
       "status": "NEEDS_REVIEW",
       "title": "Simplify wallet SDK sample and configure dashboard actions"
     },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/354": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/354",
+      "status": "NEEDS_REVIEW",
+      "title": "Add wallet-connect provider health and capability negotiation"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/355": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/355",
+      "status": "NEEDS_REVIEW",
+      "title": "Support passkey-backed wallet session recovery without key custody"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/357": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/357",
+      "status": "NEEDS_REVIEW",
+      "title": "Implement wallet interoperability tests across web and mobile adapters"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/365": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/365",
+      "status": "NEEDS_REVIEW",
+      "title": "Build a reproducible SDK consumer starter for wallet and anchor integrations"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/371": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/371",
+      "status": "NEEDS_REVIEW",
+      "title": "Add mobile wallet deep-link handoff recovery across process death"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/391": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/391",
+      "status": "NEEDS_REVIEW",
+      "title": "Build privacy-safe wallet identity rotation and unlinking workflows"
+    },
+    "https://github.com/Amiricloud1/stellar_client_os/issues/401": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Amiricloud1/stellar_client_os/issues/401",
+      "status": "NEEDS_REVIEW",
+      "title": "Add trace propagation across wallet intent, API, worker, and chain transaction"
+    },
     "https://github.com/Automattic/harper/issues/4057": {
       "first_seen": "2026-11-21T06:04:06+00:00",
       "last_seen": "2026-12-15T06:50:30+00:00",
@@ -148,6 +197,34 @@
       "status": "NEEDS_REVIEW",
       "title": "[FEATURE] Revoke credentials with their wallet unit through identifier lists"
     },
+    "https://github.com/Emeka000/Health-chain-stellar/issues/2009": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Emeka000/Health-chain-stellar/issues/2009",
+      "status": "NEEDS_REVIEW",
+      "title": "[backend/blockchain] blockchain.controller.ts ends in a pasted '… truncated 6794 chars …' marker; four endpoints were lost"
+    },
+    "https://github.com/Emeka000/Health-chain-stellar/issues/2016": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Emeka000/Health-chain-stellar/issues/2016",
+      "status": "NEEDS_REVIEW",
+      "title": "[backend/blockchain] SorobanService is missing methods its callers use (isCallbackProcessed, invokeContractMethod, verifyDonationTransaction, …)"
+    },
+    "https://github.com/Emeka000/Health-chain-stellar/issues/2017": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Emeka000/Health-chain-stellar/issues/2017",
+      "status": "NEEDS_REVIEW",
+      "title": "[backend/blockchain] blockchain.module.ts: duplicate Module import and five missing module paths"
+    },
+    "https://github.com/Emeka000/Health-chain-stellar/issues/2042": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/Emeka000/Health-chain-stellar/issues/2042",
+      "status": "NEEDS_REVIEW",
+      "title": "[backend/blockchain] Webhook callback replay check is check-then-act: concurrent deliveries are processed twice"
+    },
     "https://github.com/FORHU/fox-passport-republic-mobile/issues/627": {
       "first_seen": "2026-12-11T06:48:48+00:00",
       "last_seen": "2026-12-11T06:48:48+00:00",
@@ -155,40 +232,26 @@
       "status": "NEEDS_REVIEW",
       "title": "[mobile] Night out Home search, area, notifications and wallet"
     },
-    "https://github.com/Fei-Craft/DS-Bot/issues/3119": {
-      "first_seen": "2026-12-07T06:30:53+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/Fei-Craft/DS-Bot/issues/3119",
-      "status": "NEEDS_REVIEW",
-      "title": "MCP loopback server address is never re-delivered to the CLI after bridge teardown — team tools stay unreachable until the CLI process restarts"
-    },
     "https://github.com/FindMalek/website/issues/395": {
       "first_seen": "2026-12-07T06:30:51+00:00",
-      "last_seen": "2026-12-15T06:50:30+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
       "source_url": "https://github.com/FindMalek/website/issues/395",
       "status": "NEEDS_REVIEW",
       "title": "[P2] content: function03 role reads \"UX Engineer, then UX Engineer, then Blockchain Developer\""
     },
-    "https://github.com/GoldRay19/Civic-Help-Setu/issues/2818": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/GoldRay19/Civic-Help-Setu/issues/2818",
+    "https://github.com/HugoXK/fledge/issues/1880": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/HugoXK/fledge/issues/1880",
       "status": "NEEDS_REVIEW",
-      "title": "[NSOC26][level3][feature] Civic volunteer skill matching and verified task credential wallet"
+      "title": "bridge: refreshTeam records the Chief bot id where a session id belongs"
     },
-    "https://github.com/HugoXK/fledge/issues/1682": {
-      "first_seen": "2026-12-07T06:30:53+00:00",
-      "last_seen": "2026-12-07T06:30:53+00:00",
-      "source_url": "https://github.com/HugoXK/fledge/issues/1682",
+    "https://github.com/HugoXK/fledge/issues/1930": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/HugoXK/fledge/issues/1930",
       "status": "NEEDS_REVIEW",
-      "title": "fix(flybot): delete the workspace directory and its bridge.env when a repository is removed"
-    },
-    "https://github.com/HugoXK/fledge/issues/1684": {
-      "first_seen": "2026-12-07T06:30:53+00:00",
-      "last_seen": "2026-12-07T06:30:53+00:00",
-      "source_url": "https://github.com/HugoXK/fledge/issues/1684",
-      "status": "NEEDS_REVIEW",
-      "title": "fix(flybot): stop restarting a container whose bridge token cannot be used"
+      "title": "bridge: a triage dispatch is rendered as Mode: iterate with push-and-open-a-PR rules"
     },
     "https://github.com/Jason-Vaughan/TangleClaw/issues/3536": {
       "first_seen": "2026-12-09T06:52:05+00:00",
@@ -231,6 +294,13 @@
       "source_url": "https://github.com/NVIDIA/Megatron-LM/issues/10567",
       "status": "NEEDS_REVIEW",
       "title": "[BUG] Bridge HF export requests all reference Safetensors shards to resolve an indexed layout"
+    },
+    "https://github.com/NVIDIA/cudf-spark/issues/17365": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/NVIDIA/cudf-spark/issues/17365",
+      "status": "NEEDS_REVIEW",
+      "title": "[BUG] CPU bridge deserializes Java/Scala UDF objects a second time, so records with non-idempotent constructors return wrong results"
     },
     "https://github.com/NatusPella/GDE-Groningen/issues/1511": {
       "first_seen": "2026-12-14T07:13:31+00:00",
@@ -308,13 +378,6 @@
       "source_url": "https://github.com/PaulKinlan/ring-world/issues/5590",
       "status": "NEEDS_REVIEW",
       "title": "web: world-screens render bridge still throws out of its upload path when createTexture fails"
-    },
-    "https://github.com/PetroSa2/petrosa-data-manager/issues/946": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/PetroSa2/petrosa-data-manager/issues/946",
-      "status": "NEEDS_REVIEW",
-      "title": "[ENHANCEMENT][P2] Drawdown peak as a rolling N-day maximum of the daily wallet close, N default 7 (petrosa-cio#399 3a)"
     },
     "https://github.com/PinedaTec-EU/LeonardoMD/issues/653": {
       "first_seen": "2026-12-15T06:50:31+00:00",
@@ -400,20 +463,6 @@
       "status": "NEEDS_REVIEW",
       "title": "fix: the bridge stores the admin without requiring its authorization"
     },
-    "https://github.com/ackervekenbm/skin-hq/issues/143": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/ackervekenbm/skin-hq/issues/143",
-      "status": "NEEDS_REVIEW",
-      "title": "Check the Steam wallet currency before a dump"
-    },
-    "https://github.com/aethersdr/AetherSDR/issues/7737": {
-      "first_seen": "2026-12-07T06:30:53+00:00",
-      "last_seen": "2026-12-07T06:30:53+00:00",
-      "source_url": "https://github.com/aethersdr/AetherSDR/issues/7737",
-      "status": "NEEDS_REVIEW",
-      "title": "After a TCI over, the DAX bridge's transmit audio is refused until the TX slice's mode changes (Linux and macOS)"
-    },
     "https://github.com/afomi/bitblocks/issues/245": {
       "first_seen": "2026-12-11T06:48:48+00:00",
       "last_seen": "2026-12-11T06:48:48+00:00",
@@ -427,6 +476,13 @@
       "source_url": "https://github.com/anthropics/claude-code/issues/116005",
       "status": "NEEDS_REVIEW",
       "title": "Claude in Chrome (Edge): sign-in lost on every browser restart; failed silent re-auth leaves the extension off the bridge for hours"
+    },
+    "https://github.com/anthropics/claude-code/issues/117711": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/anthropics/claude-code/issues/117711",
+      "status": "NEEDS_REVIEW",
+      "title": "[BUG] remote-control: since 2.1.348 every start creates a new session and spawns its process immediately, so restarting many bridges exhausts memory"
     },
     "https://github.com/apache/logging-log4j2/issues/4569": {
       "first_seen": "2026-12-14T07:13:31+00:00",
@@ -448,6 +504,13 @@
       "source_url": "https://github.com/apojomovsky/ros2serial/issues/972",
       "status": "NEEDS_REVIEW",
       "title": "test(bridge): the nightly bridge mutation score (67%) is below its floor (68%)"
+    },
+    "https://github.com/arrrrny/zuraffa_codegen/issues/740": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/arrrrny/zuraffa_codegen/issues/740",
+      "status": "NEEDS_REVIEW",
+      "title": "feat(self-host,flutter): fix emitted zuraffa_flutter bridge leaks and emit full enterprise Flutter + macOS desktop + zero-go_router Navigator 2.0 bridges & tests (UI-kit-agnostic)"
     },
     "https://github.com/astrapi69/lethenon/issues/327": {
       "first_seen": "2026-12-10T06:59:09+00:00",
@@ -472,7 +535,7 @@
     },
     "https://github.com/besu-eth/besu/issues/12073": {
       "first_seen": "2026-12-10T06:59:08+00:00",
-      "last_seen": "2026-12-15T06:50:30+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
       "source_url": "https://github.com/besu-eth/besu/issues/12073",
       "status": "NEEDS_REVIEW",
       "title": "QBFT: `Unable to get total difficulty from blockchain for mined block` when the round and a NewBlock import append the same block"
@@ -484,6 +547,27 @@
       "status": "NEEDS_REVIEW",
       "title": "Add bdk_turso as an optional wallet persistence backend"
     },
+    "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/369": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/369",
+      "status": "NEEDS_REVIEW",
+      "title": "Build a wallet-signed Stellar swap transaction flow"
+    },
+    "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/414": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/bitruskespo-collab/Stellar-Dex-Chat/issues/414",
+      "status": "NEEDS_REVIEW",
+      "title": "Create a verified wallet registry per workspace"
+    },
+    "https://github.com/blessingsokeke618-sys/CertChain-Blockchain-Academic-Credential-Verification-System/issues/240": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/blessingsokeke618-sys/CertChain-Blockchain-Academic-Credential-Verification-System/issues/240",
+      "status": "NEEDS_REVIEW",
+      "title": "Store content hash separately from blockchain transaction hash"
+    },
     "https://github.com/bsv-blockchain/teranode/issues/2251": {
       "first_seen": "2026-11-28T06:10:47+00:00",
       "last_seen": "2026-12-15T06:50:30+00:00",
@@ -493,24 +577,10 @@
     },
     "https://github.com/bsv-blockchain/teranode/issues/2335": {
       "first_seen": "2026-11-28T06:10:47+00:00",
-      "last_seen": "2026-12-15T06:50:30+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
       "source_url": "https://github.com/bsv-blockchain/teranode/issues/2335",
       "status": "NEEDS_REVIEW",
       "title": "fix(blockchain): store Close does not wait for the startup on_main_chain rebuild goroutine"
-    },
-    "https://github.com/btcsuite/btcd/issues/2710": {
-      "first_seen": "2026-12-05T06:10:20+00:00",
-      "last_seen": "2026-12-08T06:12:32+00:00",
-      "source_url": "https://github.com/btcsuite/btcd/issues/2710",
-      "status": "NEEDS_REVIEW",
-      "title": "[bug]: blockchain: disconnect block writes wrong workSum to db"
-    },
-    "https://github.com/chrysaor/jaypay-rs/issues/159": {
-      "first_seen": "2026-12-04T06:13:50+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/chrysaor/jaypay-rs/issues/159",
-      "status": "NEEDS_REVIEW",
-      "title": "The events of a wallet are its history, and a reader that leases a partition sends them on"
     },
     "https://github.com/chrysaor/jaypay-rs/issues/218": {
       "first_seen": "2026-12-06T06:07:45+00:00",
@@ -589,13 +659,6 @@
       "status": "NEEDS_REVIEW",
       "title": "[Bug] 关于连接roon bridge设备推流错误问题"
     },
-    "https://github.com/emidev98/address-explorer/issues/42": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/emidev98/address-explorer/issues/42",
-      "status": "NEEDS_REVIEW",
-      "title": "[task] Add address import actions to the Exchange and Wallet Types tables"
-    },
     "https://github.com/facundoPri/agent-ledger/issues/264": {
       "first_seen": "2026-12-11T06:48:49+00:00",
       "last_seen": "2026-12-11T06:48:49+00:00",
@@ -631,13 +694,6 @@
       "status": "NEEDS_REVIEW",
       "title": "chain CLI: `register-bridge-key-link` reads a `0x`-prefixed Ethereum signature as base64, so the tx is rejected with \"eth_signature must be 65 bytes\""
     },
-    "https://github.com/gridgoph/gridgo-api/issues/360": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/gridgoph/gridgo-api/issues/360",
-      "status": "NEEDS_REVIEW",
-      "title": "Cash on delivery and a rider wallet"
-    },
     "https://github.com/iamamwaystheoneonee-debug/unified7/issues/10": {
       "first_seen": "2026-12-13T07:12:52+00:00",
       "last_seen": "2026-12-13T07:12:52+00:00",
@@ -659,12 +715,12 @@
       "status": "NEEDS_REVIEW",
       "title": "[Wallet] Presentation During Issuance Changes for Open ID 1.0 Spec Adoption"
     },
-    "https://github.com/inji/inji-wallet/issues/2753": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/inji/inji-wallet/issues/2753",
+    "https://github.com/inji/inji-wallet/issues/2714": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/inji/inji-wallet/issues/2714",
       "status": "NEEDS_REVIEW",
-      "title": "iOS : Implement x509_san_dns Client ID Verification in Inji Mobile Wallet"
+      "title": "Key Attestation : Add Wallet Provider Configuration Support in Inji Mobile Wallet"
     },
     "https://github.com/jetpen/decent-keycloak/issues/66": {
       "first_seen": "2026-12-11T06:48:48+00:00",
@@ -672,41 +728,6 @@
       "source_url": "https://github.com/jetpen/decent-keycloak/issues/66",
       "status": "NEEDS_REVIEW",
       "title": "Qualify live TLS/browser/native-wallet OIDC flow"
-    },
-    "https://github.com/jonathanperis/itaverso/issues/250": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/jonathanperis/itaverso/issues/250",
-      "status": "NEEDS_REVIEW",
-      "title": "Fix residual SP-055 seam overlaps on bridge approach east of ?view=53548,13142,4.406"
-    },
-    "https://github.com/josecadenax/paperpay/issues/64": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/josecadenax/paperpay/issues/64",
-      "status": "NEEDS_REVIEW",
-      "title": "[Lector] L1 · Entrar con mi wallet, sin crear cuenta"
-    },
-    "https://github.com/kif-bot/PrusaSlicer/issues/132": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/kif-bot/PrusaSlicer/issues/132",
-      "status": "NEEDS_REVIEW",
-      "title": "Bridge direction ... \"abnormality\" [upstream 10533]"
-    },
-    "https://github.com/kif-bot/PrusaSlicer/issues/134": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/kif-bot/PrusaSlicer/issues/134",
-      "status": "NEEDS_REVIEW",
-      "title": "Bridge over infill chose the worst possible angle [upstream 14957]"
-    },
-    "https://github.com/kif-bot/PrusaSlicer/issues/137": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/kif-bot/PrusaSlicer/issues/137",
-      "status": "NEEDS_REVIEW",
-      "title": "Bridges Alignment PrusaSlicer 2.8.1 [upstream 13479]"
     },
     "https://github.com/kif-bot/PrusaSlicer/issues/148": {
       "first_seen": "2026-12-11T06:48:49+00:00",
@@ -729,6 +750,13 @@
       "status": "NEEDS_REVIEW",
       "title": "Bridge infill not anchoring to unsupported overhanging perimeters [upstream 12769]"
     },
+    "https://github.com/kollaborai/kollab/issues/2972": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/kollaborai/kollab/issues/2972",
+      "status": "NEEDS_REVIEW",
+      "title": "fix(agents): bridge bundled agent roles into the shared agent-types store (#2818 follow-up)"
+    },
     "https://github.com/kramerc/honeyledger/issues/376": {
       "first_seen": "2026-11-23T06:17:05+00:00",
       "last_seen": "2026-12-15T06:50:30+00:00",
@@ -742,6 +770,13 @@
       "source_url": "https://github.com/kzarzycki/omnigent/issues/3089",
       "status": "NEEDS_REVIEW",
       "title": "Flaky: claude_cloud_acp.py --self-check check_lifetime AssertionError: a bridge outlived its runner"
+    },
+    "https://github.com/libbitcoin/libbitcoin-server/issues/1411": {
+      "first_seen": "2026-12-16T05:51:29+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
+      "source_url": "https://github.com/libbitcoin/libbitcoin-server/issues/1411",
+      "status": "NEEDS_REVIEW",
+      "title": "Electrum blockchain.transaction.get_merkle is served only from 1.4"
     },
     "https://github.com/makso-tm/omarchy-roon/issues/39": {
       "first_seen": "2026-12-13T07:12:53+00:00",
@@ -785,13 +820,6 @@
       "status": "NEEDS_REVIEW",
       "title": "feature(sdk): no client for the backend wallet-login flow"
     },
-    "https://github.com/nightly-labs/openbot/issues/24939": {
-      "first_seen": "2026-12-07T06:30:53+00:00",
-      "last_seen": "2026-12-07T06:30:53+00:00",
-      "source_url": "https://github.com/nightly-labs/openbot/issues/24939",
-      "status": "NEEDS_REVIEW",
-      "title": "[Bug]: HTTP MCP servers fail with CONNECT_TIMEOUT via local bridge while endpoint is reachable"
-    },
     "https://github.com/nightscout/nocturne/issues/5237": {
       "first_seen": "2026-12-09T06:52:05+00:00",
       "last_seen": "2026-12-09T06:52:05+00:00",
@@ -820,12 +848,12 @@
       "status": "NEEDS_REVIEW",
       "title": "AI Bridge: an engine reply or event of the wrong shape fails the call with an internal error instead of being refused (after #1358)"
     },
-    "https://github.com/nulavio/nulavio/issues/864": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/nulavio/nulavio/issues/864",
+    "https://github.com/omnigent-ai/omnigent/issues/18042": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/omnigent-ai/omnigent/issues/18042",
       "status": "NEEDS_REVIEW",
-      "title": "fix(ai): an engine start still running when the bridge ends is not stopped with it"
+      "title": "[Bug] claude-native: cold resume ignores newer bridge claude_session_id when server external_session_id is stale and loses it across failed launch retries"
     },
     "https://github.com/openai/codex/issues/66962": {
       "first_seen": "2026-12-11T06:48:49+00:00",
@@ -836,7 +864,7 @@
     },
     "https://github.com/openminion/openminion/issues/1045": {
       "first_seen": "2026-12-10T06:59:08+00:00",
-      "last_seen": "2026-12-15T06:50:30+00:00",
+      "last_seen": "2026-12-16T05:51:29+00:00",
       "source_url": "https://github.com/openminion/openminion/issues/1045",
       "status": "NEEDS_REVIEW",
       "title": "tools(blockchain): request_public_https allows CGNAT 100.64.0.0/10, rewrites port :0 to 443, and leaks ValueError on NaN/inf timeouts"
@@ -883,12 +911,26 @@
       "status": "NEEDS_REVIEW",
       "title": "Prepare and track SPL token transfers in the wallet CLI"
     },
+    "https://github.com/plenarius/nwn-landscaper/issues/364": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/plenarius/nwn-landscaper/issues/364",
+      "status": "NEEDS_REVIEW",
+      "title": "Feature: Drawing a bridge should remove placeables (R-422)"
+    },
     "https://github.com/project-chip/connectedhomeip/issues/75819": {
       "first_seen": "2026-12-09T06:52:05+00:00",
       "last_seen": "2026-12-09T06:52:05+00:00",
       "source_url": "https://github.com/project-chip/connectedhomeip/issues/75819",
       "status": "NEEDS_REVIEW",
       "title": "[BUG] [TC-ACT-3.2] Step 1: Unable to verify ActionID in the InstantAction command from bridge-app logs"
+    },
+    "https://github.com/psaab/xpf/issues/20517": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/psaab/xpf/issues/20517",
+      "status": "NEEDS_REVIEW",
+      "title": "pkg/config: [T01-F2] Residual of #16792: a bridge-domain name with '%' passes every gate but systemd-networkd rejects Name=br-<name>"
     },
     "https://github.com/qingmuhy744/wildstring/issues/255": {
       "first_seen": "2026-12-10T06:59:09+00:00",
@@ -932,20 +974,6 @@
       "status": "NEEDS_REVIEW",
       "title": "Bridge: the object-path hint resolves Location against the base URL, not the request URL"
     },
-    "https://github.com/rmems/synthetic-factory/issues/545": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/rmems/synthetic-factory/issues/545",
-      "status": "NEEDS_REVIEW",
-      "title": "bridge: stop the one-spike slack from adding up across gate_compute checks"
-    },
-    "https://github.com/signalwire/freeswitch/issues/3355": {
-      "first_seen": "2026-12-09T06:52:05+00:00",
-      "last_seen": "2026-12-09T06:52:05+00:00",
-      "source_url": "https://github.com/signalwire/freeswitch/issues/3355",
-      "status": "NEEDS_REVIEW",
-      "title": "mod_callcenter: \"longest-idle-agent\" strategy dials two agents simultaneously, both answer and stay bridged to the same caller"
-    },
     "https://github.com/skuza-oss/vodka/issues/1346": {
       "first_seen": "2026-12-13T07:12:53+00:00",
       "last_seen": "2026-12-13T07:12:53+00:00",
@@ -960,26 +988,12 @@
       "status": "NEEDS_REVIEW",
       "title": "[Feature]: Apple Wallet account linking"
     },
-    "https://github.com/sqrDAO/danang-hub-app/issues/418": {
-      "first_seen": "2026-12-09T06:52:05+00:00",
-      "last_seen": "2026-12-09T06:52:05+00:00",
-      "source_url": "https://github.com/sqrDAO/danang-hub-app/issues/418",
+    "https://github.com/storytold/craft-anything/issues/1711": {
+      "first_seen": "2026-12-16T05:51:30+00:00",
+      "last_seen": "2026-12-16T05:51:30+00:00",
+      "source_url": "https://github.com/storytold/craft-anything/issues/1711",
       "status": "NEEDS_REVIEW",
-      "title": "Wallet sign-in: ~6 s blank screen while verifyWalletSignature cold-starts"
-    },
-    "https://github.com/sympoies/nils-cli/issues/4520": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/sympoies/nils-cli/issues/4520",
-      "status": "NEEDS_REVIEW",
-      "title": "agent-session: agy bridge refuses its own binding on a stale pgid"
-    },
-    "https://github.com/tangency-labs/solidcraft/issues/18323": {
-      "first_seen": "2026-12-08T06:12:34+00:00",
-      "last_seen": "2026-12-08T06:12:34+00:00",
-      "source_url": "https://github.com/tangency-labs/solidcraft/issues/18323",
-      "status": "NEEDS_REVIEW",
-      "title": "SHELL: SMLib shell: operation: the offset is refused: a gap in its offset's loops cannot be bridged within tolerance"
+      "title": "Deep mode: after one runaway Ghidra decompile, every native_function_pseudocode call waits ~15 min (bridge decompiles with no time limit)"
     },
     "https://github.com/techempower-org/candela/issues/1913": {
       "first_seen": "2026-12-10T06:59:09+00:00",
@@ -1015,20 +1029,6 @@
       "source_url": "https://github.com/thorwhalen/owned/issues/1",
       "status": "NEEDS_REVIEW",
       "title": "Blockchain functions are broken against web3.py v6+ (dead v5 API), and the in-module test_* functions never run"
-    },
-    "https://github.com/vaipakam/vaipakam/issues/4339": {
-      "first_seen": "2026-12-08T06:12:33+00:00",
-      "last_seen": "2026-12-08T06:12:33+00:00",
-      "source_url": "https://github.com/vaipakam/vaipakam/issues/4339",
-      "status": "NEEDS_REVIEW",
-      "title": "App: warn before signing when the connected wallet has an EIP-7702 delegation"
-    },
-    "https://github.com/vaipakam/vaipakam/issues/4379": {
-      "first_seen": "2026-12-09T06:52:05+00:00",
-      "last_seen": "2026-12-09T06:52:05+00:00",
-      "source_url": "https://github.com/vaipakam/vaipakam/issues/4379",
-      "status": "NEEDS_REVIEW",
-      "title": "Clawback and sweep: the remaining refusals for flagged wallets and an unreadable screen (VLT-621, VLT-623, VLT-632)"
     },
     "https://github.com/whenwerisee-spec/unified7/issues/10": {
       "first_seen": "2026-11-28T06:10:47+00:00",

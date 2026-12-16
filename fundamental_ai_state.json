@@ -124,6 +124,71 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "57blocks/ai-security-audit": {
+      "analyzed_at_utc": "2026-12-16T05:52:20+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/57blocks/ai-security-audit"
+            ],
+            "missing_evidence": "Third‑party usage reports, case studies, or external endorsements.",
+            "rationale": "Stars, forks, and demo screenshots are internal metrics; no independent verification of real users or deployments.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/57blocks/ai-security-audit",
+              "https://github.com/ConsenSysDiligence/smart-contract-best-practices",
+              "https://github.com/ConsenSysDiligence/mythril",
+              "https://github.com/transmissions11/solcurity",
+              "https://github.com/TokenMarketNet/smart-contracts"
+            ],
+            "missing_evidence": "Objective side‑by‑side testing against listed competitors.",
+            "rationale": "Project lists potential competitors but provides no comparative analysis or evidence of superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/57blocks/ai-security-audit"
+            ],
+            "missing_evidence": "Independent benchmark results or peer‑reviewed evaluations.",
+            "rationale": "Performance and accuracy claims (e.g., 87% critical issue detection) are unverified by third‑party benchmarks.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/57blocks/ai-security-audit"
+            ],
+            "missing_evidence": "Any token contract, economic model, or revenue‑sharing claim.",
+            "rationale": "No token, cryptocurrency, or financial capture mechanism is described in the repository.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/57blocks/ai-security-audit"
+            ],
+            "missing_evidence": "External studies or incident reports showing AI‑generated code security failures.",
+            "rationale": "No independent data confirming a widespread need for AI‑code security audits beyond the project's own claim.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "57blocks claims an AI‑driven security audit plugin for Claude, Codex and Cursor, but independent evidence for the problem, technical edge, competitor standing, token economics or real adoption is lacking."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "57blocks/ai-security-audit",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "6figuresdev/-locust": {
       "analyzed_at_utc": "2026-12-13T07:13:47+00:00",
       "assessment": {
@@ -1181,6 +1246,70 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Bojest001/Sanctifier",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "brockuganda/pactera": {
+      "analyzed_at_utc": "2026-12-16T05:52:20+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/BROCKUGANDA/pactera#readme",
+              "https://github.com/BROCKUGANDA/pactera/commit/2eda22639f72ffab7f583289008774b68407cd7b"
+            ],
+            "missing_evidence": "Independent user adoption metrics, production usage reports, or third‑party validation of testnet activity.",
+            "rationale": "Demo credentials and testnet transactions are internal; there is no external verification of real users or production deployment.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel"
+            ],
+            "missing_evidence": "Independent comparative studies or feature‑by‑feature analyses against established competitors.",
+            "rationale": "Only a list of unrelated GitHub projects is provided; no analysis demonstrates how PACTERRA compares to existing solutions.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/BROCKUGANDA/pactera#readme",
+              "https://github.com/BROCKUGANDA/pactera/commit/1850c7886b0091ee17437e7562cd096863ac4047"
+            ],
+            "missing_evidence": "Third‑party security audits, performance benchmarks, or comparative technical evaluations.",
+            "rationale": "Features and performance are described only in the repository; no independent benchmarks or audits verify superiority over alternatives.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/BROCKUGANDA/pactera#readme"
+            ],
+            "missing_evidence": "Tokenomics documentation, on‑chain transaction volume data, or third‑party financial analysis.",
+            "rationale": "No evidence is presented on how the project captures economic value via a token or Stellar assets; claims remain unverified.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/BROCKUGANDA/pactera#readme"
+            ],
+            "missing_evidence": "Market research, user surveys, or third‑party analysis showing demand for such a solution.",
+            "rationale": "Project states a need for programmable commerce but provides no external data confirming the problem exists or is significant.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "PACTERRA claims programmable commerce on Stellar with testnet demo, but lacks independent evidence of problem relevance, technical superiority, adoption, token value capture, or competitor comparison."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "BROCKUGANDA/pactera",
       "source_readme_available": true,
       "token_contract_verified": false
     },

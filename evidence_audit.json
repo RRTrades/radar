@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-15T06:51:11+00:00",
+  "audited_at_utc": "2026-12-16T05:52:09+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -173,6 +173,41 @@
       },
       "repository": "574710939lb-design/solana-stablecoin-liquidity-dashboard",
       "repository_url": "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/57blocks/ai-security-audit",
+        "https://github.com/57blocks/ai-security-audit/commit/022fed8852e74fe5a2d9802c65e8a228a2240adb",
+        "https://github.com/57blocks/ai-security-audit/commit/831c0e76e1e57244fa7c104901cf5f0bb94a83f6",
+        "https://github.com/57blocks/ai-security-audit/commit/fe1af719f52ce7c7627e6ac9e010261f60385d24"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 2,
+        "github_stars_public": 97,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "57blocks/ai-security-audit",
+      "repository_url": "https://github.com/57blocks/ai-security-audit",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -868,7 +903,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/apelevel/whisper",
@@ -1245,6 +1280,76 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/BeardedVikingTX/API_MyCitadel",
+        "https://github.com/BeardedVikingTX/API_MyCitadel/commit/3bb6a133dc4eed3ed37e0779f6c65a096332c6e3",
+        "https://github.com/BeardedVikingTX/API_MyCitadel/commit/2af2e6ad4219cb029a9a16ee0b8333f434a5ed9c",
+        "https://github.com/BeardedVikingTX/API_MyCitadel/commit/1020f9557243a6619fdf451a8db6d041f07609ba"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "BeardedVikingTX/API_MyCitadel",
+      "repository_url": "https://github.com/BeardedVikingTX/API_MyCitadel",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/BeardedVikingTX/MyCitadel",
+        "https://github.com/BeardedVikingTX/MyCitadel/commit/69b9977a2887d963c4534af473e5df0e9a79eaa9",
+        "https://github.com/BeardedVikingTX/MyCitadel/commit/5f02cd996df732d53529727f1c5694f8693f1256",
+        "https://github.com/BeardedVikingTX/MyCitadel/commit/9454bf42a9cd713f3c02bd15e411b03b979e0e9e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "BeardedVikingTX/MyCitadel",
+      "repository_url": "https://github.com/BeardedVikingTX/MyCitadel",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-23T06:17:45+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1452,6 +1557,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/BROCKUGANDA/pactera",
+        "https://github.com/BROCKUGANDA/pactera/commit/1850c7886b0091ee17437e7562cd096863ac4047",
+        "https://github.com/BROCKUGANDA/pactera/commit/2eda22639f72ffab7f583289008774b68407cd7b",
+        "https://github.com/BROCKUGANDA/pactera/commit/3d8598e2898a036882f3ddafaf0f16a507a1d06a"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "BROCKUGANDA/pactera",
+      "repository_url": "https://github.com/BROCKUGANDA/pactera",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-11T06:49:31+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1482,6 +1622,40 @@
       },
       "repository": "buanakeling12/soroban-sentinel",
       "repository_url": "https://github.com/buanakeling12/soroban-sentinel",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/bugshunter666/bugshunter666",
+        "https://github.com/bugshunter666/bugshunter666/commit/a1554e7e0f21a161411bb561e76de87430c27316",
+        "https://github.com/bugshunter666/bugshunter666/commit/4a03cd3491fa5492034f449de8ef824b04eb48ba"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "bugshunter666/bugshunter666",
+      "repository_url": "https://github.com/bugshunter666/bugshunter666",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3253,6 +3427,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/georgeonweb3/mandate-stellar",
+        "https://github.com/georgeonweb3/mandate-stellar/commit/fa56f59df1ac49acaa4b768811f51489cc2e3296",
+        "https://github.com/georgeonweb3/mandate-stellar/commit/6abdb536d369bcb8cb2219a00ef08f0e41e71293",
+        "https://github.com/georgeonweb3/mandate-stellar/commit/c0d815ff74e629f3d35cdc0d62ebd725cced1dcc"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "georgeonweb3/mandate-stellar",
+      "repository_url": "https://github.com/georgeonweb3/mandate-stellar",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-26T06:08:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3422,6 +3631,39 @@
       },
       "repository": "hgdttf/decentralized-voting-system",
       "repository_url": "https://github.com/hgdttf/decentralized-voting-system",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/hongzhewenbo1/zkp-privacy-authentication",
+        "https://github.com/hongzhewenbo1/zkp-privacy-authentication/commit/67aad6076773820a11f4ecb6083d9a5895ef3fe4"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "hongzhewenbo1/zkp-privacy-authentication",
+      "repository_url": "https://github.com/hongzhewenbo1/zkp-privacy-authentication",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4606,6 +4848,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/KingDavid9999/soroban-security-reviewer",
+        "https://github.com/KingDavid9999/soroban-security-reviewer/commit/b7a4993b14b04b607389cb5d0447408ce706e14a",
+        "https://github.com/KingDavid9999/soroban-security-reviewer/commit/eb91e9fb7eb1731cca882c9e1f1dc59433860568",
+        "https://github.com/KingDavid9999/soroban-security-reviewer/commit/f899230deb2bdd025f8479e8c54f961d383bdf29"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": false,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "KingDavid9999/soroban-security-reviewer",
+      "repository_url": "https://github.com/KingDavid9999/soroban-security-reviewer",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-06T06:08:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4671,6 +4948,41 @@
       },
       "repository": "kkgg123600/blackreefsec",
       "repository_url": "https://github.com/kkgg123600/blackreefsec",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/kongali1720/awesome-appsec-web3-security",
+        "https://github.com/kongali1720/awesome-appsec-web3-security/commit/ba307173c68e2f40d413d2ecd11594ec0c9e67e1",
+        "https://github.com/kongali1720/awesome-appsec-web3-security/commit/33989b7a708c2e2d85666ac661fee6c124a74048",
+        "https://github.com/kongali1720/awesome-appsec-web3-security/commit/8e3d337dcdab2e255b474a0a8e960bc387594c3e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "kongali1720/awesome-appsec-web3-security",
+      "repository_url": "https://github.com/kongali1720/awesome-appsec-web3-security",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7590,6 +7902,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-16T05:52:09+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/shin9-source/orbit-tollbooth",
+        "https://github.com/shin9-source/orbit-tollbooth/commit/9b5f344757d1088208be86289886b6072d76c5dc"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "shin9-source/orbit-tollbooth",
+      "repository_url": "https://github.com/shin9-source/orbit-tollbooth",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-09T06:52:47+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -9651,5 +9996,5 @@
   "remaining_unaudited_priority": 0,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 278
+  "total_audited_unique": 288
 }
