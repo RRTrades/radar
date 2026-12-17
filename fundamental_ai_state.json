@@ -434,24 +434,24 @@
       "token_contract_verified": false
     },
     "abhaykumarsahu1/aetherpq": {
-      "analyzed_at_utc": "2026-12-02T07:32:03+00:00",
+      "analyzed_at_utc": "2026-12-17T05:53:15+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
-              "https://github.com/Abhaykumarsahu1/AetherPQ"
+              "https://github.com/Abhaykumarsahu1/AetherPQ",
+              "https://github.com/Abhaykumarsahu1/AetherPQ/commit/7ca210ce449c360a01315ee86976d45979ea6825"
             ],
-            "missing_evidence": "Independent user statistics, external mentions, or real‑world deployments.",
-            "rationale": "Repository shows zero stars, forks, tests, and no external usage evidence; adoption claims are unverified.",
+            "missing_evidence": "Verified user statistics, third‑party reviews, or real‑world deployment data.",
+            "rationale": "No independent user metrics, audits, or external usage evidence; repository shows zero stars and no tests.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
-              "https://github.com/Abhaykumarsahu1/AetherPQ#readme",
-              "https://github.com/dawnwallet/erc4337-wallet"
+              "https://github.com/Abhaykumarsahu1/AetherPQ#readme"
             ],
-            "missing_evidence": "Side‑by‑side feature/benchmark comparison with other ERC‑4337 or PQ wallets.",
-            "rationale": "Project lists potential competitors but provides no comparative data or analysis.",
+            "missing_evidence": "Comparative studies or benchmarks against listed smart‑wallet projects.",
+            "rationale": "Potential competitors are listed without any objective analysis of feature or security differences.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
@@ -459,28 +459,28 @@
               "https://github.com/Abhaykumarsahu1/AetherPQ#readme",
               "https://github.com/Abhaykumarsahu1/AetherPQ/commit/d6bb950ab303f053372ae6f5e107c71b5b4d7499"
             ],
-            "missing_evidence": "Independent performance measurements and security audit reports.",
-            "rationale": "Gas usage and hybrid signature claims are only self‑reported; no external benchmarks or audits.",
+            "missing_evidence": "Independent security audits, gas cost comparisons, or peer‑reviewed performance measurements.",
+            "rationale": "Hybrid wallet design, key‑blob storage, and ML‑DSA‑44 usage are described but lack third‑party benchmarks, audits, or performance validation.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/Abhaykumarsahu1/AetherPQ#readme"
             ],
-            "missing_evidence": "Information on any native token, its utility, and economic incentives.",
-            "rationale": "No token or economic model is described, so token value capture cannot be assessed.",
-            "status": "INSUFFICIENT_EVIDENCE"
+            "missing_evidence": "Any token contract, vesting schedule, or revenue model.",
+            "rationale": "Project documentation contains no token, economic model, or mechanism for value capture.",
+            "status": "CONTRADICTED"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Abhaykumarsahu1/AetherPQ#readme"
             ],
-            "missing_evidence": "Third‑party security research quantifying quantum risk to ECDSA wallets.",
-            "rationale": "No independent analysis shows that quantum attacks on current wallets are a pressing issue.",
+            "missing_evidence": "Independent security analyses or industry reports confirming quantum risk to Ethereum accounts.",
+            "rationale": "Problem of quantum‑exposed Ethereum accounts is asserted without independent data on threat timeline or actual impact.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "AetherPQ claims a hybrid quantum‑resistant ERC‑4337 wallet and scanner, but lacks independent evidence of the problem’s relevance, technical advantage, competitor standing, token economics, or real adoption."
+        "summary": "AetherPQ claims a hybrid ECDSA+ML‑DSA wallet and a quantum‑exposure scanner on Sepolia, but no independent evidence supports the problem relevance, technical edge, competition, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",

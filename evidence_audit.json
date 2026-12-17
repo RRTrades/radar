@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-16T05:52:09+00:00",
+  "audited_at_utc": "2026-12-17T05:53:04+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -71,6 +71,40 @@
       },
       "repository": "0xgoryu/security-research-lab",
       "repository_url": "https://github.com/0xgoryu/security-research-lab",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/1id-com/airs-zero-knowledge-privacy-recipes",
+        "https://github.com/1id-com/airs-zero-knowledge-privacy-recipes/commit/c39e3a02aae32e3e9e51ae0820ec1096dadcbe64",
+        "https://github.com/1id-com/airs-zero-knowledge-privacy-recipes/commit/770f777ef27ba84b5ec3aca96392dd7b71255def"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "1id-com/airs-zero-knowledge-privacy-recipes",
+      "repository_url": "https://github.com/1id-com/airs-zero-knowledge-privacy-recipes",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1487,6 +1521,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/bojackduy/stablecoin-lab03",
+        "https://github.com/bojackduy/stablecoin-lab03/commit/93dc6cea61693d5c19ec0a79d7fe9fc5f3248f50",
+        "https://github.com/bojackduy/stablecoin-lab03/commit/12b5236f15b368d59a278eeaf531e6675519eec2",
+        "https://github.com/bojackduy/stablecoin-lab03/commit/3354d5eaaa20e2c7146b02945331159e38fec551"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "bojackduy/stablecoin-lab03",
+      "repository_url": "https://github.com/bojackduy/stablecoin-lab03",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-24T06:09:33+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2485,6 +2554,40 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Eday25/orbitpay-receipts",
+        "https://github.com/Eday25/orbitpay-receipts/commit/c88797449af82448f0ff2f19959fe02878f15413",
+        "https://github.com/Eday25/orbitpay-receipts/commit/9329892834a47dd021c23d37f40b73cdb2724256"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "Eday25/orbitpay-receipts",
+      "repository_url": "https://github.com/Eday25/orbitpay-receipts",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-05T06:11:01+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2903,6 +3006,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/EternalCoder454/eternal-services",
+        "https://github.com/EternalCoder454/eternal-services/commit/47153928872e8047c5e242892c065473b935b5cf",
+        "https://github.com/EternalCoder454/eternal-services/commit/774b3af83467bf93f2c25c230c0b663e7dc797a9",
+        "https://github.com/EternalCoder454/eternal-services/commit/ffbdd0826ab7e2df12ef2343b8982e95182002f2"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "EternalCoder454/eternal-services",
+      "repository_url": "https://github.com/EternalCoder454/eternal-services",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3183,6 +3321,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Fiendraalter/ERC20-Token-Approval-Revoker",
+        "https://github.com/Fiendraalter/ERC20-Token-Approval-Revoker/commit/921189184f8c80bae2da191a589ad3d6ab922623",
+        "https://github.com/Fiendraalter/ERC20-Token-Approval-Revoker/commit/b21067996472bb4a9fe1748547f17c72e39662ec",
+        "https://github.com/Fiendraalter/ERC20-Token-Approval-Revoker/commit/102754166e32d03a922d32040b7a57e635f6f431"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 5,
+        "github_stars_public": 48,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Fiendraalter/ERC20-Token-Approval-Revoker",
+      "repository_url": "https://github.com/Fiendraalter/ERC20-Token-Approval-Revoker",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-12T06:40:22+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3353,6 +3526,41 @@
       },
       "repository": "freshstart2066-create/prismdex",
       "repository_url": "https://github.com/freshstart2066-create/prismdex",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/funtoons/orbitpay-guard",
+        "https://github.com/funtoons/orbitpay-guard/commit/3228f06c6dd6be91d1378395cda79ab47108c380",
+        "https://github.com/funtoons/orbitpay-guard/commit/5e73fac5395909ba747bb61e05b42efc0d5ef9cf",
+        "https://github.com/funtoons/orbitpay-guard/commit/3af1cd890ec2e907f5b8c7dabd2541854686ba22"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "funtoons/orbitpay-guard",
+      "repository_url": "https://github.com/funtoons/orbitpay-guard",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3597,6 +3805,40 @@
       },
       "repository": "harishkannanjs/protex-agent",
       "repository_url": "https://github.com/harishkannanjs/protex-agent",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/heathemich02-lab/sore-brain-coin-contracts",
+        "https://github.com/heathemich02-lab/sore-brain-coin-contracts/commit/fe50ffcfb630a059bc57c8809bba5aa6a676a0c6",
+        "https://github.com/heathemich02-lab/sore-brain-coin-contracts/commit/cff1ed407681080de2294851268cf9bd9d812f04"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "heathemich02-lab/sore-brain-coin-contracts",
+      "repository_url": "https://github.com/heathemich02-lab/sore-brain-coin-contracts",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5718,6 +5960,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/mlassst/stablecoin-depeg-risk",
+        "https://github.com/mlassst/stablecoin-depeg-risk/commit/db8d42b640fbfe3f73705b5c329adf39fe43f67e",
+        "https://github.com/mlassst/stablecoin-depeg-risk/commit/91a8c044408f865fc734882cf8d9363b6f421940",
+        "https://github.com/mlassst/stablecoin-depeg-risk/commit/446c1010359b50d6e65921815799fd9df89bc88d"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "mlassst/stablecoin-depeg-risk",
+      "repository_url": "https://github.com/mlassst/stablecoin-depeg-risk",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-27T06:13:17+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6545,6 +6822,39 @@
       },
       "repository": "paidonchain/bug-hunt",
       "repository_url": "https://github.com/paidonchain/bug-hunt",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/panzauto46-bot/orbit-vault",
+        "https://github.com/panzauto46-bot/orbit-vault/commit/38373f3b86ffe501d4f01883064084cf8c68c3b0"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "panzauto46-bot/orbit-vault",
+      "repository_url": "https://github.com/panzauto46-bot/orbit-vault",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -8560,6 +8870,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Syriacode/stablecoin-reserve-service",
+        "https://github.com/Syriacode/stablecoin-reserve-service/commit/c46a8dc287ebad914dc9b8b638fdd4497c049a1a",
+        "https://github.com/Syriacode/stablecoin-reserve-service/commit/a8131de1a00456fd8692db83a3d0a25e5744c527",
+        "https://github.com/Syriacode/stablecoin-reserve-service/commit/b91df62820992ba2f45121218f85c6614eaebe02"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Syriacode/stablecoin-reserve-service",
+      "repository_url": "https://github.com/Syriacode/stablecoin-reserve-service",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-05T06:11:01+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -9810,6 +10155,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-17T05:53:04+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/zColdWater/bastion-orbit-stellar",
+        "https://github.com/zColdWater/bastion-orbit-stellar/commit/74163ae91add8d7fa2e0f104f38c3970e1c979e5"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "zColdWater/bastion-orbit-stellar",
+      "repository_url": "https://github.com/zColdWater/bastion-orbit-stellar",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -9996,5 +10374,5 @@
   "remaining_unaudited_priority": 0,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 288
+  "total_audited_unique": 299
 }
