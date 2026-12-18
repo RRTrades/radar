@@ -1,9 +1,9 @@
 {
   "buy_approved": 0,
   "counts": {
-    "LOW_PRIORITY_EXCLUSION_REVIEWABLE": 10,
-    "RESEARCH_PRIORITY_UNVERIFIED": 111,
-    "UNCONFIRMED_RELEVANCE": 79
+    "LOW_PRIORITY_EXCLUSION_REVIEWABLE": 8,
+    "RESEARCH_PRIORITY_UNVERIFIED": 109,
+    "UNCONFIRMED_RELEVANCE": 83
   },
   "entries": [
     {
@@ -134,31 +134,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "The Independent Live Benchmark, Protocol Validator, and Agentic Payment (x402/AP2) Trust Index for A2A Agents — https://a2abench.com",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "agent-payments"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "a2abench/a2abench",
-      "repository_url": "https://github.com/a2abench/a2abench",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "agent-payments"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "MEV Protection Scanner — x402-gated Cloudflare Worker: sandwich/fronation risk detection via mempool (bounty #45)",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -224,6 +199,31 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "Aceop-001/fiangshi",
       "repository_url": "https://github.com/Aceop-001/fiangshi",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "Policy-guarded agent payments on Stellar (x402-style, testnet)",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "agent66-builder/tillguard",
+      "repository_url": "https://github.com/agent66-builder/tillguard",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -634,31 +634,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "Soroban Sentinel — security scanner for Soroban smart contracts (CLI + web dashboard + on-chain audit attestation). Built for Stellar Hacks: Full Orbit.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "onchain-risk"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "buanakeling12/soroban-sentinel",
-      "repository_url": "https://github.com/buanakeling12/soroban-sentinel",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "Profile README: smart contract security work, repos and how I test",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -759,31 +734,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "Enterprise-grade smart contract security auditor: multi-pass LLM analysis, 7 parallel static pre-scan modules, CVSS 4.0 scoring, Foundry-verified benchmarks, SARIF export, and a real-time streaming web UI. Supports Solidity, Vyper, Move, and Chialisp.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "onchain-risk"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "DefiAudit0x/smart-contract-auditor",
-      "repository_url": "https://github.com/DefiAudit0x/smart-contract-auditor",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "Hour-by-hour redemption run stress tests for stablecoin reserves.",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -828,6 +778,31 @@
       "token_contract_verified": false,
       "topics": [
         "oracle-integrity"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "Targeted smart-contract security notes: Foundry 0.6/0.8 fuzzing, pre-audit fund screening.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "onchain-risk"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "Djaliltk-bit/audit-notes",
+      "repository_url": "https://github.com/Djaliltk-bit/audit-notes",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "onchain-risk"
       ],
       "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
     },
@@ -1184,6 +1159,31 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
+      "description": "Solidity Security & Verification — evidence-driven smart contract testing (landing page)",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "onchain-risk"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "francodoneddu-ctrl/francodoneddu-ctrl.github.io",
+      "repository_url": "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "onchain-risk"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
       "description": "Tonnel Network is the first Zero-Knowledge powered project built on the TON blockchain that provides privacy features for TON, JETTONs and NFTs.",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -1249,56 +1249,6 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "funtoons/orbitpay-guard",
       "repository_url": "https://github.com/funtoons/orbitpay-guard",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "agent-payments"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "Personal portfolio of Gary Kocsis, featuring DeFi protocol engineering, Solidity smart contracts, and smart contract security reviews.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "onchain-risk"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "garykocsis/garykocsis.github.io",
-      "repository_url": "https://github.com/garykocsis/garykocsis.github.io",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "Reference implementation of the Foliant agent-payments layer: policy-bounded agent accounts, payment channels and pools, x402-compatible metering.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "agent-payments"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "gazoy/foliant",
-      "repository_url": "https://github.com/gazoy/foliant",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -1509,31 +1459,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "Smart Contract Security Researcher | DeFi & Invariant Testing",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "onchain-risk"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "isetsec/isetsec",
-      "repository_url": "https://github.com/isetsec/isetsec",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "independent smart contract security researcher. no noise. just proof of work.",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -1578,31 +1503,6 @@
       "token_contract_verified": false,
       "topics": [
         "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "Hardware-enforced OCC 12 CFR Part 15 & GENIUS Act stablecoin circuit breakers on bare-metal Xilinx UltraScale+ FPGA. Blocks 125,000/125,000 (100%) reserve, liquidity-floor, concentration-cap, TOCTOU, and sanctions faults at 360 ns P50 with an 84 ns physical drop shunt. Includes C BAR0 harness, telemetry & SHA-256 manif",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "stablecoin-resilience"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "joeiko3424-svg/oikonomia-genius-act-occ-fpga",
-      "repository_url": "https://github.com/joeiko3424-svg/oikonomia-genius-act-occ-fpga",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "stablecoin-resilience"
       ],
       "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
     },
@@ -1984,31 +1884,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "Smart contract security research, vulnerability reproductions, and auditing labs",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "onchain-risk"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "Obi1Web3/applied-security-and-dev-labs",
-      "repository_url": "https://github.com/Obi1Web3/applied-security-and-dev-labs",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "onchain-risk"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "Post-Quantum Policy-Gated AI Agent Payment Vault on Stellar Protocol 30 (ML-DSA-65 + x402)",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -2078,6 +1953,31 @@
       "token_contract_verified": false,
       "topics": [
         "privacy-compliance"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "The autonomous memecoin launch agent with PumpFun tokenized-agent payments",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "pump-fun-hq/pump-ai",
+      "repository_url": "https://github.com/pump-fun-hq/pump-ai",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
       ],
       "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
     },
@@ -2199,6 +2099,31 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "RFTNetwork/rift-security",
       "repository_url": "https://github.com/RFTNetwork/rift-security",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "onchain-risk"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "Multi-chain DEX signal scanner and smart contract security intelligence platform.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "onchain-risk"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "sabiudardai-hue/abuldst-web3-intelligence",
+      "repository_url": "https://github.com/sabiudardai-hue/abuldst-web3-intelligence",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -2334,6 +2259,31 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
+      "description": "Privacy-preserving e-prescription redemption with zero-knowledge proofs: one protocol, two independent stacks (Circom/Groth16 and Noir/UltraHonk), cross-checked and benchmarked on five platforms.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "privacy-compliance"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "SPriTLab-CSE-IITJ/zk-ePrescription",
+      "repository_url": "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "privacy-compliance"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
       "description": "Social login account abstraction SDK for Stellar",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -2353,6 +2303,31 @@
       "token_contract_verified": false,
       "topics": [
         "wallet-usability"
+      ],
+      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "Soroban USDC vault and GenLayer mandate review for policy-controlled agent payments.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "Stellar-Policy-Pay/contracts",
+      "repository_url": "https://github.com/Stellar-Policy-Pay/contracts",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
       ],
       "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
     },
@@ -2509,7 +2484,7 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "High-performance cross-market arbitrage engine between Binance and Solana AMMs, built with Go, WebSocket streaming, and Jito MEV protection.",
+      "description": "A Solidity-based Account Abstraction project exploring smart contract wallets on zkSync Era. Built with Foundry and zkSync-specific tooling, featuring smart account deployment, transaction execution, and ERC-4337-inspired account abstraction concepts.",
       "exclusion_indicators": [],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2519,15 +2494,15 @@
         "unresolved_problem": "NOT_VERIFIED"
       },
       "matched_topics_from_metadata": [
-        "mev-execution"
+        "wallet-usability"
       ],
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "Tom910117/cex-dex-arb-engine",
-      "repository_url": "https://github.com/Tom910117/cex-dex-arb-engine",
+      "repository": "therealWiliiam/zkSync-Account-Abstraction-project",
+      "repository_url": "https://github.com/therealWiliiam/zkSync-Account-Abstraction-project",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
-        "mev-execution"
+        "wallet-usability"
       ],
       "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
     },
@@ -2547,8 +2522,8 @@
         "mev-execution"
       ],
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "Tom910117/cex-dex-arb-engine-public",
-      "repository_url": "https://github.com/Tom910117/cex-dex-arb-engine-public",
+      "repository": "Tom910117/cex-dex-arb-engine",
+      "repository_url": "https://github.com/Tom910117/cex-dex-arb-engine",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -2759,54 +2734,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "A Python-based cryptographic security system for a shared student treasury. Implements secure communication and zero-knowledge authentication, 3-of-5 threshold vault access, and privacy-preserving voting, with simulated attacks to test and demonstrate its security.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "privacy-compliance"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "ZeyadAmr-16005823/Treasury-Project",
-      "repository_url": "https://github.com/ZeyadAmr-16005823/Treasury-Project",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "privacy-compliance"
-      ],
-      "triage_status": "RESEARCH_PRIORITY_UNVERIFIED"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "Post-Quantum Readiness Tracker: PQ cryptography status across major blockchains",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "0xlucasliao-g/pqc-status",
-      "repository_url": "https://github.com/0xlucasliao-g/pqc-status",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "UTXORA is an AI-powered security platform for Cardano that detects, analyzes, and monitors vulnerabilities in smart contracts. It combines automated security audits, multi-agent attack simulation, continuous on-chain monitoring, and real-time alerts to help developers identify threats, prevent exploits, and build more ",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -2923,6 +2850,31 @@
     },
     {
       "buy_approved": false,
+      "crypto_context_keyword_present": false,
+      "description": "agent-payment-assurance",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "AgentCollective404/agent-payment-assurance",
+      "repository_url": "https://github.com/AgentCollective404/agent-payment-assurance",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
       "crypto_context_keyword_present": true,
       "description": "Chain-agnostic sovereign AI infrastructure for decentralized artifact preservation, portable agent recovery, cryptographic verification, Proof of Agency and cross-network continuity. Blockchain-independent. Hardware-independent. Offline-first.",
       "exclusion_indicators": [],
@@ -2941,6 +2893,29 @@
       "token_contract_verified": false,
       "topics": [
         "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "Zero-dependency static security preflight CLI & GitHub Action for Solidity, Solana (Anchor), and Soroban (Rust) smart contracts.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "Agony13/contract-preflight",
+      "repository_url": "https://github.com/Agony13/contract-preflight",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "onchain-risk"
       ],
       "triage_status": "UNCONFIRMED_RELEVANCE"
     },
@@ -3091,31 +3066,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": false,
-      "description": "Zero-custody N-to-1 EIP-3009 crowdfunding & AI-agent payment pooling on QDay Aevum",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "agent-payments"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "bardiakz/zerolock-split",
-      "repository_url": "https://github.com/bardiakz/zerolock-split",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "agent-payments"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": false,
       "description": "⚡ Uniswap v4 Dynamic Volatility-Fee Hook for Loss-Versus-Rebalancing (LVR) Mitigation & Anti-MEV Protection",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -3158,6 +3108,31 @@
       "token_contract_verified": false,
       "topics": [
         "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": false,
+      "description": "Offline reviewer for Kite agent payment proposals and bounded evidence reconciliation",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "dr1am1/kasp",
+      "repository_url": "https://github.com/dr1am1/kasp",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
       ],
       "triage_status": "UNCONFIRMED_RELEVANCE"
     },
@@ -3271,29 +3246,6 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "Footloose9/hyperfabric-evolution",
       "repository_url": "https://github.com/Footloose9/hyperfabric-evolution",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": ":::writing{variant=\"standard\" id=\"62841\"} A secure agricultural supply chain management system using Blockchain, Post-Quantum Cryptography, Java Spring Boot, and MySQL. :::",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "gopikajayabal/agroquantum-ledger",
-      "repository_url": "https://github.com/gopikajayabal/agroquantum-ledger",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -3521,6 +3473,29 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
+      "description": "Cybersecurity portfolio documenting practical security projects, penetration testing, web exploitation, digital forensics, cryptography, artificial intelligence,blockchain and Python scripting.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "lindernyarcharomo/lindernyarcharomo",
+      "repository_url": "https://github.com/lindernyarcharomo/lindernyarcharomo",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
       "description": "Decentralised Blockchain based Public Key Infrastructure for digital Certificates signed using Post Quantum Cryptography",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -3704,6 +3679,31 @@
     },
     {
       "buy_approved": false,
+      "crypto_context_keyword_present": false,
+      "description": "Practice repo for learning AP2: Agent Payments Protocol",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "mtahamasood/ap2-practise",
+      "repository_url": "https://github.com/mtahamasood/ap2-practise",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
       "crypto_context_keyword_present": true,
       "description": "An autonomous AI-powered onchain research business built for the NEAR Hackathon. It researches blockchain projects, generates and sells intelligence reports, manages operational costs, and automates revenue distribution using NEAR infrastructure.",
       "exclusion_indicators": [],
@@ -3751,7 +3751,7 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "Static security analyzer for EVM/Solidity smart contracts — 28 detectors (EBG-001–EBG-028), 56 fixtures, --json output, MIT",
+      "description": "Static security analyzer for EVM/Solidity smart contracts — 29 detectors (EBG-001–EBG-029), 58 fixtures, --json output, MIT",
       "exclusion_indicators": [],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -3768,29 +3768,6 @@
       "token_contract_verified": false,
       "topics": [
         "onchain-risk"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": false,
-      "description": "AI-powered invoice management and secure agentic payments on QDay Aevum using ERC-4337 smart accounts and merchant-controlled approvals.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "na-veen06/SettleFlow-App",
-      "repository_url": "https://github.com/na-veen06/SettleFlow-App",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "agent-payments"
       ],
       "triage_status": "UNCONFIRMED_RELEVANCE"
     },
@@ -3908,31 +3885,6 @@
       "token_contract_verified": false,
       "topics": [
         "stablecoin-resilience"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": false,
-      "description": "OID4Pay open packages: merchant SDKs (Node, Python, browser bundle), the agent MCP server and UI components for OID4AC, the agentic-payment protocol.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "agent-payments"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "OID4Pay/oid4pay",
-      "repository_url": "https://github.com/OID4Pay/oid4pay",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "agent-payments"
       ],
       "triage_status": "UNCONFIRMED_RELEVANCE"
     },
@@ -4127,6 +4079,29 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
+      "description": "CryptoNFTGAN utilizes hash-function-based cryptography for secure decentralized storage and management within a blockchain-enabled platform system.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "SarahSMR/CryptoNFTGAN",
+      "repository_url": "https://github.com/SarahSMR/CryptoNFTGAN",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
       "description": "ZBTC is an independent C17 Proof-of-Work Layer 1 blockchain featuring SHA-256d, Bitcoin merged mining (AuxPoW), ASERT difficulty adjustment, optional Zcash-inspired shielded transactions, and a post-quantum cryptography roadmap (ZBTC-Q).",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -4267,29 +4242,6 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
-      "description": "ForkLore is an independent tech blog exploring cybersecurity, AI vulnerabilities, blockchain cryptography, digital forensics, and the hidden mechanics of online systems. From vibe-coded security flaws to algorithmic rabbit holes, follow the evidence, question the assumptions, and document the discoveries.",
-      "exclusion_indicators": [],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "su-satoshi/forklore",
-      "repository_url": "https://github.com/su-satoshi/forklore",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
-      ],
-      "triage_status": "UNCONFIRMED_RELEVANCE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
       "description": "CryptoNFTGenerator utilizes real-time cryptographic processing, auto-scaling for high-performance, blockchain-agnostic NFT creation and management module.",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -4349,6 +4301,29 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "thespiritdao/communityapp",
       "repository_url": "https://github.com/thespiritdao/communityapp",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
+      "description": "KEYWATCH is a blockchain-based public key transparency platform that detects unauthorized key replacement attacks using SHA-256 fingerprinting, cryptographic verification, Merkle trees, and tamper-evident blockchain records. Built to strengthen trust in public key distribution and prevent impersonation attacks.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "tirth-patel29/KEYWATCH",
+      "repository_url": "https://github.com/tirth-patel29/KEYWATCH",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [
@@ -4452,6 +4427,31 @@
     },
     {
       "buy_approved": false,
+      "crypto_context_keyword_present": false,
+      "description": "Minimal AP2 (Agent Payments Protocol) v0.2 human-present demo over A2A JSON-RPC",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [
+        "agent-payments"
+      ],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "vchirrav-eng/visap2",
+      "repository_url": "https://github.com/vchirrav-eng/visap2",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "agent-payments"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
       "crypto_context_keyword_present": true,
       "description": "Browser-local TypeScript cryptographic checksum validator for 19 blockchain address families (70+ chains) including BTC, EVM, Solana, Tron, XRP, Stellar, TON, Sui, Aptos, Cardano & Aleo.",
       "exclusion_indicators": [],
@@ -4501,6 +4501,29 @@
     {
       "buy_approved": false,
       "crypto_context_keyword_present": true,
+      "description": "AI agent for security research — hunting vulnerabilities in web apps, smart contracts, and mobile apps.",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "vinzagent/Vinzagent",
+      "repository_url": "https://github.com/vinzagent/Vinzagent",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "onchain-risk"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": true,
       "description": "TRUSTLY is an AI-powered Web3 trust and verification platform designed to make digital commerce safer and more transparent. It combines decentralized identity (DID), cryptographic credential verification, fraud detection, product and seller verification, and blockchain-based transparency to help users build trust in on",
       "exclusion_indicators": [],
       "fundamental_proofs": {
@@ -4541,6 +4564,29 @@
       "token_contract_verified": false,
       "topics": [
         "UNMAPPED_NEW_TOPIC_REVIEW_REQUIRED"
+      ],
+      "triage_status": "UNCONFIRMED_RELEVANCE"
+    },
+    {
+      "buy_approved": false,
+      "crypto_context_keyword_present": false,
+      "description": "Design spec: a Cardano oracle on the Bullet account-abstraction framework (design only, not implemented)",
+      "exclusion_indicators": [],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "matched_topics_from_metadata": [],
+      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
+      "repository": "xxAVOGADROxx/oracle-bullet",
+      "repository_url": "https://github.com/xxAVOGADROxx/oracle-bullet",
+      "token_contract": null,
+      "token_contract_verified": false,
+      "topics": [
+        "wallet-usability"
       ],
       "triage_status": "UNCONFIRMED_RELEVANCE"
     },
@@ -4844,60 +4890,6 @@
       "reason": "Metadata-only routing; claims and real-world performance not independently verified",
       "repository": "Men6d656e/dusd-stablecoin",
       "repository_url": "https://github.com/Men6d656e/dusd-stablecoin",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "stablecoin-resilience"
-      ],
-      "triage_status": "LOW_PRIORITY_EXCLUSION_REVIEWABLE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "An interactive dashboard prototype for monitoring stablecoin reserve coverage, stress-testing redemption liquidity, and flagging risks using issuer disclosures and simulated scenarios.",
-      "exclusion_indicators": [
-        "demo_or_simulation"
-      ],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "stablecoin-resilience"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "Miles-GU/stableproof",
-      "repository_url": "https://github.com/Miles-GU/stableproof",
-      "token_contract": null,
-      "token_contract_verified": false,
-      "topics": [
-        "stablecoin-resilience"
-      ],
-      "triage_status": "LOW_PRIORITY_EXCLUSION_REVIEWABLE"
-    },
-    {
-      "buy_approved": false,
-      "crypto_context_keyword_present": true,
-      "description": "An interactive dashboard prototype for monitoring stablecoin reserve coverage, stress-testing redemption liquidity, and flagging risks using issuer disclosures and simulated scenarios.",
-      "exclusion_indicators": [
-        "demo_or_simulation"
-      ],
-      "fundamental_proofs": {
-        "authentic_adoption": "NOT_VERIFIED",
-        "competitor_comparison": "NOT_VERIFIED",
-        "technical_superiority": "NOT_VERIFIED",
-        "token_value_capture": "NOT_VERIFIED",
-        "unresolved_problem": "NOT_VERIFIED"
-      },
-      "matched_topics_from_metadata": [
-        "stablecoin-resilience"
-      ],
-      "reason": "Metadata-only routing; claims and real-world performance not independently verified",
-      "repository": "Miles-GU/stableproof-V2",
-      "repository_url": "https://github.com/Miles-GU/stableproof-V2",
       "token_contract": null,
       "token_contract_verified": false,
       "topics": [

@@ -1566,51 +1566,51 @@
       "token_contract_verified": false
     },
     "chettz/easydefi": {
-      "analyzed_at_utc": "2026-12-01T07:29:36+00:00",
+      "analyzed_at_utc": "2026-12-18T05:52:39+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/chettz/EasyDeFi#readme"
             ],
-            "missing_evidence": "Live deployment URLs, user statistics, or third‑party validation",
-            "rationale": "Repository lacks usage metrics, user testimonials, or deployment evidence beyond a local dev setup.",
+            "missing_evidence": "User metrics, live deployment URLs, or third‑party adoption reports",
+            "rationale": "No evidence of users, deployments, or real‑world usage; only a starter project is visible.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/chettz/EasyDeFi#readme"
             ],
-            "missing_evidence": "Side‑by‑side feature or performance comparison with identified competitors",
-            "rationale": "Only unrelated GitHub search matches are listed; no direct comparison to existing DeFi wallets or AA solutions.",
+            "missing_evidence": "Competitor evaluation, feature matrix, or independent reviews",
+            "rationale": "Repository provides no analysis or data comparing this project to listed competitors.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/chettz/EasyDeFi#readme"
             ],
-            "missing_evidence": "Technical specifications, performance data, or comparative analysis",
-            "rationale": "No code or benchmarks demonstrating novel account abstraction or social‑login mechanisms are provided.",
+            "missing_evidence": "Technical architecture details, benchmarks, or comparative analysis",
+            "rationale": "No code or documentation demonstrating novel account abstraction or social‑login mechanisms beyond a generic web app scaffold.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/chettz/EasyDeFi#readme"
             ],
-            "missing_evidence": "Tokenomics documentation, smart‑contract code, or financial model",
-            "rationale": "No token contract, economics, or revenue model is presented in the repository.",
+            "missing_evidence": "Token contract source, economic model, or financial projections",
+            "rationale": "No token contract, tokenomics, or revenue model is present in the repo.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/chettz/EasyDeFi#readme"
             ],
-            "missing_evidence": "User pain points, market need analysis, or problem definition documentation",
-            "rationale": "Readme shows only a starter template; no evidence of a specific DeFi problem being addressed.",
+            "missing_evidence": "Explicit problem statement, whitepaper or design docs",
+            "rationale": "Readme shows only a Next.js template; no description of the specific DeFi problem being solved.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Project claims a non‑custodial DeFi earn app with social login and account abstraction, but only a generic Next.js scaffold is visible; no independent evidence supports problem relevance, technical edge, competition, token economics, or real adoption."
+        "summary": "Project claims a non‑custodial DeFi earn app with social login and account abstraction, but repository only contains a generic Next.js starter with no evidence of DeFi functionality, tokenomics, adoption, or technical differentiation."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -2066,6 +2066,72 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "divyaconnect/Sentinel.sol",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "dongsheng123132/moneyswitch": {
+      "analyzed_at_utc": "2026-12-18T05:52:39+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/dongsheng123132/moneyswitch",
+              "https://github.com/dongsheng123132/moneyswitch#readme"
+            ],
+            "missing_evidence": "Independent user statistics, third‑party usage reports, or verified on‑chain activity beyond self‑referenced links.",
+            "rationale": "Demo videos and testnet transaction links are self‑hosted; no independent usage metrics or real‑world deployment evidence is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/dongsheng123132/moneyswitch",
+              "https://github.com/dongsheng123132/moneyswitch#readme"
+            ],
+            "missing_evidence": "Independent comparative analysis against identified competitors.",
+            "rationale": "Only a list of loosely related projects is given; no objective comparison or validation of superiority is presented.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/dongsheng123132/moneyswitch",
+              "https://github.com/dongsheng123132/moneyswitch#readme"
+            ],
+            "missing_evidence": "Third‑party performance tests, security audits, or comparative technical studies.",
+            "rationale": "No external benchmarks, audits, or peer‑reviewed evaluations are provided to substantiate any technical advantage.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/dongsheng123132/moneyswitch",
+              "https://github.com/dongsheng123132/moneyswitch#readme"
+            ],
+            "missing_evidence": "Audited token economics, on‑chain analytics, or third‑party financial assessments.",
+            "rationale": "Claims of using USDC on Monad/Base lack external verification of token flow, economic model, or value capture mechanisms.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/dongsheng123132/moneyswitch",
+              "https://github.com/dongsheng123132/moneyswitch#readme"
+            ],
+            "missing_evidence": "Independent market research or expert analysis confirming the problem’s significance.",
+            "rationale": "The repository only self‑describes a multi‑device agent payment problem without third‑party validation or market analysis.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "MoneySwitch claims a self‑hosted web3 wallet for AI agents with per‑key limits and testnet demos, but no independent evidence supports its problem relevance, technical edge, competition, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "dongsheng123132/moneyswitch",
       "source_readme_available": true,
       "token_contract_verified": false
     },

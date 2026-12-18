@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-17T05:53:04+00:00",
+  "audited_at_utc": "2026-12-18T05:52:26+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -487,6 +487,41 @@
       },
       "repository": "agent402-dev/agent402-toolkit",
       "repository_url": "https://github.com/agent402-dev/agent402-toolkit",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/agent66-builder/tillguard",
+        "https://github.com/agent66-builder/tillguard/commit/3b726802e224b6e687a2a5767a0a56f0560c008b",
+        "https://github.com/agent66-builder/tillguard/commit/4fad97ca645763dc2bd8fa69a051ce07173c9246",
+        "https://github.com/agent66-builder/tillguard/commit/15fff292c0fabc4b6ee3553e1de3aaa96cc26317"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "agent66-builder/tillguard",
+      "repository_url": "https://github.com/agent66-builder/tillguard",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -1901,13 +1936,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/chettz/EasyDeFi",
-        "https://github.com/chettz/EasyDeFi/commit/3333ae07c1755c2e8402af56484d3b3f4ed6abf6",
-        "https://github.com/chettz/EasyDeFi/commit/11dd900321fbdb3eb3268c105fd2787bdf55dd6f",
-        "https://github.com/chettz/EasyDeFi/commit/8f453df26a42c31a8a8c9d7775b2d43f9ecf01da"
+        "https://github.com/chettz/EasyDeFi/commit/edd4971317362615b7770c86c26f47c00c9fc151",
+        "https://github.com/chettz/EasyDeFi/commit/5f354f05cf024619e67ff18dd56956acc8fabd7d",
+        "https://github.com/chettz/EasyDeFi/commit/4e49c097e43ba9792e48ae3dafb68402b1ee11b6"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2006,13 +2041,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/CoachyBit/apix402data-mcp",
-        "https://github.com/CoachyBit/apix402data-mcp/commit/1b6a40f345c0b53a5ce91a12dd02edb68ad7246d",
-        "https://github.com/CoachyBit/apix402data-mcp/commit/a1e13a0252a99f0b36c24cc304d8f4b603537a01",
-        "https://github.com/CoachyBit/apix402data-mcp/commit/b405a9c3de04bceb4c8e615b1c9094ce098c9baa"
+        "https://github.com/CoachyBit/apix402data-mcp/commit/8861aea626ec201f8f6e98780125db89c2ba7e3a",
+        "https://github.com/CoachyBit/apix402data-mcp/commit/049ee416e5c6c485916191730dcf0a3593c39285",
+        "https://github.com/CoachyBit/apix402data-mcp/commit/7302b00aa01311b85a20fc6b2ef9f0ebc446264f"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -2025,7 +2060,7 @@
       "observables": {
         "archived": false,
         "fork": false,
-        "github_forks_public": 0,
+        "github_forks_public": 3,
         "github_stars_public": 0,
         "has_build_manifest_at_root": true,
         "has_ci_directory_or_config_at_root": true,
@@ -2377,6 +2412,41 @@
       },
       "repository": "divyaconnect/Sentinel.sol",
       "repository_url": "https://github.com/divyaconnect/Sentinel.sol",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Djaliltk-bit/audit-notes",
+        "https://github.com/Djaliltk-bit/audit-notes/commit/a0b4594e3ee7cec7ccd7aeba78738a2cee8ed4e5",
+        "https://github.com/Djaliltk-bit/audit-notes/commit/79595f2e9ddd94e041c99773fc9809482089624c",
+        "https://github.com/Djaliltk-bit/audit-notes/commit/e9ed516ae1144a500670129c486c6416177ac1e6"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Djaliltk-bit/audit-notes",
+      "repository_url": "https://github.com/Djaliltk-bit/audit-notes",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3391,13 +3461,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-27T06:13:17+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io",
-        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/7c0ad659d2d43ed800208881a13050422c740117",
-        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/d1ea69a2966dd956742465d73e924220ed3f26db",
-        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/3854b8ec1d8cd39e4ea7648450c48f1abfc468aa"
+        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/45a593a562b393a2514898d560806237668f9793",
+        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/8c72b6cd409f5c97c246feff46c05817ddef54fe",
+        "https://github.com/francodoneddu-ctrl/francodoneddu-ctrl.github.io/commit/7c0ad659d2d43ed800208881a13050422c740117"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -3979,13 +4049,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-30T06:31:17+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Ibnu3456787/aevum-pay",
-        "https://github.com/Ibnu3456787/aevum-pay/commit/9dfa8b43535995e1571629278e37e69ecc803665",
-        "https://github.com/Ibnu3456787/aevum-pay/commit/c386ade13317a71134572ac705183f0ff64023ac",
-        "https://github.com/Ibnu3456787/aevum-pay/commit/7e02d47c36f4c2725b11bd2de69ca69bf70e25e5"
+        "https://github.com/Ibnu3456787/aevum-pay/commit/64b8177d14affe511c8ec29e4ff6fd01f5af1a83",
+        "https://github.com/Ibnu3456787/aevum-pay/commit/92ae61bb401f3658bcc2f23d9d33220eece7c1eb",
+        "https://github.com/Ibnu3456787/aevum-pay/commit/c30aa2b0605dcedad10fe2769436e918434177b5"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -4001,7 +4071,7 @@
         "github_forks_public": 0,
         "github_stars_public": 1,
         "has_build_manifest_at_root": true,
-        "has_ci_directory_or_config_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
         "has_license_at_root": true,
         "has_readme_at_root": true,
         "has_source_directory_at_root": true,
@@ -5402,13 +5472,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-01T07:29:23+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/LESOM-Dynamics/chainrivals-community",
-        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/7dcd41ad2907c2dcb3431cd5026c33b0fd1d4d05",
-        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/c11b7b0600da387ba3c0133a6038a688b3c87595",
-        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/74fa03809f2cfe309766296a7f6ae0cffe242049"
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/a6084551ba4669209940406f117ca8ad32a03b3a",
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/9d6f8816feedf3b1c91f491119d47b99fa47d413",
+        "https://github.com/LESOM-Dynamics/chainrivals-community/commit/ddbeb590e82e7e73d4b304b8f04892623b3df490"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -7133,6 +7203,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/pump-fun-hq/pump-ai",
+        "https://github.com/pump-fun-hq/pump-ai/commit/b6acd264c1d2a5cb95096338c4245f72570deee8",
+        "https://github.com/pump-fun-hq/pump-ai/commit/39e13bdd65a3bb46de786b4f7cfe4d9216373324",
+        "https://github.com/pump-fun-hq/pump-ai/commit/40ac085e528346558174c815794733d909d838b7"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "pump-fun-hq/pump-ai",
+      "repository_url": "https://github.com/pump-fun-hq/pump-ai",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-23T06:17:45+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -7829,6 +7934,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/sabiudardai-hue/abuldst-web3-intelligence",
+        "https://github.com/sabiudardai-hue/abuldst-web3-intelligence/commit/60ba079f31e05fa49172c3cff5bcfc0d8e051f10",
+        "https://github.com/sabiudardai-hue/abuldst-web3-intelligence/commit/0fa6b11cb6e07cd1d6809c9a2d1a889fafd9509f",
+        "https://github.com/sabiudardai-hue/abuldst-web3-intelligence/commit/19c5804f1407ab5afc2e2740105ff1534c0143f7"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "sabiudardai-hue/abuldst-web3-intelligence",
+      "repository_url": "https://github.com/sabiudardai-hue/abuldst-web3-intelligence",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-22T06:06:54+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8418,6 +8558,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription",
+        "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription/commit/f93c55b13e322428d463f21b1be7f2b4964ec74d",
+        "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription/commit/a36010ec6880578544be3090122080f2308b3cbe",
+        "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription/commit/909a5574f4aaa195577e2d32d588deef429ce46d"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "SPriTLab-CSE-IITJ/zk-ePrescription",
+      "repository_url": "https://github.com/SPriTLab-CSE-IITJ/zk-ePrescription",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-22T06:06:54+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8663,12 +8838,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-29T06:08:56+00:00",
+      "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Stellar-Policy-Pay/contracts",
-        "https://github.com/Stellar-Policy-Pay/contracts/commit/391bc148075a571ce21f48dd56e879c540cd73c5",
-        "https://github.com/Stellar-Policy-Pay/contracts/commit/63e75d05ededf6d04931bf3229861a3da22adc61"
+        "https://github.com/Stellar-Policy-Pay/contracts/commit/88e134b4389f476791085ae5a12a5dfc1e47b35b",
+        "https://github.com/Stellar-Policy-Pay/contracts/commit/35d8c663cf02074b5124dd8aec856e7676194e05",
+        "https://github.com/Stellar-Policy-Pay/contracts/commit/1c286898eac7cf07cb08f5275d166aafa7a2145b"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -8681,15 +8857,15 @@
       "observables": {
         "archived": false,
         "fork": false,
-        "github_forks_public": 0,
-        "github_stars_public": 0,
+        "github_forks_public": 28,
+        "github_stars_public": 26,
         "has_build_manifest_at_root": true,
         "has_ci_directory_or_config_at_root": true,
         "has_license_at_root": true,
         "has_readme_at_root": true,
         "has_source_directory_at_root": false,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 2
+        "recent_commit_objects_returned": 3
       },
       "repository": "Stellar-Policy-Pay/contracts",
       "repository_url": "https://github.com/Stellar-Policy-Pay/contracts",
@@ -10368,11 +10544,11 @@
     {
       "detail": "GitHub API request failed: HTTPError",
       "reason": "RuntimeError",
-      "repository": "ZeyadAmr-16005823/Treasury-Project"
+      "repository": "therealWiliiam/zkSync-Account-Abstraction-project"
     }
   ],
-  "remaining_unaudited_priority": 0,
+  "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 299
+  "total_audited_unique": 304
 }
