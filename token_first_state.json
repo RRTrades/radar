@@ -955,6 +955,34 @@
       ],
       "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
     },
+    "solana:293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump",
+      "declared_links": [
+        "https://www.solarisai.io",
+        "https://x.com/solarisbuild/status/2134346293493256550"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": null,
+      "profile_description": "project solaris",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "aucune paire exacte avec liquidité renseignée"
+      ],
+      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
+    },
     "solana:2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF": {
       "buy_approved": false,
       "chain": "solana",
@@ -1749,7 +1777,7 @@
       "first_seen_at": "2026-12-18T20:33:12+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": null,
       "profile_description": "",
       "project_token_link_verified": false,
@@ -4542,16 +4570,25 @@
       "first_seen_at": "2026-12-19T17:12:02+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
-      "market": null,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": {
+        "liquidity_usd": 2385.24,
+        "market_cap_usd": 2800,
+        "name": "catmas",
+        "pair_created_at_ms": 1797701685000,
+        "pair_url": "https://dexscreener.com/solana/gerh8jm28xv6pffd4nzgmxzm6kabmry62icsqthmbbhy",
+        "price_change_24h_pct": -88.77,
+        "symbol": "catmas",
+        "volume_24h_usd": 11740.15
+      },
       "profile_description": "catmas",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
       "triage_flags": [
-        "aucune paire exacte avec liquidité renseignée"
+        "liquidité inférieure à 25 000 USD"
       ],
-      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
+      "triage_status": "MARKET_RESEARCH_REVIEW"
     },
     "solana:6d6eQuyQoP1rZu1HPxcKF9BoQBaHZR9oqE1Ky97tpump": {
       "buy_approved": false,
@@ -5082,7 +5119,7 @@
       "first_seen_at": "2026-12-19T15:52:56+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": null,
       "profile_description": "Two of the fastest chains finally trade as one",
       "project_token_link_verified": false,
@@ -5562,43 +5599,6 @@
       ],
       "triage_status": "MARKET_RESEARCH_REVIEW"
     },
-    "solana:84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump",
-      "declared_links": [
-        "https://tryedge.fun",
-        "https://x.com/TryEdgeFun"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-18T00:52:49+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": {
-        "liquidity_usd": 7971.96,
-        "market_cap_usd": 20178,
-        "name": "edge",
-        "pair_created_at_ms": 1797554925000,
-        "pair_url": "https://dexscreener.com/solana/25s37y5rvenmnmqjhvjurxjxerrcroswwn4gite8qy4z",
-        "price_change_24h_pct": -14.74,
-        "symbol": "edge",
-        "volume_24h_usd": 28511.27
-      },
-      "profile_description": "",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "liquidité inférieure à 25 000 USD"
-      ],
-      "triage_status": "MARKET_RESEARCH_REVIEW"
-    },
     "solana:85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": {
       "buy_approved": false,
       "chain": "solana",
@@ -5617,16 +5617,16 @@
       "first_seen_at": "2026-12-19T13:11:10+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 159809.58,
-        "market_cap_usd": 386440,
+        "liquidity_usd": 159540.89,
+        "market_cap_usd": 388604,
         "name": "Rizzmas",
         "pair_created_at_ms": 1703441172000,
         "pair_url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-        "price_change_24h_pct": 0.45,
+        "price_change_24h_pct": 2.51,
         "symbol": "Rizzmas",
-        "volume_24h_usd": 32307.25
+        "volume_24h_usd": 31788.29
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -5748,16 +5748,16 @@
       "first_seen_at": "2026-12-19T13:11:10+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 17477.96,
-        "market_cap_usd": 46265,
+        "liquidity_usd": 16773.74,
+        "market_cap_usd": 43011,
         "name": "meme + coin =",
         "pair_created_at_ms": 1790542136000,
         "pair_url": "https://dexscreener.com/solana/cbr2ul7ktbr8muutj3fycurzerp28ga2p1vpumeky1je",
-        "price_change_24h_pct": 50,
+        "price_change_24h_pct": 37.08,
         "symbol": "moin",
-        "volume_24h_usd": 5878.99
+        "volume_24h_usd": 9046.29
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -5823,7 +5823,7 @@
       "first_seen_at": "2026-12-19T15:52:56+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": null,
       "profile_description": "",
       "project_token_link_verified": false,
@@ -6245,34 +6245,6 @@
       ],
       "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
     },
-    "solana:8pJ9M9GxN7XBvH3QjLfogUcN4EPY9wK4upCpBxhQpump": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "8pJ9M9GxN7XBvH3QjLfogUcN4EPY9wK4upCpBxhQpump",
-      "declared_links": [
-        "https://intheopensea.fun",
-        "https://x.com/intheopenseafun/status/2133693930273411417?a=ap7hLdV-8OpwMOeTppw&s=20"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-17T23:10:30+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": null,
-      "profile_description": "",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "aucune paire exacte avec liquidité renseignée"
-      ],
-      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
-    },
     "solana:8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump": {
       "buy_approved": false,
       "chain": "solana",
@@ -6627,6 +6599,39 @@
       "profile_description": "txNFT is a launchpad where every coin comes with its own NFT collection, up to 10,000 pieces, inscribed in Solana transactions. People buy the pieces, get them by trading the coin, or receive them for holding.",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "aucune paire exacte avec liquidité renseignée"
+      ],
+      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
+    },
+    "solana:9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
+      "declared_links": [
+        "https://rotabo.app",
+        "https://pump.fun/coin/9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump",
+        "https://x.com/Rotaboapp",
+        "https://t.me/rotabotoken",
+        "https://discord.gg/kKAgBZnjv",
+        "https://www.tiktok.com/@rotabo.app"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile",
+        "paid_boost"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": null,
+      "profile_description": "Rotabo — Need me? Find me. 🇨🇭\n\nRotabo is a Swiss-made marketplace that connects people with local help and services in their neighbourhood: drivers, handymen, cleaning, delivery and much more. Available in 38 languages, with no commissions between users.\n\n$ROTABO is the community token of the Rotabo app, launched on Solana.",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": true,
       "token_value_capture_verified": false,
       "triage_flags": [
         "aucune paire exacte avec liquidité renseignée"
@@ -7296,7 +7301,7 @@
       "first_seen_at": "2026-12-19T17:12:02+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": null,
       "profile_description": "Your assets should outlive your key.",
       "project_token_link_verified": false,
@@ -7586,16 +7591,16 @@
       "first_seen_at": "2026-12-19T15:52:56+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 9385.16,
-        "market_cap_usd": 25614,
+        "liquidity_usd": 1278.79,
+        "market_cap_usd": 1278,
         "name": "DiscordPad",
         "pair_created_at_ms": 1797700051000,
         "pair_url": "https://dexscreener.com/solana/b6twxnvhcsvmiuzouc7h2t8fkeqmumtsvv7adkwaj7hp",
-        "price_change_24h_pct": 2.91,
+        "price_change_24h_pct": -94.86,
         "symbol": "DPAD",
-        "volume_24h_usd": 4407.68
+        "volume_24h_usd": 31286.93
       },
       "profile_description": "Discord is home to millions of communities, creators and personalities who contribute to internet culture every day.\n\nWith DiscordPad, anyone can launch a token through pumpfun and allocate its creator fees directly to a Discord username.\n\n➤ Launch a coin through DiscordPad.\n➤ Enter any Discord username as the recipient.\n➤ Creator fees accumulate in their dedicated Solana wallet.\n➤ The recipient verifies their Discord account and claims their rewards.\n\nRecipients do not need to register beforehand. Their rewards can accumulate until they verify",
       "project_token_link_verified": false,
@@ -7710,43 +7715,6 @@
       ],
       "triage_status": "MARKET_RESEARCH_REVIEW"
     },
-    "solana:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-      "declared_links": [
-        "https://benicoinrbh.lol/",
-        "https://x.com/TurboJuggs/status/2133708051647529391"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-18T00:52:49+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": {
-        "liquidity_usd": 26923.74,
-        "market_cap_usd": 150024,
-        "name": "Ollie",
-        "pair_created_at_ms": 1797550649000,
-        "pair_url": "https://dexscreener.com/solana/atsa88jubpmpbwzq31rrdngmjsbigxsv7mzxx68y14yu",
-        "price_change_24h_pct": 534,
-        "symbol": "Ollie",
-        "volume_24h_usd": 1395413.3
-      },
-      "profile_description": "",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "hausse 24 h supérieure à 100 %"
-      ],
-      "triage_status": "MARKET_RESEARCH_REVIEW"
-    },
     "solana:B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump": {
       "buy_approved": false,
       "chain": "solana",
@@ -7766,16 +7734,16 @@
       "first_seen_at": "2026-12-19T00:51:58+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 4445.03,
-        "market_cap_usd": 7113,
+        "liquidity_usd": 3761.34,
+        "market_cap_usd": 5479,
         "name": "Ragatha's Horse",
         "pair_created_at_ms": 1797666621000,
         "pair_url": "https://dexscreener.com/solana/ed5nmssja58qwdqkfckzfd2uz2px3x8nsgpfkfmpfqww",
-        "price_change_24h_pct": -71.77,
+        "price_change_24h_pct": -78.26,
         "symbol": "Horse",
-        "volume_24h_usd": 72811.44
+        "volume_24h_usd": 73681.12
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -8080,6 +8048,34 @@
       "last_checked_at": "2026-12-18T23:50:48+00:00",
       "market": null,
       "profile_description": "We built Hatch last month and took it to $500K after two weeks of nonstop work.\n\nNow we’re back with a better idea.\n\nWhat if the next big crypto project was abandoned years ago?\n\nOur AI agents focus on uncovering unique crypto projects that no one else has successfully brought to life and that deserve a second chance with the right funding.\n\nIntroducing REVIVAL — The Crypto Resurrection Launchpad.\n\nOur mission is to revive abandoned crypto-native projects and bring their original developers back to building.\n\nThousands of promising crypto proje",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "aucune paire exacte avec liquidité renseignée"
+      ],
+      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
+    },
+    "solana:Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump",
+      "declared_links": [
+        "https://RobloxTownMethod.fun",
+        "https://x.com/StaticcsSOL/status/2134352919386562919?a=pe7d5DR1l8WNN1rBUoA&s=20"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": null,
+      "profile_description": "",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
@@ -9015,43 +9011,6 @@
       ],
       "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
     },
-    "solana:DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
-      "declared_links": [
-        "https://belief.family/",
-        "https://x.com/belieffamily"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-17T22:33:57+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": {
-        "liquidity_usd": 1952.79,
-        "market_cap_usd": 2046,
-        "name": "Belief",
-        "pair_created_at_ms": 1797546883000,
-        "pair_url": "https://dexscreener.com/solana/9vjz51hgfyn3nqmzlekhqi4scjlbykwuvghb6iwhicyi",
-        "price_change_24h_pct": -91.01,
-        "symbol": "BELIEF",
-        "volume_24h_usd": 86326.59
-      },
-      "profile_description": "",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "liquidité inférieure à 25 000 USD"
-      ],
-      "triage_status": "MARKET_RESEARCH_REVIEW"
-    },
     "solana:DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump": {
       "buy_approved": false,
       "chain": "solana",
@@ -9281,43 +9240,6 @@
         "aucune paire exacte avec liquidité renseignée"
       ],
       "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
-    },
-    "solana:Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump",
-      "declared_links": [
-        "https://makestar.org",
-        "https://x.com/JakubJedryszek/status/2133689100314046550?s=20"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-17T22:33:57+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": {
-        "liquidity_usd": 1256.35,
-        "market_cap_usd": 1272,
-        "name": "Make a Star",
-        "pair_created_at_ms": 1797549421000,
-        "pair_url": "https://dexscreener.com/solana/3a9glnmh56tgdptqmvgzy8bjhachumxwmqqvgg44gtaz",
-        "price_change_24h_pct": -94.61,
-        "symbol": "STAR",
-        "volume_24h_usd": 7104.59
-      },
-      "profile_description": "A new launchpad built to bring stars to life.",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "liquidité inférieure à 25 000 USD"
-      ],
-      "triage_status": "MARKET_RESEARCH_REVIEW"
     },
     "solana:Dm7nYqnxwSMK2GEUoR6zjbejwRFiL75cx7iKjpA7tqn3": {
       "buy_approved": false,
@@ -10714,16 +10636,16 @@
       "first_seen_at": "2026-12-18T21:14:52+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 157423.4,
-        "market_cap_usd": 842552,
+        "liquidity_usd": 160720.74,
+        "market_cap_usd": 881213,
         "name": "three.ws",
         "pair_created_at_ms": 1777446541000,
         "pair_url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-        "price_change_24h_pct": 142,
+        "price_change_24h_pct": 155,
         "symbol": "three",
-        "volume_24h_usd": 956974.24
+        "volume_24h_usd": 993309.72
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -11049,16 +10971,16 @@
       "first_seen_at": "2026-12-18T21:14:52+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 2051.22,
-        "market_cap_usd": 1875,
+        "liquidity_usd": 3131.78,
+        "market_cap_usd": 3418,
         "name": "Clanker Memes",
         "pair_created_at_ms": 1797625985000,
         "pair_url": "https://dexscreener.com/solana/b9rhyfqmzrtcdaothufbet3ykqv3nu3h8w1aoukbjqob",
-        "price_change_24h_pct": -97.64,
+        "price_change_24h_pct": -95.71,
         "symbol": "CLANKER",
-        "volume_24h_usd": 2485322.69
+        "volume_24h_usd": 2485947.03
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -11098,6 +11020,43 @@
         "volume_24h_usd": 15049.06
       },
       "profile_description": "We’ve onboarded the family & trainer of the kid (Vanya) who’s been going insanely viral right now across TikTok & Instagram right now\n\nThe clips are all over X as well, Vanya’s passion is something CT really needs right now \n\nFees go to to the family & they’ve pledged to use the fees to improve their boxing gym, & to make better videos for Vanya\n\nThey’ll also be adding the CA to bio and make some content around the token",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "liquidité inférieure à 25 000 USD"
+      ],
+      "triage_status": "MARKET_RESEARCH_REVIEW"
+    },
+    "solana:G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump",
+      "declared_links": [
+        "https://tetsuowavesol.site/",
+        "https://x.com/Tetsuo_Wave_X"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": {
+        "liquidity_usd": 1241.18,
+        "market_cap_usd": 1201,
+        "name": "Tetsuo Wave",
+        "pair_created_at_ms": 1797702980000,
+        "pair_url": "https://dexscreener.com/solana/6zb9hxaup3yqgeajyaxhxexu7nfrqw7vad7jesfz6gtu",
+        "price_change_24h_pct": -97.72,
+        "symbol": "WAVE",
+        "volume_24h_usd": 244189.7
+      },
+      "profile_description": "",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
@@ -11355,16 +11314,16 @@
       "first_seen_at": "2026-12-19T09:35:58+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 1513.21,
-        "market_cap_usd": 1414,
+        "liquidity_usd": 1488.91,
+        "market_cap_usd": 1391,
         "name": "Santa Optimus",
         "pair_created_at_ms": 1797671080000,
         "pair_url": "https://dexscreener.com/solana/611gxrcngjkgachtfw21ncy8edz46pacjjg8z7ybbrt5",
-        "price_change_24h_pct": -94.3,
+        "price_change_24h_pct": -94.4,
         "symbol": "SANTAMUS",
-        "volume_24h_usd": 745583.62
+        "volume_24h_usd": 745584.66
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -11863,34 +11822,6 @@
       "last_checked_at": "2026-12-19T01:51:22+00:00",
       "market": null,
       "profile_description": "",
-      "project_token_link_verified": false,
-      "promotion_is_not_endorsement": false,
-      "token_value_capture_verified": false,
-      "triage_flags": [
-        "aucune paire exacte avec liquidité renseignée"
-      ],
-      "triage_status": "NO_VERIFIABLE_TRADING_PAIR"
-    },
-    "solana:HVQoDAEZhPhMSJ9aWSoFKPoJDK7YHCb5jVBAMCdXedge": {
-      "buy_approved": false,
-      "chain": "solana",
-      "community_authenticity_verified": false,
-      "contract": "HVQoDAEZhPhMSJ9aWSoFKPoJDK7YHCb5jVBAMCdXedge",
-      "declared_links": [
-        "https://edgepad.tech",
-        "https://x.com/edgepadsol"
-      ],
-      "developer_verified": false,
-      "discovery_sources": [
-        "recent_profile"
-      ],
-      "exceptional_signal_approved": false,
-      "first_seen_at": "2026-12-18T00:52:49+00:00",
-      "fundamentals_verified": false,
-      "investor_verified": false,
-      "last_checked_at": "2026-12-18T00:52:49+00:00",
-      "market": null,
-      "profile_description": "Every coin gets its own quantum-safe Solana block with their logo into Edgenet pixel by pixel.",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
@@ -12467,16 +12398,16 @@
       "first_seen_at": "2026-12-17T22:33:57+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 5483.45,
-        "market_cap_usd": 9551,
+        "liquidity_usd": 3580.15,
+        "market_cap_usd": 4808,
         "name": "Robmas",
         "pair_created_at_ms": 1797554200000,
         "pair_url": "https://dexscreener.com/solana/7p6ghf6qqtkijpygmjdv5wmta8echepdg9ug9mhmxfby",
-        "price_change_24h_pct": -75.81,
+        "price_change_24h_pct": -86.61,
         "symbol": "ROBMAS",
-        "volume_24h_usd": 114953.88
+        "volume_24h_usd": 111696.21
       },
       "profile_description": "",
       "project_token_link_verified": false,
@@ -12521,6 +12452,42 @@
       "token_value_capture_verified": false,
       "triage_flags": [
         "liquidité inférieure à 25 000 USD"
+      ],
+      "triage_status": "MARKET_RESEARCH_REVIEW"
+    },
+    "solana:J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump",
+      "declared_links": [
+        "https://x.com/dogeofficialceo/status/2134304542854688822"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": {
+        "liquidity_usd": 27698.49,
+        "market_cap_usd": 156004,
+        "name": "Natural Retardation",
+        "pair_created_at_ms": 1797700926000,
+        "pair_url": "https://dexscreener.com/solana/8x66ij6x4s67jcuceuyafeokrswy4aqsvuj9dmfkxmug",
+        "price_change_24h_pct": 525,
+        "symbol": "NR",
+        "volume_24h_usd": 544525.93
+      },
+      "profile_description": "I am natural retardation.",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "hausse 24 h supérieure à 100 %"
       ],
       "triage_status": "MARKET_RESEARCH_REVIEW"
     },
@@ -12652,23 +12619,24 @@
       "first_seen_at": "2026-12-19T15:52:56+00:00",
       "fundamentals_verified": false,
       "investor_verified": false,
-      "last_checked_at": "2026-12-19T17:12:02+00:00",
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
       "market": {
-        "liquidity_usd": 10812.45,
-        "market_cap_usd": 31670,
+        "liquidity_usd": 17167.14,
+        "market_cap_usd": 73066,
         "name": "PIKACHU",
         "pair_created_at_ms": 1797682790000,
         "pair_url": "https://dexscreener.com/solana/adscf431xfpewgycyat6hrrsgujya8whdzhbbb1vjtrt",
-        "price_change_24h_pct": 25.92,
+        "price_change_24h_pct": 191,
         "symbol": "PIKACHU",
-        "volume_24h_usd": 189621.98
+        "volume_24h_usd": 288157.33
       },
       "profile_description": "Pikachu is the most cost-efficient coding agent harness, made by independent developer Govi who is received all the fees generated of this token",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
       "triage_flags": [
-        "liquidité inférieure à 25 000 USD"
+        "liquidité inférieure à 25 000 USD",
+        "hausse 24 h supérieure à 100 %"
       ],
       "triage_status": "MARKET_RESEARCH_REVIEW"
     },
@@ -12856,6 +12824,43 @@
         "volume_24h_usd": 85879.46
       },
       "profile_description": "",
+      "project_token_link_verified": false,
+      "promotion_is_not_endorsement": false,
+      "token_value_capture_verified": false,
+      "triage_flags": [
+        "liquidité inférieure à 25 000 USD"
+      ],
+      "triage_status": "MARKET_RESEARCH_REVIEW"
+    },
+    "solana:g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump": {
+      "buy_approved": false,
+      "chain": "solana",
+      "community_authenticity_verified": false,
+      "contract": "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump",
+      "declared_links": [
+        "https://x.com/unemployedcorp_/status/2134345777506037810",
+        "https://www.instagram.com/unemployed_corp"
+      ],
+      "developer_verified": false,
+      "discovery_sources": [
+        "recent_profile"
+      ],
+      "exceptional_signal_approved": false,
+      "first_seen_at": "2026-12-19T18:35:17+00:00",
+      "fundamentals_verified": false,
+      "investor_verified": false,
+      "last_checked_at": "2026-12-19T18:35:17+00:00",
+      "market": {
+        "liquidity_usd": 1782.69,
+        "market_cap_usd": 1881,
+        "name": "UNEMPLOYED CORP.",
+        "pair_created_at_ms": 1797702627000,
+        "pair_url": "https://dexscreener.com/solana/8rhfdkmbwubzcahayrwpvwjhr1bikt2hzeoqvg7dalpe",
+        "price_change_24h_pct": -92.42,
+        "symbol": "UNEMPLOYED",
+        "volume_24h_usd": 90919.14
+      },
+      "profile_description": "Full-Time Unemployed",
       "project_token_link_verified": false,
       "promotion_is_not_endorsement": false,
       "token_value_capture_verified": false,
