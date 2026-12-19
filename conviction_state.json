@@ -3800,6 +3800,69 @@
       "symbol": "FIGHT",
       "token": "base:0xd5b9a4c0fc3e789e563afc99a3bbee12c8e20a7c"
     },
+    "base:0xd6486dd43e1fab6feee1757c3354ef3f2d5d789a": {
+      "analyzed_at_utc": "2026-12-19T21:09:03+00:00",
+      "assessment": {
+        "buy_approved": false,
+        "community": {
+          "reason": "Liens de réseaux sociaux != preuve d’engagement organique",
+          "status": "NOT_VERIFIED"
+        },
+        "decision": "REJECT",
+        "exceptional_signal_approved": false,
+        "exclusions": [
+          "Liquidité inférieure à 100 000 USD ou inconnue",
+          "Volume 24h inférieur à 50 000 USD ou inconnu",
+          "Hausse de prix supérieure à 50 % sur 24h",
+          "Sécurité du contrat non validée : UNKNOWN",
+          "Lien officiel projet–contrat non corroboré",
+          "Problème et innovation non démontrés indépendamment",
+          "Supériorité technique non démontrée",
+          "Comparaison concurrentielle non démontrée",
+          "Équipe, développeurs et exécution non vérifiés",
+          "Investisseurs et partenariats non corroborés",
+          "Communauté authentique / engagement organique non vérifiés",
+          "Adoption, rétention et usage réel non vérifiés",
+          "Capture de valeur du token non démontrée",
+          "Distribution, inflation et unlocks non vérifiés",
+          "Valorisation relative / risque de dilution non étudiés",
+          "Catalyseurs et timing non corroborés"
+        ],
+        "fundamental_gates": {
+          "adoption_and_retention": "NOT_VERIFIED",
+          "catalysts_and_timing": "NOT_VERIFIED",
+          "community_authenticity": "NOT_VERIFIED",
+          "competitor_comparison": "NOT_VERIFIED",
+          "investors_and_partnerships": "NOT_VERIFIED",
+          "problem_innovation": "NOT_VERIFIED",
+          "project_token_link": "NOT_VERIFIED",
+          "team_and_execution": "NOT_VERIFIED",
+          "technical_advantage": "NOT_VERIFIED",
+          "token_value_capture": "NOT_VERIFIED",
+          "tokenomics_dilution": "NOT_VERIFIED",
+          "valuation": "NOT_VERIFIED"
+        },
+        "project_token_link": "NOT_VERIFIED",
+        "reputation": {
+          "persons": [],
+          "status": "NOT_VERIFIED"
+        },
+        "security": "UNKNOWN",
+        "security_notes": [
+          "GoPlus : is_honeypot inconnu"
+        ],
+        "source_declared_links": [
+          "https://exergon.ai/",
+          "https://exergon.ai/docs",
+          "https://x.com/exergon_l1"
+        ],
+        "source_pair_url": "https://dexscreener.com/base/0x097c15824e8c902f72808397cfc46190a793961c90eb39f43a7fcda70570670d"
+      },
+      "chain": "base",
+      "contract": "0xD6486dd43E1fAb6fEee1757C3354ef3F2D5D789A",
+      "symbol": "EXE",
+      "token": "base:0xd6486dd43e1fab6feee1757c3354ef3f2d5d789a"
+    },
     "base:0xd92157fb15df6de5fa142402c463fb7221549fe3": {
       "analyzed_at_utc": "2026-12-06T13:26:54+00:00",
       "assessment": {
@@ -45185,6 +45248,66 @@
       "symbol": "NEMOCHONK",
       "token": "solana:5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump"
     },
+    "solana:5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH": {
+      "analyzed_at_utc": "2026-12-19T21:09:03+00:00",
+      "assessment": {
+        "buy_approved": false,
+        "community": {
+          "reason": "Liens de réseaux sociaux != preuve d’engagement organique",
+          "status": "NOT_VERIFIED"
+        },
+        "decision": "REJECT",
+        "exceptional_signal_approved": false,
+        "exclusions": [
+          "Liquidité inférieure à 100 000 USD ou inconnue",
+          "Volume 24h inférieur à 50 000 USD ou inconnu",
+          "Lien officiel projet–contrat non corroboré",
+          "Problème et innovation non démontrés indépendamment",
+          "Supériorité technique non démontrée",
+          "Comparaison concurrentielle non démontrée",
+          "Équipe, développeurs et exécution non vérifiés",
+          "Investisseurs et partenariats non corroborés",
+          "Communauté authentique / engagement organique non vérifiés",
+          "Adoption, rétention et usage réel non vérifiés",
+          "Capture de valeur du token non démontrée",
+          "Distribution, inflation et unlocks non vérifiés",
+          "Valorisation relative / risque de dilution non étudiés",
+          "Catalyseurs et timing non corroborés"
+        ],
+        "fundamental_gates": {
+          "adoption_and_retention": "NOT_VERIFIED",
+          "catalysts_and_timing": "NOT_VERIFIED",
+          "community_authenticity": "NOT_VERIFIED",
+          "competitor_comparison": "NOT_VERIFIED",
+          "investors_and_partnerships": "NOT_VERIFIED",
+          "problem_innovation": "NOT_VERIFIED",
+          "project_token_link": "NOT_VERIFIED",
+          "team_and_execution": "NOT_VERIFIED",
+          "technical_advantage": "NOT_VERIFIED",
+          "token_value_capture": "NOT_VERIFIED",
+          "tokenomics_dilution": "NOT_VERIFIED",
+          "valuation": "NOT_VERIFIED"
+        },
+        "project_token_link": "NOT_VERIFIED",
+        "reputation": {
+          "persons": [],
+          "status": "NOT_VERIFIED"
+        },
+        "security": "PARTIAL_PASS",
+        "security_notes": [
+          "Contrôle partiel mint/freeze seulement"
+        ],
+        "source_declared_links": [
+          "https://www.clawtum.com",
+          "https://x.com/ClawTum"
+        ],
+        "source_pair_url": "https://dexscreener.com/solana/a3n2haybrcjmmvzobzx3a7krn9lyuxbqmedsafyvza6c"
+      },
+      "chain": "solana",
+      "contract": "5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH",
+      "symbol": "CLAWTUM",
+      "token": "solana:5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH"
+    },
     "solana:5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump": {
       "analyzed_at_utc": "2026-11-29T14:49:01+00:00",
       "assessment": {
@@ -85391,6 +85514,67 @@
       "contract": "AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump",
       "symbol": "XSTR",
       "token": "solana:AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump"
+    },
+    "solana:AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump": {
+      "analyzed_at_utc": "2026-12-19T21:09:03+00:00",
+      "assessment": {
+        "buy_approved": false,
+        "community": {
+          "reason": "Liens de réseaux sociaux != preuve d’engagement organique",
+          "status": "NOT_VERIFIED"
+        },
+        "decision": "REJECT",
+        "exceptional_signal_approved": false,
+        "exclusions": [
+          "Liquidité inférieure à 100 000 USD ou inconnue",
+          "Volume 24h inférieur à 50 000 USD ou inconnu",
+          "Sécurité du contrat non validée : UNKNOWN",
+          "Lien officiel projet–contrat non corroboré",
+          "Problème et innovation non démontrés indépendamment",
+          "Supériorité technique non démontrée",
+          "Comparaison concurrentielle non démontrée",
+          "Équipe, développeurs et exécution non vérifiés",
+          "Investisseurs et partenariats non corroborés",
+          "Communauté authentique / engagement organique non vérifiés",
+          "Adoption, rétention et usage réel non vérifiés",
+          "Capture de valeur du token non démontrée",
+          "Distribution, inflation et unlocks non vérifiés",
+          "Valorisation relative / risque de dilution non étudiés",
+          "Catalyseurs et timing non corroborés"
+        ],
+        "fundamental_gates": {
+          "adoption_and_retention": "NOT_VERIFIED",
+          "catalysts_and_timing": "NOT_VERIFIED",
+          "community_authenticity": "NOT_VERIFIED",
+          "competitor_comparison": "NOT_VERIFIED",
+          "investors_and_partnerships": "NOT_VERIFIED",
+          "problem_innovation": "NOT_VERIFIED",
+          "project_token_link": "NOT_VERIFIED",
+          "team_and_execution": "NOT_VERIFIED",
+          "technical_advantage": "NOT_VERIFIED",
+          "token_value_capture": "NOT_VERIFIED",
+          "tokenomics_dilution": "NOT_VERIFIED",
+          "valuation": "NOT_VERIFIED"
+        },
+        "project_token_link": "NOT_VERIFIED",
+        "reputation": {
+          "persons": [],
+          "status": "NOT_VERIFIED"
+        },
+        "security": "UNKNOWN",
+        "security_notes": [
+          "GoPlus inaccessible ou réponse invalide"
+        ],
+        "source_declared_links": [
+          "https://lyxai.chat",
+          "https://x.com/asklyx"
+        ],
+        "source_pair_url": "https://dexscreener.com/solana/8wobg7z139n9vrvsrxnpuqz54xz9sb9wrn1ehxmtrdet"
+      },
+      "chain": "solana",
+      "contract": "AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump",
+      "symbol": "LYX",
+      "token": "solana:AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump"
     },
     "solana:AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump": {
       "analyzed_at_utc": "2026-12-07T13:14:19+00:00",
@@ -152433,6 +152617,65 @@
       "contract": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump",
       "symbol": "LUCI",
       "token": "solana:r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump"
+    },
+    "solana:rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump": {
+      "analyzed_at_utc": "2026-12-19T21:09:03+00:00",
+      "assessment": {
+        "buy_approved": false,
+        "community": {
+          "reason": "Liens de réseaux sociaux != preuve d’engagement organique",
+          "status": "NOT_VERIFIED"
+        },
+        "decision": "REJECT",
+        "exceptional_signal_approved": false,
+        "exclusions": [
+          "Liquidité inférieure à 100 000 USD ou inconnue",
+          "Volume 24h inférieur à 50 000 USD ou inconnu",
+          "Lien officiel projet–contrat non corroboré",
+          "Problème et innovation non démontrés indépendamment",
+          "Supériorité technique non démontrée",
+          "Comparaison concurrentielle non démontrée",
+          "Équipe, développeurs et exécution non vérifiés",
+          "Investisseurs et partenariats non corroborés",
+          "Communauté authentique / engagement organique non vérifiés",
+          "Adoption, rétention et usage réel non vérifiés",
+          "Capture de valeur du token non démontrée",
+          "Distribution, inflation et unlocks non vérifiés",
+          "Valorisation relative / risque de dilution non étudiés",
+          "Catalyseurs et timing non corroborés"
+        ],
+        "fundamental_gates": {
+          "adoption_and_retention": "NOT_VERIFIED",
+          "catalysts_and_timing": "NOT_VERIFIED",
+          "community_authenticity": "NOT_VERIFIED",
+          "competitor_comparison": "NOT_VERIFIED",
+          "investors_and_partnerships": "NOT_VERIFIED",
+          "problem_innovation": "NOT_VERIFIED",
+          "project_token_link": "NOT_VERIFIED",
+          "team_and_execution": "NOT_VERIFIED",
+          "technical_advantage": "NOT_VERIFIED",
+          "token_value_capture": "NOT_VERIFIED",
+          "tokenomics_dilution": "NOT_VERIFIED",
+          "valuation": "NOT_VERIFIED"
+        },
+        "project_token_link": "NOT_VERIFIED",
+        "reputation": {
+          "persons": [],
+          "status": "NOT_VERIFIED"
+        },
+        "security": "PARTIAL_PASS",
+        "security_notes": [
+          "Contrôle partiel mint/freeze seulement"
+        ],
+        "source_declared_links": [
+          "https://x.com/hammypf?s=11"
+        ],
+        "source_pair_url": "https://dexscreener.com/solana/8rsrh7jkoe2czvdxwud9oxmy7mjrfwqh7xnufpxidjts"
+      },
+      "chain": "solana",
+      "contract": "rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump",
+      "symbol": "Hammy",
+      "token": "solana:rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump"
     },
     "solana:ringsy1T6zCTgnRXUTGemGXHRiHU2ZQiREtutkiTm6C": {
       "analyzed_at_utc": "2026-11-26T20:53:29+00:00",
