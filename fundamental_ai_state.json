@@ -1687,6 +1687,69 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "choiwjun/orbit-ledger": {
+      "analyzed_at_utc": "2026-12-19T05:47:00+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/choiwjun/orbit-ledger#readme"
+            ],
+            "missing_evidence": "Third‑party usage statistics, testimonials, or integration reports.",
+            "rationale": "Only internal demo and testnet runs are mentioned; no external user metrics, endorsements, or adoption data are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel",
+              "https://github.com/wevm/mppx",
+              "https://github.com/tempoxyz/mpp",
+              "https://github.com/tempoxyz/mpp-specs"
+            ],
+            "missing_evidence": "Independent side‑by‑side evaluations or feature/metric comparisons.",
+            "rationale": "Potential competitors are listed, but no comparative analysis or evidence shows orbit‑ledger is better or different.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/choiwjun/orbit-ledger#readme"
+            ],
+            "missing_evidence": "External performance tests, security audits, or peer reviews.",
+            "rationale": "Claims of real‑time warnings and accurate x402 counting lack third‑party benchmarks, audits, or performance validation.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [],
+            "missing_evidence": "Token contract, whitepaper, or economic analysis showing value capture.",
+            "rationale": "The project does not define any token, economic model, or mechanism for capturing token value, contradicting any implied token‑value claim.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/choiwjun/orbit-ledger#readme"
+            ],
+            "missing_evidence": "Independent research or industry reports on MPP channel refund risk.",
+            "rationale": "The README asserts a problem with unclaimed funds in MPP channels, but no external analysis or data confirms this issue exists or is significant.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Orbit-ledger claims to warn sellers of MPP channel refunds and count x402 payments, but no independent evidence supports problem relevance, technical edge, competition, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "choiwjun/orbit-ledger",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "codeswithroh/aevum-clearing-house": {
       "analyzed_at_utc": "2026-12-03T07:36:53+00:00",
       "assessment": {
@@ -2132,6 +2195,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "dongsheng123132/moneyswitch",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "eday25/orbitpay-receipts": {
+      "analyzed_at_utc": "2026-12-19T05:47:00+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Eday25/orbitpay-receipts#readme"
+            ],
+            "missing_evidence": "Third‑party usage reports, production deployments, or user metrics.",
+            "rationale": "Only a testnet transaction is shown; no independent adoption or usage evidence exists.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/Eday25/orbitpay-receipts#readme",
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel",
+              "https://github.com/wevm/mppx",
+              "https://github.com/tempoxyz/mpp"
+            ],
+            "missing_evidence": "Objective evaluation of competing projects and their relative capabilities.",
+            "rationale": "No independent comparison to listed or other solutions is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Eday25/orbitpay-receipts#readme"
+            ],
+            "missing_evidence": "Third‑party performance or security assessments comparing memo‑hash approach to alternatives.",
+            "rationale": "Claim that memo‑hash receipts are technically superior lacks independent verification or benchmarks.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Eday25/orbitpay-receipts#readme"
+            ],
+            "missing_evidence": "Evidence of a token model, market data, or economic analysis.",
+            "rationale": "Project has no token; any claim of token‑based value capture is unsubstantiated.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Eday25/orbitpay-receipts#readme"
+            ],
+            "missing_evidence": "Independent analysis or third‑party reports on the need for on‑chain payment receipts for agents.",
+            "rationale": "No independent sources confirm that proving payment terms for agents is an unresolved problem.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "OrbitPay claims to enable verifiable agent payments on Stellar via memo‑hash receipts, but no independent evidence supports the problem relevance, technical edge, competitor standing, token value capture, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Eday25/orbitpay-receipts",
       "source_readme_available": true,
       "token_contract_verified": false
     },
