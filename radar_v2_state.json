@@ -1531,6 +1531,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "solana:5kclkcnhmaw53eu1yucllcgbfcvhrfcbixkukjgppump": {
+      "chain": "solana",
+      "contract": "5KcLKcnHmaw53eU1yuCLLCGbFCVhrfcbiXkUkjGPpump",
+      "description_excerpt": "STABLES is collateral for StablePerps, a platform that allows users to go long or short up to 500X leverage on all stablecoins, ensuring a safe payment from point zero.",
+      "first_seen": "2026-12-20T17:30:30+00:00",
+      "last_seen": "2026-12-20T17:30:30+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "stablecoin"
+          ],
+          "id": "stablecoin-resilience"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "solana:5kdyvajsu8hwofzfvnpkdy2n4um1r2jxuklupymgpump": {
       "chain": "solana",
       "contract": "5KDyvAjSU8HWofZfVnpkdY2N4UM1R2jxUkLupYmgpump",
