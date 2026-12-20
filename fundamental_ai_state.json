@@ -312,51 +312,51 @@
       "token_contract_verified": false
     },
     "aaron11998/mev-protection-scanner": {
-      "analyzed_at_utc": "2026-12-05T06:11:12+00:00",
+      "analyzed_at_utc": "2026-12-20T05:45:47+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/aaron11998/mev-protection-scanner"
             ],
-            "missing_evidence": "User testimonials, usage statistics, or third‑party references to the scanner.",
-            "rationale": "No evidence of users, deployments, or external integrations is available.",
+            "missing_evidence": "User statistics, third‑party integrations, or adoption case studies.",
+            "rationale": "No independent proof of users, deployments, or community uptake.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/aaron11998/mev-protection-scanner"
             ],
-            "missing_evidence": "Objective comparison of features, accuracy, latency, or cost with listed competitors.",
-            "rationale": "Only a list of potential competitors is provided; no side‑by‑side analysis is present.",
+            "missing_evidence": "Comparative studies or objective feature/efficiency analyses.",
+            "rationale": "No side‑by‑side comparison with listed competitors or proof of superiority.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/aaron11998/mev-protection-scanner"
             ],
-            "missing_evidence": "Performance metrics, peer‑reviewed evaluations, or independent audits.",
-            "rationale": "Repository lacks benchmarks or comparative data to prove superiority over existing MEV tools.",
+            "missing_evidence": "Performance metrics, security audits, or peer‑reviewed evaluations.",
+            "rationale": "No independent benchmarks or technical analysis comparing this scanner to alternatives.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/aaron11998/mev-protection-scanner"
             ],
-            "missing_evidence": "Token contract, tokenomics, or any financial incentive structure.",
-            "rationale": "No token, economic model, or revenue mechanism is documented in the repo.",
+            "missing_evidence": "Details of any tokenomics, revenue model, or value‑capture mechanisms.",
+            "rationale": "No token or economic model is described or verified.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/aaron11998/mev-protection-scanner"
             ],
-            "missing_evidence": "Third‑party analysis or market studies showing demand for such a scanner.",
-            "rationale": "No independent sources verify that sandwich/fronation risk detection is a pressing unmet need.",
+            "missing_evidence": "Evidence of real MEV incidents and demand for such a scanner.",
+            "rationale": "No independent data proving sandwich/frontrun risk detection is needed or unaddressed.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "The repo provides a Cloudflare Worker scanner for MEV risks, but no independent evidence confirms the problem, technical edge, competition, token economics, or real adoption."
+        "summary": "The repository claims to provide an MEV protection scanner via a Cloudflare Worker, but no independent evidence confirms the problem, technical edge, competition, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -688,15 +688,15 @@
       "token_contract_verified": false
     },
     "andedauda2-alt/anagu": {
-      "analyzed_at_utc": "2026-12-05T06:11:12+00:00",
+      "analyzed_at_utc": "2026-12-20T05:45:47+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
-              "https://github.com/andedauda2-alt/Anagu"
+              "https://github.com/andedauda2-alt/Anagu/commit/199e9a4edaa4b044431078e24b1747c0c3ebc2b4"
             ],
-            "missing_evidence": "Adoption metrics, case studies, partnership announcements",
-            "rationale": "Repository provides no evidence of users, pilots, or partnerships validating real‑world use.",
+            "missing_evidence": "Independent reports, case studies, or third‑party endorsements of real‑world usage",
+            "rationale": "Repository lacks any external validation of users, pilots, or partnerships",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
@@ -704,39 +704,36 @@
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Comparative study, feature matrix, market positioning",
-            "rationale": "Only raw search matches are listed; no analysis of how this project differs from or improves upon them.",
+            "missing_evidence": "Independent analysis contrasting features, security, and scalability with competitors",
+            "rationale": "Only unverified search matches are listed; no systematic comparison is presented",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
-              "https://github.com/andedauda2-alt/Anagu",
-              "https://github.com/andedauda2-alt/Anagu/commit/c4a64e5f431c99f7b60cb73a23751e8de9dae7e1",
-              "https://github.com/andedauda2-alt/Anagu/commit/199e9a4edaa4b044431078e24b1747c0c3ebc2b4",
-              "https://github.com/andedauda2-alt/Anagu/commit/f78e849ba438e6744bcfab12ca44b6cbbfa532d9"
+              "https://github.com/andedauda2-alt/Anagu/commit/c4a64e5f431c99f7b60cb73a23751e8de9dae7e1"
             ],
-            "missing_evidence": "Architecture docs, performance metrics, code reviews",
-            "rationale": "Repository lacks documentation, benchmarks, or comparative code to substantiate claimed technical advantages.",
+            "missing_evidence": "Technical performance metrics, peer‑reviewed evaluations, or third‑party audits",
+            "rationale": "Repository provides no benchmarks, performance data, or comparative analysis to substantiate superiority",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/andedauda2-alt/Anagu"
             ],
-            "missing_evidence": "Tokenomics details, economic model, incentive structures",
-            "rationale": "No token contract, economics, or revenue model is presented to assess value capture mechanisms.",
+            "missing_evidence": "Tokenomics details, smart‑contract audit, and market activity evidence",
+            "rationale": "No token contract, economics, or market data are provided or verified",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/andedauda2-alt/Anagu"
             ],
-            "missing_evidence": "Problem definition, regulatory analysis, stakeholder interviews",
-            "rationale": "No external validation of the land title registration problem or regulatory need is provided.",
+            "missing_evidence": "Independent studies or reports describing the problem and demand",
+            "rationale": "No external sources confirm the need for this specific solution in Nigeria's land registry context",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Project claims a blockchain‑GIS‑NFT oracle for Nigerian land title registration, but provides no independent evidence of the problem, technical edge, competitor context, token economics, or real adoption."
+        "summary": "Project claims a blockchain‑GIS‑NFT oracle for Nigerian land title verification, but lacks independent evidence of problem relevance, technical superiority, competitor analysis, token value capture, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
