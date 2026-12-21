@@ -811,15 +811,15 @@
       "token_contract_verified": false
     },
     "apelevel/whisper": {
-      "analyzed_at_utc": "2026-12-06T06:08:36+00:00",
+      "analyzed_at_utc": "2026-12-21T06:09:01+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "User metrics, audit reports, or case studies",
-            "rationale": "No independent proof of users, audits, or real‑world deployment",
+            "missing_evidence": "Verified deployment statistics, user adoption data, or third‑party endorsements.",
+            "rationale": "No external usage metrics, user counts, or integration evidence are available.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
@@ -827,36 +827,36 @@
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Comparative study showing advantages or differences",
-            "rationale": "Only unverified search matches are listed; no analysis of competitors",
+            "missing_evidence": "Independent comparative analysis with similar marketplace or oracle projects.",
+            "rationale": "Only raw search matches are listed; no evidence of direct competition or comparative advantage.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Performance metrics, architecture details, or third‑party evaluations",
-            "rationale": "No independent benchmarks or technical comparisons are provided",
+            "missing_evidence": "Audits, performance benchmarks, or peer reviews comparing the tech.",
+            "rationale": "Claims of automated logic, safeguards, and oracle verification lack third‑party validation or benchmarks.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Token contract address, tokenomics documentation, or economic analysis",
-            "rationale": "No token contract, tokenomics, or financial model is presented",
+            "missing_evidence": "Detailed token model, economic analysis, or third‑party validation of value capture.",
+            "rationale": "No verifiable information on token economics, value capture, or financial incentives is provided.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/apelevel/whisper#readme"
             ],
-            "missing_evidence": "Evidence of market need or user pain points",
-            "rationale": "Problem the project solves is not independently demonstrated",
+            "missing_evidence": "Independent analysis of the problem domain and demand.",
+            "rationale": "No external sources verify the market need Whisper addresses.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "The Whisper repo claims to provide open‑source market infrastructure for a game, but no independent evidence of problem, technical edge, competition, token economics, or adoption is provided."
+        "summary": "Whisper claims to provide open‑source marketplace infrastructure linking private game events to Polygon, but no independent evidence confirms the problem it solves, technical edge, competitor standing, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",

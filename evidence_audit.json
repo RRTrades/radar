@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-20T05:45:35+00:00",
+  "audited_at_utc": "2026-12-21T06:08:49+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -277,6 +277,41 @@
       },
       "repository": "6figuresdev/-locust",
       "repository_url": "https://github.com/6figuresdev/-locust",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+        "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit/commit/273bdba64031ac83bc3a619533423f512938cda4",
+        "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit/commit/a551167458ee3602c52f25287cfad77237fb188e",
+        "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit/commit/585d1822c9ebc05f42ae7f7adaa3c6e429363321"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "95xp4qk8y5-code/axivault-mcp-toolkit",
+      "repository_url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -661,12 +696,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-04T06:14:31+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham",
-        "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham/commit/ff1a8820c9fe8ed2b9d90e84e4f324bf0a4bc82a",
-        "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham/commit/ffc6c8740c81880d87e46cd095d63534914749d8"
+        "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham/commit/51c0c5221b2dc75d7cc7eca1de0014533cdb73b9",
+        "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham/commit/ce0f42222a896b43a7cc7d0b207ea7d730d86810",
+        "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham/commit/baa084cf2ee0277bb914f60a3dd109cabb83434d"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -685,9 +721,9 @@
         "has_ci_directory_or_config_at_root": false,
         "has_license_at_root": false,
         "has_readme_at_root": true,
-        "has_source_directory_at_root": false,
-        "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 2
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
       },
       "repository": "amirioussamaa-arch/madt-stablecoin-dirham",
       "repository_url": "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham",
@@ -2180,6 +2216,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/cnboy999/orbitgate-stellar-agent-payments",
+        "https://github.com/cnboy999/orbitgate-stellar-agent-payments/commit/6b35d23084a43039a61bae5fee2791d62ad1ff02",
+        "https://github.com/cnboy999/orbitgate-stellar-agent-payments/commit/5ffa6d82bd5eeeee3a214f877655c0652f4a5c21",
+        "https://github.com/cnboy999/orbitgate-stellar-agent-payments/commit/b0d6bc330514e7d60bf1eb04d692acdc1b12bf9f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "cnboy999/orbitgate-stellar-agent-payments",
+      "repository_url": "https://github.com/cnboy999/orbitgate-stellar-agent-payments",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2419,7 +2490,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-04T06:14:31+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/devsoniclk/stablecoin-stress",
@@ -3316,6 +3387,41 @@
       },
       "repository": "eurocleartoken/weur",
       "repository_url": "https://github.com/eurocleartoken/weur",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/fachruz/segelai-stellar",
+        "https://github.com/fachruz/segelai-stellar/commit/62bb32ba8d0fb318e01a2957c2d2c01cfea83ab8",
+        "https://github.com/fachruz/segelai-stellar/commit/a0cab6bfdf101b2fb548ff5c048d3fa91aebee3d",
+        "https://github.com/fachruz/segelai-stellar/commit/9589ec9a29f32339ed612eb0c5754710344412b5"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "fachruz/segelai-stellar",
+      "repository_url": "https://github.com/fachruz/segelai-stellar",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4396,13 +4502,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/intelli-collective/ChainOps",
-        "https://github.com/intelli-collective/ChainOps/commit/2a06a58ef6b4cb4a331cfed737b0ce9f1b19abd4",
-        "https://github.com/intelli-collective/ChainOps/commit/68a0a9a83b22c62f7fa2e2a291e6150340178a4d",
-        "https://github.com/intelli-collective/ChainOps/commit/2061a9d125f7c90f6b5fc58386cfb887383fd924"
+        "https://github.com/intelli-collective/ChainOps/commit/6c63af8f70c01e5ea51477ef0bd40d9d2f8f2599",
+        "https://github.com/intelli-collective/ChainOps/commit/5b4a1dfd2d09a7592b762a189f0bae1677ec02f0",
+        "https://github.com/intelli-collective/ChainOps/commit/bd678bfb7b146dcbff9d4c194f6b1d6dbf512981"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -5647,13 +5753,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-04T06:14:31+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/KumailQazi/ClearQueueOmni",
-        "https://github.com/KumailQazi/ClearQueueOmni/commit/42a350f567c0038ff4fe46832c92a54975901cd8",
-        "https://github.com/KumailQazi/ClearQueueOmni/commit/3ba362611e77c72a66c27470c620be7900081ad6",
-        "https://github.com/KumailQazi/ClearQueueOmni/commit/28e338b0ee543a162ac14bfe7524e1cd4cf8d885"
+        "https://github.com/KumailQazi/ClearQueueOmni/commit/0933c0a7e041cbbcbd12dd3d941447317337db81",
+        "https://github.com/KumailQazi/ClearQueueOmni/commit/a84ca8145fd353fa213ff5b23a20377bedf0d2a2",
+        "https://github.com/KumailQazi/ClearQueueOmni/commit/47a0ce4c16220147de77d1320d03fbab553b7cba"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -5667,7 +5773,7 @@
         "archived": false,
         "fork": false,
         "github_forks_public": 0,
-        "github_stars_public": 1,
+        "github_stars_public": 2,
         "has_build_manifest_at_root": true,
         "has_ci_directory_or_config_at_root": false,
         "has_license_at_root": false,
@@ -7654,13 +7760,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-23T06:17:45+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/purinisowmya-cell/ZK-Trust",
-        "https://github.com/purinisowmya-cell/ZK-Trust/commit/cb50e8b9466c5dc91b113dd7aceb6da90faccff2",
         "https://github.com/purinisowmya-cell/ZK-Trust/commit/104d43fa987c03d3d9d5f7a1efe17c03e8b594a6",
-        "https://github.com/purinisowmya-cell/ZK-Trust/commit/e5ae43482b4cbff824c4d7a88f72ddfa7bf4b0a1"
+        "https://github.com/purinisowmya-cell/ZK-Trust/commit/e5ae43482b4cbff824c4d7a88f72ddfa7bf4b0a1",
+        "https://github.com/purinisowmya-cell/ZK-Trust/commit/34b9d38067bb86f78427b0caa9a3616a6bf940ed"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -7963,6 +8069,41 @@
       },
       "repository": "RetinaX-Org/RetinaX",
       "repository_url": "https://github.com/RetinaX-Org/RetinaX",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/rexlitea/web3-audit-invariants",
+        "https://github.com/rexlitea/web3-audit-invariants/commit/7d354c44ba07ea22d4a2d278a335acb6e76a79c3",
+        "https://github.com/rexlitea/web3-audit-invariants/commit/914430e85b750f28bae1ea9ee0da6ff2fe3a8436",
+        "https://github.com/rexlitea/web3-audit-invariants/commit/8c55d59cf66964feb8605b89595dc6ed4a9121a3"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "rexlitea/web3-audit-invariants",
+      "repository_url": "https://github.com/rexlitea/web3-audit-invariants",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -8385,13 +8526,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-22T06:06:54+00:00",
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Sagiri00/ZeroGate-Vault",
-        "https://github.com/Sagiri00/ZeroGate-Vault/commit/a30abdbcf5217f58c38468aa6bff8496fc8d5356",
-        "https://github.com/Sagiri00/ZeroGate-Vault/commit/7be7f36aa4b027f465f4cff5c8bd3fe19bca1df4",
-        "https://github.com/Sagiri00/ZeroGate-Vault/commit/58fdbb013c59704f20ff166a0e97f6f8a0723354"
+        "https://github.com/Sagiri00/ZeroGate-Vault/commit/a06de6ff28fd5957a96794aab3aa3dfeb5b65f50",
+        "https://github.com/Sagiri00/ZeroGate-Vault/commit/042a8ac0d64d6e8712f771e0838bca7556f3d8f6",
+        "https://github.com/Sagiri00/ZeroGate-Vault/commit/e25101b2203b405ccd9a897eca0ebf137068459f"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -8411,7 +8552,7 @@
         "has_license_at_root": false,
         "has_readme_at_root": true,
         "has_source_directory_at_root": true,
-        "has_tests_directory_at_root": false,
+        "has_tests_directory_at_root": true,
         "recent_commit_objects_returned": 3
       },
       "repository": "Sagiri00/ZeroGate-Vault",
@@ -10953,6 +11094,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-21T06:08:49+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ZenRega38/lunice",
+        "https://github.com/ZenRega38/lunice/commit/a7b2d7ffdfebe1709687425d48586da9fc881d1c",
+        "https://github.com/ZenRega38/lunice/commit/0ebb4d2f371ad9e68530eb965a8f2267e5eeaf96",
+        "https://github.com/ZenRega38/lunice/commit/d5ec0204bd3ab1148fc001b5ee9a1b9e16ada3db"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "ZenRega38/lunice",
+      "repository_url": "https://github.com/ZenRega38/lunice",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -11139,5 +11315,5 @@
   "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 321
+  "total_audited_unique": 326
 }
