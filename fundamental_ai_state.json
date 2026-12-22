@@ -622,6 +622,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "amirioussamaa-arch/madt-stablecoin-dirham": {
+      "analyzed_at_utc": "2026-12-22T12:43:00+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham#readme"
+            ],
+            "missing_evidence": "Evidence of real‑world usage, user base, or on‑chain activity beyond the testnet simulation.",
+            "rationale": "All activity is confined to Sepolia testnet; no real users, transactions, or market adoption are demonstrated.",
+            "status": "CONTRADICTED"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham#readme"
+            ],
+            "missing_evidence": "Comparative analysis or metrics against listed competitor projects.",
+            "rationale": "Project lists potential competitors but provides no objective evaluation of differences or advantages.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham#readme"
+            ],
+            "missing_evidence": "Performance, security, or audit evidence contrasting this implementation with other stablecoins.",
+            "rationale": "No independent benchmarks or comparisons showing the contract’s design outperforms existing stablecoin implementations.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham#readme"
+            ],
+            "missing_evidence": "None – the project admits no real token value exists.",
+            "rationale": "Readme explicitly states the token is a pedagogical simulation with no real value or exchangeability, contradicting any claim of value capture.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/amirioussamaa-arch/madt-stablecoin-dirham#readme"
+            ],
+            "missing_evidence": "Independent analysis or third‑party verification of the reserve‑backing problem and its relevance.",
+            "rationale": "Claimed to address reserve‑backed stablecoin verification, but no external validation that the problem remains unsolved or that the solution is effective.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Project simulates a Dirham‑backed stablecoin on Sepolia with reserve attestations, but offers no independent evidence of real reserves, technical edge, market adoption, or token value capture."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "amirioussamaa-arch/madt-stablecoin-dirham",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "anchor-trust/anchor-trust-bridge-watch": {
       "analyzed_at_utc": "2026-12-08T06:13:29+00:00",
       "assessment": {
@@ -1121,6 +1182,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Bechir-kh/EtherShield",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "bhanuteja05/chainsentinel-web3-security-lab": {
+      "analyzed_at_utc": "2026-12-22T12:43:00+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab"
+            ],
+            "missing_evidence": "Independent usage reports, case studies, or third‑party endorsements.",
+            "rationale": "No external evidence of users, deployments, or community uptake beyond a single GitHub star.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/ConsenSysDiligence/smart-contract-best-practices",
+              "https://github.com/ConsenSysDiligence/mythril",
+              "https://github.com/transmissions11/solcurity",
+              "https://github.com/TokenMarketNet/smart-contracts",
+              "https://github.com/nascentxyz/simple-security-toolkit"
+            ],
+            "missing_evidence": "Third‑party comparative study or head‑to‑head evaluation.",
+            "rationale": "Project lists potential competitors but provides no objective comparison data.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab#readme"
+            ],
+            "missing_evidence": "Independent performance or feature comparison with other security tools.",
+            "rationale": "Claims of superior scanning or monitoring lack external benchmarks or peer review.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab#readme"
+            ],
+            "missing_evidence": "Token contract address, whitepaper, or any documented token economic mechanism.",
+            "rationale": "The repository contains no token contract, tokenomics, or economic model to capture value.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/bhanuteja05/ChainSentinel-Web3-Security-Lab#readme"
+            ],
+            "missing_evidence": "Third‑party market analysis or expert validation of the need for a local‑first audit suite.",
+            "rationale": "No independent sources confirm the problem it claims to solve is unmet or significant.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "ChainSentinel is a local‑first smart‑contract security lab; independent evidence for its problem relevance, technical edge, competitor standing, token economics, or real adoption is lacking."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "bhanuteja05/ChainSentinel-Web3-Security-Lab",
       "source_readme_available": true,
       "token_contract_verified": false
     },

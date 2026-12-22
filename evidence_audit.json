@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-21T06:08:49+00:00",
+  "audited_at_utc": "2026-12-22T12:42:48+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -420,6 +420,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/abdulhafeezaidev/web3-security-portfolio",
+        "https://github.com/abdulhafeezaidev/web3-security-portfolio/commit/91b6ab3166a36f6b29e4a5a42da5cbbb7e82a70c"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "abdulhafeezaidev/web3-security-portfolio",
+      "repository_url": "https://github.com/abdulhafeezaidev/web3-security-portfolio",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-03T07:36:40+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -663,11 +696,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-11-23T06:17:45+00:00",
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/akhil9381/DigiLocker-Using-Blockchain",
-        "https://github.com/akhil9381/DigiLocker-Using-Blockchain/commit/b7cf541d3c758b9a6634fe4458980e9ad5588c53"
+        "https://github.com/akhil9381/DigiLocker-Using-Blockchain/commit/0abb3b2a0a1ec80d60cd1bd1d3ecd53f19b99a0e",
+        "https://github.com/akhil9381/DigiLocker-Using-Blockchain/commit/ff3d2902fa70dbc9d41dc99b925c4b7439a8624d",
+        "https://github.com/akhil9381/DigiLocker-Using-Blockchain/commit/304253d87ae644274e8ae5d53feadd34b7262ff1"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -688,7 +723,7 @@
         "has_readme_at_root": true,
         "has_source_directory_at_root": false,
         "has_tests_directory_at_root": false,
-        "recent_commit_objects_returned": 1
+        "recent_commit_objects_returned": 3
       },
       "repository": "akhil9381/DigiLocker-Using-Blockchain",
       "repository_url": "https://github.com/akhil9381/DigiLocker-Using-Blockchain",
@@ -2216,6 +2251,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/CleitonMarques-oss/orbitguard-stellar",
+        "https://github.com/CleitonMarques-oss/orbitguard-stellar/commit/b95ce5b1fdada0e0549ef29a9ec2671bfc7af6a7",
+        "https://github.com/CleitonMarques-oss/orbitguard-stellar/commit/d29f512ef44e204b72aaf1205063a7c7d3603882",
+        "https://github.com/CleitonMarques-oss/orbitguard-stellar/commit/874025362bc1a33fc4e629cb281ccedd3b3e8a20"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "CleitonMarques-oss/orbitguard-stellar",
+      "repository_url": "https://github.com/CleitonMarques-oss/orbitguard-stellar",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-21T06:08:49+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3426,6 +3496,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/faisal3156/BC-FogHealth",
+        "https://github.com/faisal3156/BC-FogHealth/commit/578c4e4b7d8ecb0559d40253946188853adf3b16",
+        "https://github.com/faisal3156/BC-FogHealth/commit/89e905bd9761f6ce402b8e4e425dd899d5ab9567",
+        "https://github.com/faisal3156/BC-FogHealth/commit/7ab9f394c375a81ac25fbbf80f72c9a97b496bca"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "faisal3156/BC-FogHealth",
+      "repository_url": "https://github.com/faisal3156/BC-FogHealth",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-08T06:13:16+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4262,6 +4367,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/HiddenDestroyer/vhdeqy",
+        "https://github.com/HiddenDestroyer/vhdeqy/commit/215e92cac38cdaa35802e5870f7a525c12dc3247"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "HiddenDestroyer/vhdeqy",
+      "repository_url": "https://github.com/HiddenDestroyer/vhdeqy",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-16T05:52:09+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4430,6 +4568,41 @@
       },
       "repository": "Ibnu3456787/aevumpay-hsk",
       "repository_url": "https://github.com/Ibnu3456787/aevumpay-hsk",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ikemHood/muxpay",
+        "https://github.com/ikemHood/muxpay/commit/6ef0912d685208c12b42e08d410f4026a5d7b303",
+        "https://github.com/ikemHood/muxpay/commit/a89427d5b166f5ef7752d1a47fa7b901f1ee65ac",
+        "https://github.com/ikemHood/muxpay/commit/c0c8c689fe1a2c805f6073ace0ea0f410f634601"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "ikemHood/muxpay",
+      "repository_url": "https://github.com/ikemHood/muxpay",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6064,6 +6237,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/luxdao/oracle",
+        "https://github.com/luxdao/oracle/commit/99c176d6ff7ecd5ad79bd2f9bd27cc40a8bea54d",
+        "https://github.com/luxdao/oracle/commit/16f2192150860d3fc0a76f91907a4db84e2abcd0",
+        "https://github.com/luxdao/oracle/commit/e29e9c90785fe8a20b77bcfc7508aaca6cbe1fda"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "luxdao/oracle",
+      "repository_url": "https://github.com/luxdao/oracle",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:59:41+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6624,6 +6832,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/mrglitchbz2/evm-studio",
+        "https://github.com/mrglitchbz2/evm-studio/commit/9650ee2f9a514c10d630e0645280e5ce2bbed09306c6d0ff8cb2d5567b748be9",
+        "https://github.com/mrglitchbz2/evm-studio/commit/fc702b186a091505602bec931070b87b0464f522765354aa51b19ca2e83c8c21",
+        "https://github.com/mrglitchbz2/evm-studio/commit/38126e2e3546d8df5214fd506f82e2609920340e83c8884ae20580b7988f81c7"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "mrglitchbz2/evm-studio",
+      "repository_url": "https://github.com/mrglitchbz2/evm-studio",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-11T06:49:31+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6825,6 +7068,39 @@
       },
       "repository": "Nearx-Labs/abstraction-stellar",
       "repository_url": "https://github.com/Nearx-Labs/abstraction-stellar",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/neica200/web3-multisig-wallet",
+        "https://github.com/neica200/web3-multisig-wallet/commit/dafcfed92546e10c16d82bc1b4fe401350368272"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "neica200/web3-multisig-wallet",
+      "repository_url": "https://github.com/neica200/web3-multisig-wallet",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7829,13 +8105,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-05T06:11:01+00:00",
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/RagoSpams/Chart",
-        "https://github.com/RagoSpams/Chart/commit/ba94a910e10960699466b1324127091b64607d43",
-        "https://github.com/RagoSpams/Chart/commit/f3838e8af06222d1d42164a4bdd359668a268192",
-        "https://github.com/RagoSpams/Chart/commit/2dbc1a4ea514d7e9bba885ec9cf1bb22d5fd8883"
+        "https://github.com/RagoSpams/Chart/commit/13180edf3473302994c08e61e9db240373cb66d8",
+        "https://github.com/RagoSpams/Chart/commit/b7ee9f4d83a69f2b7b8aeac9c523d5e164c55988",
+        "https://github.com/RagoSpams/Chart/commit/cf9df956fb8ed865148a05306f27d4de9bc534e1"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -9778,6 +10054,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-22T12:42:48+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb",
+        "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb/commit/6d2b0d7208cc2c4f275e41d062f30563a977f863",
+        "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb/commit/c949044326b397096b19d3203906b0781a071862",
+        "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb/commit/a397eea576d0fe671290cde14dc09dbc86c8c990"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "tdemir1407-bit/blockchain-oracle-tcmb",
+      "repository_url": "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-25T06:09:32+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -11315,5 +11626,5 @@
   "remaining_unaudited_priority": 1,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 326
+  "total_audited_unique": 335
 }
