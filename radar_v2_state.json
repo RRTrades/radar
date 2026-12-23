@@ -1429,6 +1429,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "solana:4ahtwzxarzud9toth4m7pawefdbky2wfjmt6db58lgnd": {
+      "chain": "solana",
+      "contract": "4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND",
+      "description_excerpt": "The cat with its own blockchain. $LMEOW is the Solana token that allows redemption for native LMEOW, a quantum-resistant memecoin powered by the same Scrypt mining technology as Dogecoin. Two post-quantum keys per native wallet, a fixed supply cap, and one smug cat coming for the dog's throne.",
+      "first_seen": "2026-12-23T09:47:02+00:00",
+      "last_seen": "2026-12-23T09:47:02+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "redemption"
+          ],
+          "id": "stablecoin-resilience"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "solana:4dg6nxqckymn2rmjkb8zgmzgufeawyei4ugpetqspump": {
       "chain": "solana",
       "contract": "4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump",
@@ -2611,6 +2628,23 @@
       "description_excerpt": "3,333 private identities // shielded by Privacy Rings // powered by Helius.",
       "first_seen": "2026-11-22T15:42:57+00:00",
       "last_seen": "2026-11-22T17:59:39+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "privacy"
+          ],
+          "id": "privacy-compliance"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
+    "solana:hmywwzsu6gmfexr3ztbzgfrtyqpwg6csfhdzs48kpump": {
+      "chain": "solana",
+      "contract": "HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump",
+      "description_excerpt": "A cross‑chain privacy protocol connecting Solana with Zcash’s shielded pool\nPowered by Halo 2 zero‑knowledge proofs, browser‑side ZIP‑32 key derivation, and encrypted shielded notes.",
+      "first_seen": "2026-12-23T09:47:02+00:00",
+      "last_seen": "2026-12-23T09:47:02+00:00",
       "matched_problems": [
         {
           "hits": [
