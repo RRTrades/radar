@@ -2133,52 +2133,53 @@
       "token_contract_verified": false
     },
     "dhruptel/ubc-2026-probability-oracle": {
-      "analyzed_at_utc": "2026-12-06T06:08:36+00:00",
+      "analyzed_at_utc": "2026-12-23T12:19:55+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
             ],
-            "missing_evidence": "Third‑party usage statistics or independent user testimonials",
-            "rationale": "User adoption claims rely on internal demo links; no external usage metrics are available.",
+            "missing_evidence": "User statistics, third‑party usage reports, or production‑network activity.",
+            "rationale": "Demo transactions on testnet are shown, but no independent proof of real users or production usage.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
+              "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme",
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Objective side‑by‑side evaluation against alternatives",
-            "rationale": "Only speculative competitor links are provided; no comparative analysis is shown.",
+            "missing_evidence": "Side‑by‑side feature and performance analysis versus identified competitors.",
+            "rationale": "Only speculative competitor links are provided; no comparative evaluation is shown.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
             ],
-            "missing_evidence": "Independent performance tests or peer reviews",
-            "rationale": "Claims of low‑cost gas and unique architecture lack external validation or benchmarks.",
+            "missing_evidence": "Independent performance measurements or security audit reports.",
+            "rationale": "Claims of low gas cost and fast updates are unverified by external benchmarks or audits.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
             ],
-            "missing_evidence": "Independent tokenomics audit or market data",
-            "rationale": "No verifiable token model, economics, or demand data are presented.",
+            "missing_evidence": "Detailed token/economic model and independent financial data.",
+            "rationale": "Project uses USDC for fees but offers no verified tokenomics or revenue model.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/DhruPtel/UBC-2026-Probability-Oracle#readme"
             ],
-            "missing_evidence": "Independent market analysis or user research",
-            "rationale": "No third‑party sources confirm the market need or problem being solved.",
+            "missing_evidence": "Third‑party market analysis or demand studies.",
+            "rationale": "No independent sources confirm the existence or magnitude of the problem the oracle aims to solve.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "The repo claims a probability oracle linking Gemini prediction markets to Arc testnet, with AI agents and a demo pool, but no independent evidence verifies its problem relevance, technical edge, competitor standing, token economics, or real adoption."
+        "summary": "Project claims a probability oracle for prediction‑market odds on Arc testnet, but independent evidence for problem relevance, technical edge, competition, token economics, or real adoption is lacking."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -2387,15 +2388,15 @@
       "token_contract_verified": false
     },
     "ekenmisireyakakum/anagu": {
-      "analyzed_at_utc": "2026-12-07T06:31:49+00:00",
+      "analyzed_at_utc": "2026-12-23T12:19:55+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Third‑party validation of deployments, user metrics, or partnership announcements.",
-            "rationale": "No independent evidence of pilots, users, or partnerships is presented; readme claims are unverified.",
+            "missing_evidence": "Independent verification of deployments, user metrics, or partnership announcements",
+            "rationale": "No evidence of pilots, users, or partnerships beyond the repository description",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
@@ -2403,34 +2404,36 @@
               "https://github.com/tacoinfra/harbinger",
               "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
             ],
-            "missing_evidence": "Objective market or technical comparison studies between ANAGU and established land‑registry or oracle platforms.",
-            "rationale": "Only raw GitHub links to unrelated projects are provided; no analysis shows how ANAGU compares to existing solutions.",
+            "missing_evidence": "Direct comparative study with identified land‑registry or oracle projects",
+            "rationale": "Only vague search matches provided; no analysis of how ANAGU differs or outperforms them",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Independent security audits, performance benchmarks, or comparative analyses of the chosen technologies.",
-            "rationale": "Technical stack is listed without third‑party benchmarks, audits, or performance metrics to substantiate superiority.",
+            "missing_evidence": "Performance, security, or scalability benchmarks compared to alternatives",
+            "rationale": "Technical stack listed without independent benchmarks or validation",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
-            "citations": [],
-            "missing_evidence": "Token contract, economic design documents, or any token‑related disclosures.",
-            "rationale": "No token or economic model is described, so token‑value capture cannot be evaluated.",
-            "status": "INSUFFICIENT_EVIDENCE"
+            "citations": [
+              "https://github.com/Ekenmisireyakakum/Anagu#readme"
+            ],
+            "missing_evidence": "Token specification, distribution plan, or revenue model",
+            "rationale": "Repository contains no token contract, economic model, or claim of token‑based value capture",
+            "status": "CONTRADICTED"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Ekenmisireyakakum/Anagu#readme"
             ],
-            "missing_evidence": "Independent studies or reports on land‑title registration challenges in Lagos/Nigeria.",
-            "rationale": "Project description asserts a land‑title issue but provides no external data confirming the problem’s scope or urgency.",
+            "missing_evidence": "Independent studies or reports on land title challenges in Lagos/Nigeria",
+            "rationale": "No external data confirming land title registration issues or need for this solution",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "ANAGU claims a blockchain‑GIS‑NFT land title platform, yet no independent evidence supports the problem relevance, technical edge, competitor standing, token economics, or real adoption."
+        "summary": "ANAGU claims a blockchain GIS‑NFT land title system, but no independent evidence supports the problem relevance, technical superiority, competitor landscape, token economics, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
