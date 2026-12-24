@@ -373,51 +373,53 @@
       "token_contract_verified": false
     },
     "abdulwalidal/secure-backup": {
-      "analyzed_at_utc": "2026-12-03T07:36:53+00:00",
+      "analyzed_at_utc": "2026-12-24T12:28:56+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
-              "https://github.com/abdulwalidal/secure-backup#readme"
+              "https://github.com/abdulwalidal/secure-backup#readme",
+              "https://github.com/abdulwalidal/secure-backup/commit/e20773cb087d6d36658e87c6ad5775bb3ac5d11f"
             ],
-            "missing_evidence": "Verified download counts, independent user feedback, or media coverage of actual deployments.",
-            "rationale": "Claims of pre‑built installers and early development lack independent download statistics, user testimonials, or external reviews confirming real‑world use.",
+            "missing_evidence": "Verified download counts, independent user feedback, or media coverage confirming real‑world adoption.",
+            "rationale": "Claims of pre‑built installers and early development status lack independent download statistics, user testimonials, or third‑party reviews.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/abdulwalidal/secure-backup#readme"
             ],
-            "missing_evidence": "Third‑party comparative evaluations or feature‑parity studies.",
-            "rationale": "Readme lists advantages over generic tools, but provides no objective side‑by‑side analysis against alternatives such as Restic, Borg, or commercial solutions.",
+            "missing_evidence": "Objective side‑by‑side comparison with established backup solutions from an unbiased source.",
+            "rationale": "Readme compares to Restic/Borg and lists unrelated GitHub projects, but provides no independent feature or performance comparison.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
-              "https://github.com/abdulwalidal/secure-backup#readme"
+              "https://github.com/abdulwalidal/secure-backup#readme",
+              "https://github.com/abdulwalidal/secure-backup/commit/4ac9c321b51a6223d8e824af13f528fea4331014"
             ],
-            "missing_evidence": "Independent security audit reports or benchmark comparisons with peer backup tools.",
-            "rationale": "Encryption scheme, Argon2id key derivation and Tauri‑based UI are described, yet no external security audit, performance benchmark, or code review validates superiority.",
+            "missing_evidence": "Third‑party security audit, benchmark results, or peer‑reviewed analysis of the encryption implementation.",
+            "rationale": "Encryption, Argon2id key derivation and restore verification are claimed, yet no external security audit, performance benchmark, or code review validates superiority.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
-              "https://github.com/abdulwalidal/secure-backup"
+              "https://github.com/abdulwalidal/secure-backup#readme"
             ],
-            "missing_evidence": "Any token contract, whitepaper, or tokenomics documentation.",
-            "rationale": "No token, cryptocurrency, or economic model is present in the repository or documentation, so token value capture cannot be claimed.",
+            "missing_evidence": "N/A",
+            "rationale": "No token, cryptocurrency, or financial instrument is mentioned in the repository or documentation.",
             "status": "CONTRADICTED"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/abdulwalidal/secure-backup#readme"
             ],
-            "missing_evidence": "Third‑party studies or surveys showing a gap in existing backup solutions.",
-            "rationale": "Project asserts a need for verified, privacy‑preserving backups, but no independent data or industry reports confirm the problem is unmet.",
+            "missing_evidence": "Independent industry reports or user surveys showing demand for verified, zero‑knowledge backups.",
+            "rationale": "Project asserts a need for verified, privacy‑preserving backups, but no third‑party data confirms the problem’s scope or urgency.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Secure Backup claims client‑side AES‑256‑GCM encryption, verified restores and Google Drive sync, but no independent evidence of problem relevance, technical advantage, competitor standing, tokenomics or real adoption."
+        "summary": "Secure Backup claims client‑side AES‑256‑GCM encryption, verified restores and Google Drive sync, but no independent evidence of problem relevance, technical advantage, competitor standing, token economics or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -497,51 +499,51 @@
       "token_contract_verified": false
     },
     "aceop-001/fiangshi": {
-      "analyzed_at_utc": "2026-12-10T07:00:00+00:00",
+      "analyzed_at_utc": "2026-12-24T12:28:56+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent usage metrics or third‑party validation",
-            "rationale": "Usage claims (demo agents, live census) are self‑reported with no external verification.",
+            "missing_evidence": "Independent usage statistics, audits, or third‑party endorsements.",
+            "rationale": "Adoption claims (live API, demo payments) are self‑reported with no external verification or usage metrics.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Third‑party comparative study or benchmark",
-            "rationale": "No independent comparison to listed competitors or alternative solutions.",
+            "missing_evidence": "Independent comparative analysis against identified competitors.",
+            "rationale": "Only a list of possible competitors is given; no objective comparison data is presented.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Independent security audit or performance evaluation",
-            "rationale": "Technical claims (fail‑closed design, receipt chaining) lack external audits or benchmarks.",
+            "missing_evidence": "Third‑party performance/security evaluations or peer‑reviewed validation.",
+            "rationale": "Technical claims (graph sharding, deterministic rules) are unverified by external benchmarks or audits.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Evidence of token economic model or captured value",
-            "rationale": "Project does not present verifiable tokenomics or revenue model; claims about USDC usage are unverified.",
+            "missing_evidence": "Details on tokenomics, revenue model, or value‑capture mechanisms.",
+            "rationale": "No token or economic model is described; claims about USDC payments do not constitute token value capture evidence.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Aceop-001/fiangshi#readme"
             ],
-            "missing_evidence": "Third‑party analysis of risks in x402 payments",
-            "rationale": "No independent sources confirm that x402 agent payment verification is a documented problem.",
+            "missing_evidence": "Independent studies or reports confirming the need for pre‑payment counterparty checks.",
+            "rationale": "Problem statement relies on internal claim; no third‑party analysis of x402 payment risk provided.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Fiangshi claims to provide advisory pre‑payment checks for x402 agent payments, but no independent evidence supports problem relevance, technical edge, competitor standing, token economics, or real adoption."
+        "summary": "Fiangshi claims to provide advisory pre‑payment checks for x402 agent payments using graph‑sharding, but independent evidence for problem relevance, technical edge, competitor standing, token economics, or real adoption is lacking."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
