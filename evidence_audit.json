@@ -1,7 +1,7 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-24T12:28:43+00:00",
+  "audited_at_utc": "2026-12-25T12:14:38+00:00",
   "audited_count": 11,
   "entries": [
     {
@@ -1421,6 +1421,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/BadGenius22/defi-audit-env",
+        "https://github.com/BadGenius22/defi-audit-env/commit/57779bab5b9dcf1505369dfd6251065f59c74090",
+        "https://github.com/BadGenius22/defi-audit-env/commit/ff640566df06d173d25c423da2b8be826d1597a7",
+        "https://github.com/BadGenius22/defi-audit-env/commit/7d4a2b6f3530b9b9203429e9b6d4a43f83382f60"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "BadGenius22/defi-audit-env",
+      "repository_url": "https://github.com/BadGenius22/defi-audit-env",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-06T06:08:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1730,6 +1765,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/binb03708-gif/orbitguard",
+        "https://github.com/binb03708-gif/orbitguard/commit/b7b09624a32d4724bede354417abc2734527895a"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "binb03708-gif/orbitguard",
+      "repository_url": "https://github.com/binb03708-gif/orbitguard",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-12T06:40:22+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -1795,6 +1863,41 @@
       },
       "repository": "blando-dz/AETHER-L2",
       "repository_url": "https://github.com/blando-dz/AETHER-L2",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Blockhertz/solidity-security-examples",
+        "https://github.com/Blockhertz/solidity-security-examples/commit/7ecd2ec4fada87ada425d70027d5dbf06e26bf8f",
+        "https://github.com/Blockhertz/solidity-security-examples/commit/c5246383989d2491dd13114064f60f9b0340e2a8",
+        "https://github.com/Blockhertz/solidity-security-examples/commit/df9c8580885d4c11906279566ce65858f843977a"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Blockhertz/solidity-security-examples",
+      "repository_url": "https://github.com/Blockhertz/solidity-security-examples",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -3492,6 +3595,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/emotionoximagine/wbxqtv",
+        "https://github.com/emotionoximagine/wbxqtv/commit/1e23915e5e1578a7561f0c0bcb3c4d0a862f2238"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "emotionoximagine/wbxqtv",
+      "repository_url": "https://github.com/emotionoximagine/wbxqtv",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-09T06:52:47+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3523,6 +3659,41 @@
       },
       "repository": "envoy1084/devnet",
       "repository_url": "https://github.com/envoy1084/devnet",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/erebusid/erebusid",
+        "https://github.com/erebusid/erebusid/commit/86631d3969a7d5ee3d9b2d84e5484f33e993658d",
+        "https://github.com/erebusid/erebusid/commit/3b2031e2532a07da741918872d70491f7bd1b6b5",
+        "https://github.com/erebusid/erebusid/commit/32bee9609a6bccbf26ca9dc72b3fabed73ba7e4c"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "erebusid/erebusid",
+      "repository_url": "https://github.com/erebusid/erebusid",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4643,6 +4814,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/hibrahimates/biq-vercel-ai-desk",
+        "https://github.com/hibrahimates/biq-vercel-ai-desk/commit/428e4cbf5ad8ae12faf2204378b0f1a88a38c33e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "hibrahimates/biq-vercel-ai-desk",
+      "repository_url": "https://github.com/hibrahimates/biq-vercel-ai-desk",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-22T12:42:48+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4705,6 +4909,41 @@
       },
       "repository": "hongzhewenbo1/zkp-privacy-authentication",
       "repository_url": "https://github.com/hongzhewenbo1/zkp-privacy-authentication",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/hridambasu/timebank",
+        "https://github.com/hridambasu/timebank/commit/450a9a9c6308c7bd0a2e5854b1218380b83081da",
+        "https://github.com/hridambasu/timebank/commit/40bacd240edb7ca7a7b3fc86138851d75b36fe41",
+        "https://github.com/hridambasu/timebank/commit/4b8657bab679db62a4d76de6fe0b201be2ca3f8f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "hridambasu/timebank",
+      "repository_url": "https://github.com/hridambasu/timebank",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5297,6 +5536,40 @@
       },
       "repository": "jibranpcccc/smart-contract-solidity-hub",
       "repository_url": "https://github.com/jibranpcccc/smart-contract-solidity-hub",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/jlam000/stablecoin-runs-flight-to-safety",
+        "https://github.com/jlam000/stablecoin-runs-flight-to-safety/commit/dd0af6738dec8e19a4ba103cf0818ed7bc0e8c26",
+        "https://github.com/jlam000/stablecoin-runs-flight-to-safety/commit/a0b85a019d4e18c99ca7f6dabd5f02c09d224b55"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "jlam000/stablecoin-runs-flight-to-safety",
+      "repository_url": "https://github.com/jlam000/stablecoin-runs-flight-to-safety",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7347,6 +7620,40 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/nacirighani-netizen/agentpay-lab-starter",
+        "https://github.com/nacirighani-netizen/agentpay-lab-starter/commit/fb94d739ac9294566516a206685430707040d597",
+        "https://github.com/nacirighani-netizen/agentpay-lab-starter/commit/f2357381a0282d5e63eef31e8e31e52e9e6b1186"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "nacirighani-netizen/agentpay-lab-starter",
+      "repository_url": "https://github.com/nacirighani-netizen/agentpay-lab-starter",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-24T12:28:43+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8375,6 +8682,39 @@
       },
       "repository": "phee24/mandatesettle",
       "repository_url": "https://github.com/phee24/mandatesettle",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/pixel-web-solutions/smart-contract-security-checklist",
+        "https://github.com/pixel-web-solutions/smart-contract-security-checklist/commit/b445ce9004bc1d6ce5e1716b7d088c80d99f0ec1"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "pixel-web-solutions/smart-contract-security-checklist",
+      "repository_url": "https://github.com/pixel-web-solutions/smart-contract-security-checklist",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -11054,6 +11394,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-25T12:14:38+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/twzrd-sol/twzrd-trust-mcp",
+        "https://github.com/twzrd-sol/twzrd-trust-mcp/commit/5671b32c86cc2a5763e8a58d683a1fe29511bbcd",
+        "https://github.com/twzrd-sol/twzrd-trust-mcp/commit/d01df2c1e94df72656c57c6fc2e75f4dbb2f4c8e",
+        "https://github.com/twzrd-sol/twzrd-trust-mcp/commit/dc79bdbd98bdd93dc414fd02b31ac068e144df68"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "twzrd-sol/twzrd-trust-mcp",
+      "repository_url": "https://github.com/twzrd-sol/twzrd-trust-mcp",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -12244,8 +12619,8 @@
       "repository": "therealWiliiam/zkSync-Account-Abstraction-project"
     }
   ],
-  "remaining_unaudited_priority": 1,
+  "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 353
+  "total_audited_unique": 364
 }

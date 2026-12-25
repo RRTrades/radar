@@ -1000,6 +1000,129 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "arbitojeep/orbitpay-ai": {
+      "analyzed_at_utc": "2026-12-25T12:14:51+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/arbitojeep/orbitpay-ai#readme"
+            ],
+            "missing_evidence": "Verified user or revenue data",
+            "rationale": "Repository states there are no paying customers or commercial traction; no external adoption evidence provided.",
+            "status": "CONTRADICTED"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/arbitojeep/orbitpay-ai#readme"
+            ],
+            "missing_evidence": "Objective side‑by‑side evaluation with competitors",
+            "rationale": "No comparative analysis or evidence showing advantage over listed or other solutions.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/arbitojeep/orbitpay-ai#readme"
+            ],
+            "missing_evidence": "Independent performance or security analysis",
+            "rationale": "Technical claims (e.g., use of classic Stellar thresholds) are unverified by third‑party benchmarks or audits.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/arbitojeep/orbitpay-ai#readme"
+            ],
+            "missing_evidence": "Tokenomics documentation or contract address",
+            "rationale": "No token contract, economic model, or value‑capture mechanism is presented.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/arbitojeep/orbitpay-ai#readme"
+            ],
+            "missing_evidence": "Independent market research or user demand data",
+            "rationale": "Project claims to solve bounded AI payments but provides no external validation of the problem or market need.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "OrbitPay AI is a prototype Stellar testnet demo for human‑approved AI agent payments; no independent evidence of problem relevance, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "arbitojeep/orbitpay-ai",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "aryanhulawale/zksnark": {
+      "analyzed_at_utc": "2026-12-25T12:14:51+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/AryanHulawale/ZKSNARK#readme"
+            ],
+            "missing_evidence": "Third‑party reports, usage statistics, or case studies showing actual adoption.",
+            "rationale": "No independent verification of real users, deployments, or adoption beyond the local demo described.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/AryanHulawale/ZKSNARK#readme"
+            ],
+            "missing_evidence": "Objective side‑by‑side evaluations against listed projects.",
+            "rationale": "The README lists potential competitors but provides no comparative analysis or evidence of superiority.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/AryanHulawale/ZKSNARK#readme",
+              "https://github.com/AryanHulawale/ZKSNARK/commit/3db9cc2dd1bf2614735afd7359d2a931a7a60b93"
+            ],
+            "missing_evidence": "Independent security audits, benchmark results, or peer‑reviewed publications.",
+            "rationale": "Performance, security, and novelty of the zero‑knowledge circuit are only asserted in the README, without external audits or benchmarks.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/AryanHulawale/ZKSNARK#readme"
+            ],
+            "missing_evidence": "Details of any tokenomics or financial incentive mechanisms.",
+            "rationale": "The project does not mention any token or economic model, so token value capture cannot be assessed.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/AryanHulawale/ZKSNARK#readme"
+            ],
+            "missing_evidence": "Third‑party market or academic studies showing demand for such a solution.",
+            "rationale": "No independent sources verify that the claimed privacy‑preserving location problem is unmet or significant.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "The repository provides a demo of a zero‑knowledge location‑proof system called QueryGuard, but no independent evidence confirms the problem relevance, technical edge, competitor standing, token economics, or real‑world adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "AryanHulawale/ZKSNARK",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "assitankimbiry/ethershield": {
       "analyzed_at_utc": "2026-11-27T06:13:29+00:00",
       "assessment": {
