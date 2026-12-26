@@ -64,51 +64,51 @@
       "token_contract_verified": false
     },
     "574710939lb-design/solana-stablecoin-liquidity-dashboard": {
-      "analyzed_at_utc": "2026-12-12T06:40:34+00:00",
+      "analyzed_at_utc": "2026-12-26T11:42:05+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
             ],
-            "missing_evidence": "Independent metrics of user adoption or deployment",
-            "rationale": "Demo URL and unit tests are mentioned, but no independent proof of user adoption or real‑world usage",
+            "missing_evidence": "Verified adoption statistics",
+            "rationale": "No independent proof of real users or usage metrics",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
             ],
-            "missing_evidence": "Objective comparison with competing solutions",
-            "rationale": "Project lists potential competitors without independent assessment of relative performance",
+            "missing_evidence": "Independent competitor analysis",
+            "rationale": "No verifiable comparison to competing tools or dashboards",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
             ],
-            "missing_evidence": "Benchmark or comparative technical analysis",
-            "rationale": "No independent evidence that the approach (CoinGecko + Solana RPC) is technically superior to alternatives",
+            "missing_evidence": "Benchmarks or third‑party reviews",
+            "rationale": "No independent data showing technical advantage over alternatives",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
             ],
-            "missing_evidence": "Evidence of token economics or value capture mechanism",
-            "rationale": "No token or economic model is presented; claim of value capture cannot be verified",
+            "missing_evidence": "Tokenomics or revenue model evidence",
+            "rationale": "Project has no token; no evidence of value capture mechanisms",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard#readme"
             ],
-            "missing_evidence": "External validation of the problem's significance",
-            "rationale": "Readme claims analysis of liquidity vs turnover, but no independent verification that this is an unresolved problem",
+            "missing_evidence": "External validation that such analysis is needed",
+            "rationale": "Claims to analyze liquidity vs turnover but lacks independent proof the problem is unmet",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Project provides a dashboard to rank Solana stablecoin pools by turnover using CoinGecko and RPC data, but independent evidence for problem relevance, technical edge, competition, token value capture, or real adoption is lacking."
+        "summary": "Project provides a dashboard to rank Solana stablecoin pools by turnover using CoinGecko and RPC data, but no independent evidence supports its problem relevance, technical edge, competition, token capture, or adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -1185,51 +1185,51 @@
       "token_contract_verified": false
     },
     "barisparlakk/chaingravity": {
-      "analyzed_at_utc": "2026-12-11T06:49:43+00:00",
+      "analyzed_at_utc": "2026-12-26T11:42:05+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/barisparlakk/ChainGravity#readme"
             ],
-            "missing_evidence": "External usage statistics or third‑party adoption reports.",
-            "rationale": "Adoption metrics are presented without corroborating user or market data from outside the project.",
+            "missing_evidence": "External usage statistics, audits, or endorsements from recognized entities.",
+            "rationale": "No independent metrics (e.g., user counts, traffic, integrations) are provided to prove real‑world use.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
               "https://github.com/barisparlakk/ChainGravity#readme"
             ],
-            "missing_evidence": "Objective side‑by‑side analysis against listed projects.",
-            "rationale": "Potential competitors are listed without any comparative evaluation or evidence of advantage.",
+            "missing_evidence": "Independent studies or side‑by‑side performance/completeness comparisons.",
+            "rationale": "Potential competitors are listed, but no comparative data or analysis is provided.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/barisparlakk/ChainGravity#readme"
             ],
-            "missing_evidence": "Third‑party validation or comparative performance analysis.",
-            "rationale": "Methodology and fingerprinting are described, but no external benchmarks or audits prove superiority.",
+            "missing_evidence": "External audits, benchmarks, or peer reviews of the implementation.",
+            "rationale": "Technical methods (mint verification, Wormhole checks, devnet fingerprints) are described only in the repo, without third‑party validation.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
               "https://github.com/barisparlakk/ChainGravity#readme"
             ],
-            "missing_evidence": "Independent audit of token holdings and liquidity figures.",
-            "rationale": "Claims about token value on Solana rely solely on internal calculations; no external verification is provided.",
+            "missing_evidence": "Third‑party analytics confirming the reported liquidity/volume percentages.",
+            "rationale": "Claims about ghost bridges and liquidity shares lack verification from external data sources.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/barisparlakk/ChainGravity#readme"
             ],
-            "missing_evidence": "Independent studies or market data confirming the significance of ghost bridges.",
-            "rationale": "The repo only asserts a cross‑chain liquidity issue without external data or third‑party verification.",
+            "missing_evidence": "Independent market or academic analysis identifying this measurement gap.",
+            "rationale": "No external sources confirm that measuring Solana token liquidity is an unmet need.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "ChainGravity claims to measure cross‑chain token liquidity on Solana, but no independent evidence validates its problem relevance, technical edge, competitor standing, token value capture, or real adoption."
+        "summary": "ChainGravity claims to measure Solana cross‑chain token liquidity, but no independent evidence supports its problem relevance, technical edge, competitor standing, token value capture, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",

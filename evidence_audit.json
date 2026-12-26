@@ -1,8 +1,8 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-25T12:14:38+00:00",
-  "audited_count": 11,
+  "audited_at_utc": "2026-12-26T11:41:54+00:00",
+  "audited_count": 10,
   "entries": [
     {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
@@ -2562,6 +2562,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/commongits-hub/aerum",
+        "https://github.com/commongits-hub/aerum/commit/52095de357c7f1b11136c9c7c78ced7138a6a38b"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": false,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "commongits-hub/aerum",
+      "repository_url": "https://github.com/commongits-hub/aerum",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-24T12:28:43+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4188,6 +4221,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Forcechelocate/xrmlvc",
+        "https://github.com/Forcechelocate/xrmlvc/commit/7a4df8e0839ebb5d2a6333bbae625071c8a571ad"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "Forcechelocate/xrmlvc",
+      "repository_url": "https://github.com/Forcechelocate/xrmlvc",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4603,6 +4669,39 @@
       },
       "repository": "glaroton/gc-zk",
       "repository_url": "https://github.com/glaroton/gc-zk",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/GreentimeSolutions/ghostdrop",
+        "https://github.com/GreentimeSolutions/ghostdrop/commit/5c6bd66ff95591c46d0f417d913485a4d54eee4f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "GreentimeSolutions/ghostdrop",
+      "repository_url": "https://github.com/GreentimeSolutions/ghostdrop",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5326,6 +5425,41 @@
       },
       "repository": "isetsec/web3-security-audits",
       "repository_url": "https://github.com/isetsec/web3-security-audits",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Ishant5436/sentinel-risk-scanner",
+        "https://github.com/Ishant5436/sentinel-risk-scanner/commit/235e3d63e8a56f48bfbfe03ea544bceca528d51a",
+        "https://github.com/Ishant5436/sentinel-risk-scanner/commit/6ef7b80c0615945b418e2fbce3e52c587d95a136",
+        "https://github.com/Ishant5436/sentinel-risk-scanner/commit/d23c85ac1eebb62839e52970550d17ab052af209"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Ishant5436/sentinel-risk-scanner",
+      "repository_url": "https://github.com/Ishant5436/sentinel-risk-scanner",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6856,6 +6990,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/lyantran/reserveproof-judge",
+        "https://github.com/lyantran/reserveproof-judge/commit/5f1c4c93af04963e3daeafb5e24c42610e257ced",
+        "https://github.com/lyantran/reserveproof-judge/commit/b819ccd317ec0786cdb1d45d48bb56abfdb921e4",
+        "https://github.com/lyantran/reserveproof-judge/commit/877dac3eeed851b65e61b85d73e2cc0199ec478e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "lyantran/reserveproof-judge",
+      "repository_url": "https://github.com/lyantran/reserveproof-judge",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:59:41+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -7585,6 +7754,40 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/myfufufafa/stellar-agent-escrow",
+        "https://github.com/myfufufafa/stellar-agent-escrow/commit/847e21cc1ce532daa005bb6345dde102764cd9c2",
+        "https://github.com/myfufufafa/stellar-agent-escrow/commit/9b1d6834047ab8da203b8d39188b6a086ca89de9"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "myfufufafa/stellar-agent-escrow",
+      "repository_url": "https://github.com/myfufufafa/stellar-agent-escrow",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-10T06:59:49+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -7927,6 +8130,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/NHTanvir/awesome-x402",
+        "https://github.com/NHTanvir/awesome-x402/commit/25d97448d6ce2339751bccca4520b7259aefd586",
+        "https://github.com/NHTanvir/awesome-x402/commit/53af55fa7ed845d82253dfbbb13b3ff056bc6ae9",
+        "https://github.com/NHTanvir/awesome-x402/commit/6f4ef54189193a6aed9529a8310c107a5785b463"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 1,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "NHTanvir/awesome-x402",
+      "repository_url": "https://github.com/NHTanvir/awesome-x402",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-23T12:19:43+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8097,6 +8335,41 @@
       },
       "repository": "noshock/chainvault",
       "repository_url": "https://github.com/noshock/chainvault",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/noy23777/orbit402",
+        "https://github.com/noy23777/orbit402/commit/7f42ee705b380c03c3529097687e3f77180d7069",
+        "https://github.com/noy23777/orbit402/commit/65c032422e517871cf6f7d7e22c454215c571284",
+        "https://github.com/noy23777/orbit402/commit/aa6af030681bd8ae7c5f19b5b9d40b8f3df8fcf6"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "noy23777/orbit402",
+      "repository_url": "https://github.com/noy23777/orbit402",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -9620,6 +9893,41 @@
       },
       "repository": "sabiudardai-hue/abuldst-web3-intelligence",
       "repository_url": "https://github.com/sabiudardai-hue/abuldst-web3-intelligence",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Safiya-M/printsafe",
+        "https://github.com/Safiya-M/printsafe/commit/6c98d62f52bcaeba9a0a7580635ca14371eece3d",
+        "https://github.com/Safiya-M/printsafe/commit/9ce0412db9ddd7479c3aeb677f4435363cadd6a2",
+        "https://github.com/Safiya-M/printsafe/commit/d19b67e737fbb8c0c94bcd59a8b543081f618de4"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Safiya-M/printsafe",
+      "repository_url": "https://github.com/Safiya-M/printsafe",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -11359,6 +11667,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-26T11:41:54+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ToobaFayyaz55/baari",
+        "https://github.com/ToobaFayyaz55/baari/commit/d6bb3bba53d8f7cc92fd605c006886f123dce515"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "ToobaFayyaz55/baari",
+      "repository_url": "https://github.com/ToobaFayyaz55/baari",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-13T07:13:33+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -12611,16 +12952,21 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     }
   ],
-  "error_count": 1,
+  "error_count": 2,
   "errors": [
     {
       "detail": "GitHub API request failed: HTTPError",
       "reason": "RuntimeError",
       "repository": "therealWiliiam/zkSync-Account-Abstraction-project"
+    },
+    {
+      "detail": "GitHub API request failed: HTTPError",
+      "reason": "RuntimeError",
+      "repository": "vergeseniorshack/vjvwfm"
     }
   ],
-  "remaining_unaudited_priority": 2,
+  "remaining_unaudited_priority": 4,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 364
+  "total_audited_unique": 374
 }
