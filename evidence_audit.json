@@ -1,8 +1,8 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-26T11:41:54+00:00",
-  "audited_count": 10,
+  "audited_at_utc": "2026-12-27T11:48:43+00:00",
+  "audited_count": 11,
   "entries": [
     {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
@@ -2595,6 +2595,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ConvergeStorekeeper/iludzt",
+        "https://github.com/ConvergeStorekeeper/iludzt/commit/b624dc593c867958c0c48baa64dc969f15c523e9"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "ConvergeStorekeeper/iludzt",
+      "repository_url": "https://github.com/ConvergeStorekeeper/iludzt",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-24T12:28:43+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2828,6 +2861,41 @@
       },
       "repository": "DemiG33k/mina-shielded-pool",
       "repository_url": "https://github.com/DemiG33k/mina-shielded-pool",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Devansh-gupta-11/EtherBank",
+        "https://github.com/Devansh-gupta-11/EtherBank/commit/bbad5032ee6fca2ffbf4addd4b81c8641c0dcb76",
+        "https://github.com/Devansh-gupta-11/EtherBank/commit/ab18c5decbbfca15c73435c829abd5ce79d8213b",
+        "https://github.com/Devansh-gupta-11/EtherBank/commit/4ac9d7a52701ac0c7315cd2b43ec3197e78dc5ff"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": false,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Devansh-gupta-11/EtherBank",
+      "repository_url": "https://github.com/Devansh-gupta-11/EtherBank",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -4603,6 +4671,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/getzevrano-alt/zevrano",
+        "https://github.com/getzevrano-alt/zevrano/commit/c01a323587643bb69117fd4964f8f26078faad66",
+        "https://github.com/getzevrano-alt/zevrano/commit/822953ae31a5024d62a828c370ab2e0b89644c14",
+        "https://github.com/getzevrano-alt/zevrano/commit/a3bdcbf4414bd3c901628c81ef9ace37e2c5eeaa"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "getzevrano-alt/zevrano",
+      "repository_url": "https://github.com/getzevrano-alt/zevrano",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-26T06:08:46+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4634,6 +4737,41 @@
       },
       "repository": "GhaithBM/EtherShield",
       "repository_url": "https://github.com/GhaithBM/EtherShield",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Ghost-Quantum/agent-escrow-stellar",
+        "https://github.com/Ghost-Quantum/agent-escrow-stellar/commit/4282c9df5ecf9ff132ec465f6d07c4656afb94b6",
+        "https://github.com/Ghost-Quantum/agent-escrow-stellar/commit/186dca2b6b291c6295f8c35c7346eb33068012cc",
+        "https://github.com/Ghost-Quantum/agent-escrow-stellar/commit/d43e7373e732b6ba4f7bc4a73284809d68e8e348"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Ghost-Quantum/agent-escrow-stellar",
+      "repository_url": "https://github.com/Ghost-Quantum/agent-escrow-stellar",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5043,6 +5181,39 @@
       },
       "repository": "hridambasu/timebank",
       "repository_url": "https://github.com/hridambasu/timebank",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/huntersenseirope/vdebbu",
+        "https://github.com/huntersenseirope/vdebbu/commit/a32f243cb8493b6723ab5ec17b22427621209b31"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "huntersenseirope/vdebbu",
+      "repository_url": "https://github.com/huntersenseirope/vdebbu",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -6782,6 +6953,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/leojusticex/my-first-solidity-project-",
+        "https://github.com/leojusticex/my-first-solidity-project-/commit/88e83a93baec5bc93fff25098c86061de6cad00b"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "leojusticex/my-first-solidity-project-",
+      "repository_url": "https://github.com/leojusticex/my-first-solidity-project-",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-18T05:52:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -6916,6 +7120,40 @@
       },
       "repository": "lluo38403-cyber/text-nightshift-tagline",
       "repository_url": "https://github.com/lluo38403-cyber/text-nightshift-tagline",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Lodestar010/challenge-set",
+        "https://github.com/Lodestar010/challenge-set/commit/f424d84ada99bdf9db45fdf932c04d1becb68ba7",
+        "https://github.com/Lodestar010/challenge-set/commit/eb7ba295c7282aa5f1c683c0302448489e677ce8"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "Lodestar010/challenge-set",
+      "repository_url": "https://github.com/Lodestar010/challenge-set",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7266,6 +7504,41 @@
       },
       "repository": "Manu577228/AgentEscrow",
       "repository_url": "https://github.com/Manu577228/AgentEscrow",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/MatheusMadureiraa/ethernaut-solutions",
+        "https://github.com/MatheusMadureiraa/ethernaut-solutions/commit/f0e7e4738f358cde1cff88e9641fce563a7e0bf3",
+        "https://github.com/MatheusMadureiraa/ethernaut-solutions/commit/d90d393d6d799e49e26440fda219e1345351495b",
+        "https://github.com/MatheusMadureiraa/ethernaut-solutions/commit/4e0f052acfc02a9a196b0117b81d7d7375d6dc58"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "MatheusMadureiraa/ethernaut-solutions",
+      "repository_url": "https://github.com/MatheusMadureiraa/ethernaut-solutions",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -10314,6 +10587,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Shanks-btc/Hushfold",
+        "https://github.com/Shanks-btc/Hushfold/commit/92d2b9b78a9b793022dc6d1a753933a4172e7e5f",
+        "https://github.com/Shanks-btc/Hushfold/commit/78d93d9591702d59ab45d09e051df4d2235cdc5f",
+        "https://github.com/Shanks-btc/Hushfold/commit/0a76895ab4d8a39f4fe89714a1c2d0946892d1f4"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Shanks-btc/Hushfold",
+      "repository_url": "https://github.com/Shanks-btc/Hushfold",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-12T06:40:22+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -10901,6 +11209,41 @@
       },
       "repository": "Stellar-Policy-Pay/contracts",
       "repository_url": "https://github.com/Stellar-Policy-Pay/contracts",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/stellarlumens29/orbit-lens-stellar",
+        "https://github.com/stellarlumens29/orbit-lens-stellar/commit/f120ad02274252c3197e44e9392524779e07f7c2",
+        "https://github.com/stellarlumens29/orbit-lens-stellar/commit/5808babd3b4d3f5b5df3b54f5e462197fbb4ccb8",
+        "https://github.com/stellarlumens29/orbit-lens-stellar/commit/e837b1d610d55136a96bb0d0f30cc3f5bb0e3f9e"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "stellarlumens29/orbit-lens-stellar",
+      "repository_url": "https://github.com/stellarlumens29/orbit-lens-stellar",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -12155,6 +12498,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-27T11:48:43+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/vijayy-exe/pegstress",
+        "https://github.com/vijayy-exe/pegstress/commit/b4c17c3a03b13d1cf38d8cc6ed145ad3aca9637e",
+        "https://github.com/vijayy-exe/pegstress/commit/22ed84f59735c29f8fa22eb6c0e399e03520baa0",
+        "https://github.com/vijayy-exe/pegstress/commit/55f0b59e3f024cbc77ff85807ed2df6f8a915dee"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "vijayy-exe/pegstress",
+      "repository_url": "https://github.com/vijayy-exe/pegstress",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:20:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -12952,21 +13330,16 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     }
   ],
-  "error_count": 2,
+  "error_count": 1,
   "errors": [
-    {
-      "detail": "GitHub API request failed: HTTPError",
-      "reason": "RuntimeError",
-      "repository": "therealWiliiam/zkSync-Account-Abstraction-project"
-    },
     {
       "detail": "GitHub API request failed: HTTPError",
       "reason": "RuntimeError",
       "repository": "vergeseniorshack/vjvwfm"
     }
   ],
-  "remaining_unaudited_priority": 4,
+  "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 374
+  "total_audited_unique": 385
 }

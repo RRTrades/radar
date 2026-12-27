@@ -8,27 +8,6 @@
       "status": "NEEDS_REVIEW",
       "title": "Check wallet access and browser signing instructions across languages"
     },
-    "https://github.com/Agora-Events/agora/issues/2023": {
-      "first_seen": "2026-12-20T05:44:55+00:00",
-      "last_seen": "2026-12-20T05:44:55+00:00",
-      "source_url": "https://github.com/Agora-Events/agora/issues/2023",
-      "status": "NEEDS_REVIEW",
-      "title": "[MOBILE] Prevent wallet generation or import from silently replacing an existing key"
-    },
-    "https://github.com/Agora-Events/agora/issues/2024": {
-      "first_seen": "2026-12-20T05:44:55+00:00",
-      "last_seen": "2026-12-20T05:44:55+00:00",
-      "source_url": "https://github.com/Agora-Events/agora/issues/2024",
-      "status": "NEEDS_REVIEW",
-      "title": "[MOBILE] Add a retry and last-updated indicator to wallet balances"
-    },
-    "https://github.com/Agri-fund/agri-fi/issues/1520": {
-      "first_seen": "2026-12-17T05:52:22+00:00",
-      "last_seen": "2026-12-21T06:08:08+00:00",
-      "source_url": "https://github.com/Agri-fund/agri-fi/issues/1520",
-      "status": "NEEDS_REVIEW",
-      "title": "bug(blockchain): Event consumers miss transactions during RPC pagination gaps"
-    },
     "https://github.com/Autotrice/autotrice/issues/2783": {
       "first_seen": "2026-12-23T12:19:03+00:00",
       "last_seen": "2026-12-23T12:19:03+00:00",
@@ -113,6 +92,27 @@
       "status": "NEEDS_REVIEW",
       "title": "[Frontend] Support user-defined labels for wallet addresses"
     },
+    "https://github.com/DeFiScoring/website/issues/144": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/DeFiScoring/website/issues/144",
+      "status": "NEEDS_REVIEW",
+      "title": "Separate asset ingestion from wallet re-scoring: own trigger, budget, adapters and state"
+    },
+    "https://github.com/DeFiScoring/website/issues/1719": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/DeFiScoring/website/issues/1719",
+      "status": "NEEDS_REVIEW",
+      "title": "Connection: tier-1 EVM chains x wallet score inputs through the chain reader, with input trace"
+    },
+    "https://github.com/DeFiScoring/website/issues/226": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/DeFiScoring/website/issues/226",
+      "status": "NEEDS_REVIEW",
+      "title": "Asset watchlists, separate from watched wallets (and retire the legacy wallet-keyed list)"
+    },
     "https://github.com/DocForum/docforum-web/issues/422": {
       "first_seen": "2026-12-23T12:19:03+00:00",
       "last_seen": "2026-12-23T12:19:03+00:00",
@@ -164,7 +164,7 @@
     },
     "https://github.com/FindMalek/website/issues/395": {
       "first_seen": "2026-12-07T06:30:51+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/FindMalek/website/issues/395",
       "status": "NEEDS_REVIEW",
       "title": "[P2] content: function03 role reads \"UX Engineer, then UX Engineer, then Blockchain Developer\""
@@ -246,13 +246,6 @@
       "status": "NEEDS_REVIEW",
       "title": "Add Thermal Bridges after Bldg Segment can produce conflicting BldgSegment dicts sharing an identifier"
     },
-    "https://github.com/Paca-AI/paca/issues/1091": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/Paca-AI/paca/issues/1091",
-      "status": "NEEDS_REVIEW",
-      "title": "[Bug] paca-acp-bridge never calls ACP authenticate, so Junie (and other auth-gated ACP agents) fail with model_not_available"
-    },
     "https://github.com/QianyeSu/WordX/issues/396": {
       "first_seen": "2026-12-26T11:41:15+00:00",
       "last_seen": "2026-12-26T11:41:15+00:00",
@@ -266,20 +259,6 @@
       "source_url": "https://github.com/Query402/Query402/issues/380",
       "status": "NEEDS_REVIEW",
       "title": "Web: keep wallet connection state consistent across tab visibility changes"
-    },
-    "https://github.com/RoboNater/robomate/issues/1042": {
-      "first_seen": "2026-12-19T05:46:09+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/RoboNater/robomate/issues/1042",
-      "status": "NEEDS_REVIEW",
-      "title": "Native Windows runs are missing agent launcher logs (`logs/<agent>.log`) and occasionally session/bridge telemetry"
-    },
-    "https://github.com/RoboNater/robomate/issues/1068": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/RoboNater/robomate/issues/1068",
-      "status": "NEEDS_REVIEW",
-      "title": "Stop bridge heartbeats after terminal release"
     },
     "https://github.com/SEOLizer/LyX-Compiler/issues/3873": {
       "first_seen": "2026-12-22T12:42:07+00:00",
@@ -365,12 +344,26 @@
       "status": "NEEDS_REVIEW",
       "title": "feat(routes-f): wallet-address-book-remove API route"
     },
+    "https://github.com/Strebulaev-Sergey-JR/Deviant/issues/89": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/Strebulaev-Sergey-JR/Deviant/issues/89",
+      "status": "NEEDS_REVIEW",
+      "title": "UI3-36: Wallet and store preferences: square strips and square question marks"
+    },
     "https://github.com/ThinkLikeAFounder/pulsartrack/issues/1517": {
       "first_seen": "2026-12-22T12:42:08+00:00",
       "last_seen": "2026-12-22T12:42:08+00:00",
       "source_url": "https://github.com/ThinkLikeAFounder/pulsartrack/issues/1517",
       "status": "NEEDS_REVIEW",
       "title": "token-bridge's fix for the BridgeError derive-macro bug applied #[contracterror] but never imported it — crate still doesn't compile"
+    },
+    "https://github.com/TimoSto/screenreader-speech-capture/issues/1106": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/TimoSto/screenreader-speech-capture/issues/1106",
+      "status": "NEEDS_REVIEW",
+      "title": "Client: the live feed reconnects forever when the server is not a bridge"
     },
     "https://github.com/UKGovernmentBEIS/inspect_ai/issues/6376": {
       "first_seen": "2026-12-24T12:28:02+00:00",
@@ -379,37 +372,23 @@
       "status": "NEEDS_REVIEW",
       "title": "Agent bridge: a function tool without the optional `description` or `parameters` fails the sample with KeyError"
     },
-    "https://github.com/UKGovernmentBEIS/inspect_ai/issues/7012": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/issues/7012",
-      "status": "NEEDS_REVIEW",
-      "title": "Tool approval of a sandbox bridge's bridged tools ignores the tool's viewer, so a raising viewer doesn't reject the call"
-    },
-    "https://github.com/UKGovernmentBEIS/inspect_ai/issues/7343": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/issues/7343",
-      "status": "NEEDS_REVIEW",
-      "title": "Agent bridge: client tool schemas lose $ref/$defs, so nested arguments reach the model empty"
-    },
     "https://github.com/WORLD-OF-METARANG/blockchain-abi/issues/17": {
       "first_seen": "2026-12-22T12:42:07+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/WORLD-OF-METARANG/blockchain-abi/issues/17",
       "status": "NEEDS_REVIEW",
       "title": "[MR-FIX-BLOCKC-SEC-ABI-02] Compact vs spaced JSON SHA-256 canonicalization drift (`19082e23...` vs `cf221a91...`)... / All `11/11` ABI ASTs are 100% identical between `blockchain-abi/dist/abis/* | رزو"
     },
     "https://github.com/WORLD-OF-METARANG/defi-uniswap-liquidity/issues/14": {
       "first_seen": "2026-12-22T12:42:07+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/WORLD-OF-METARANG/defi-uniswap-liquidity/issues/14",
       "status": "NEEDS_REVIEW",
       "title": "[MR-FIX-DEFIUN-SEC-DEFI-04] Inline hardcoded Uniswap V3 ABIs due to V2 drift in `blockchain-abi` & CI `ai-spec-gate... / `blockchain-abi/LqABI | رزومه بین الملل متن باز"
     },
     "https://github.com/WORLD-OF-METARANG/token-psc/issues/32": {
       "first_seen": "2026-12-22T12:42:07+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/WORLD-OF-METARANG/token-psc/issues/32",
       "status": "NEEDS_REVIEW",
       "title": "[MR-FIX-TOKENP-SEC-PSC-03] Unbounded `OPERATOR_ROLE` allowance drain surface & `0/21` ABI mismatch in `blockchain-... / `SupplyChainModule | رزومه بین الملل متن باز"
@@ -441,6 +420,13 @@
       "source_url": "https://github.com/alexsiri7/interstellarai.net/issues/479",
       "status": "NEEDS_REVIEW",
       "title": "[Security] SEC-10: Sentry bridge lacks text escaping and allows raw event text injection"
+    },
+    "https://github.com/anthropics/claude-code/issues/105267": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/anthropics/claude-code/issues/105267",
+      "status": "NEEDS_REVIEW",
+      "title": "[BUG] Remote Control: server records no permission mode for bridge-launched sessions, so allowed connector calls (set_session_title) need approval"
     },
     "https://github.com/arrrrny/zuraffa_codegen/issues/1445": {
       "first_seen": "2026-12-24T12:28:02+00:00",
@@ -486,17 +472,10 @@
     },
     "https://github.com/besu-eth/besu/issues/12073": {
       "first_seen": "2026-12-10T06:59:08+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/besu-eth/besu/issues/12073",
       "status": "NEEDS_REVIEW",
       "title": "QBFT: `Unable to get total difficulty from blockchain for mined block` when the round and a NewBlock import append the same block"
-    },
-    "https://github.com/blessingsokeke618-sys/CertChain-Blockchain-Academic-Credential-Verification-System/issues/240": {
-      "first_seen": "2026-12-16T05:51:29+00:00",
-      "last_seen": "2026-12-21T06:08:08+00:00",
-      "source_url": "https://github.com/blessingsokeke618-sys/CertChain-Blockchain-Academic-Credential-Verification-System/issues/240",
-      "status": "NEEDS_REVIEW",
-      "title": "Store content hash separately from blockchain transaction hash"
     },
     "https://github.com/bsv-blockchain/teranode/issues/2251": {
       "first_seen": "2026-12-25T12:13:57+00:00",
@@ -535,17 +514,17 @@
     },
     "https://github.com/cryptuon/blockchain-compression/issues/60": {
       "first_seen": "2026-12-23T12:19:02+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/cryptuon/blockchain-compression/issues/60",
       "status": "NEEDS_REVIEW",
       "title": "Fix EnhancedCTW blockchain scoring at 32-byte and 64-byte boundaries"
     },
-    "https://github.com/dcc-mcp/dcc-mcp-substance3d-painter/issues/17": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/dcc-mcp/dcc-mcp-substance3d-painter/issues/17",
+    "https://github.com/dubidu22/sci2audio/issues/2838": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/dubidu22/sci2audio/issues/2838",
       "status": "NEEDS_REVIEW",
-      "title": "Driving baking through the eval bridge blocks the main thread and kills the instance"
+      "title": "textprep: nested German TLS definition gains a second bridge on the second run"
     },
     "https://github.com/eminogrande/freed/issues/12": {
       "first_seen": "2026-12-22T12:42:07+00:00",
@@ -560,6 +539,13 @@
       "source_url": "https://github.com/esamarathon/esa-dono-ui/issues/575",
       "status": "NEEDS_REVIEW",
       "title": "Simplify the donation review and incentive copy; explain the wallet by showing it"
+    },
+    "https://github.com/fDarkShadow/noctis/issues/20071": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/fDarkShadow/noctis/issues/20071",
+      "status": "NEEDS_REVIEW",
+      "title": "CVE-2024-13641: Return Refund and Exchange For WooCommerce – Return Management System, RMA Exchange, Wallet And Cancel Order Features…"
     },
     "https://github.com/fa0311/better-tokuly/issues/2744": {
       "first_seen": "2026-12-25T12:13:58+00:00",
@@ -596,6 +582,13 @@
       "status": "NEEDS_REVIEW",
       "title": "fix(bridge): flush the writer before the CSV and MCAP exporters report success"
     },
+    "https://github.com/gokselozgur5/blackbox-tsdb/issues/528": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/gokselozgur5/blackbox-tsdb/issues/528",
+      "status": "NEEDS_REVIEW",
+      "title": "fix(bridge): import_mcap writes part of a recording before it fails on a limit of the head"
+    },
     "https://github.com/guan4tou2/REDLOG/issues/294": {
       "first_seen": "2026-12-25T12:13:58+00:00",
       "last_seen": "2026-12-25T12:13:58+00:00",
@@ -612,14 +605,14 @@
     },
     "https://github.com/humoge7502/q-trust/issues/234": {
       "first_seen": "2026-12-26T11:41:14+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/humoge7502/q-trust/issues/234",
       "status": "NEEDS_REVIEW",
       "title": "[QT-54] [High] Serialize decoded blockchain event values in webhook payloads"
     },
     "https://github.com/humoge7502/q-trust/issues/248": {
       "first_seen": "2026-12-26T11:41:14+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/humoge7502/q-trust/issues/248",
       "status": "NEEDS_REVIEW",
       "title": "[QT-67] [High] Return explicit failures for unavailable blockchain reads"
@@ -637,20 +630,6 @@
       "source_url": "https://github.com/hunposhuyang/ds5hub-linux/issues/12",
       "status": "NEEDS_REVIEW",
       "title": "bug(bridge): 0x32 失败后进程内永久禁用 haptics-only，缺少恢复路径"
-    },
-    "https://github.com/iMex6K/ExtendedShops/issues/468": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/iMex6K/ExtendedShops/issues/468",
-      "status": "NEEDS_REVIEW",
-      "title": "[Bug]: Reproducible crash on bridge with VODKA 0.8.1"
-    },
-    "https://github.com/iandelivery/RevitCLI/issues/330": {
-      "first_seen": "2026-12-21T06:08:09+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/iandelivery/RevitCLI/issues/330",
-      "status": "NEEDS_REVIEW",
-      "title": "Bridge decodes JSON bodies with the ANSI codepage when the client omits charset, corrupting non-ASCII paths"
     },
     "https://github.com/irfndi/prism-liquidity-agent/issues/495": {
       "first_seen": "2026-12-26T11:41:15+00:00",
@@ -689,17 +668,10 @@
     },
     "https://github.com/libbitcoin/libbitcoin-server/issues/1411": {
       "first_seen": "2026-12-16T05:51:29+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/libbitcoin/libbitcoin-server/issues/1411",
       "status": "NEEDS_REVIEW",
       "title": "Electrum blockchain.transaction.get_merkle is served only from 1.4"
-    },
-    "https://github.com/mac-mulator/mac-mulator/issues/161": {
-      "first_seen": "2026-12-21T06:08:09+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/mac-mulator/mac-mulator/issues/161",
-      "status": "NEEDS_REVIEW",
-      "title": "SSH session cannot find the IP address of Apple VMs on Bridged networks"
     },
     "https://github.com/mastro993/gta-lunigiana/issues/297": {
       "first_seen": "2026-12-26T11:41:15+00:00",
@@ -715,19 +687,33 @@
       "status": "NEEDS_REVIEW",
       "title": "[Bug]: Virtual printer reports abnormal/read-only storage to OrcaSlicer when the bridged printer's SD state is abnormal"
     },
-    "https://github.com/mdhedley/cloud-migration-bridges/issues/147": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/mdhedley/cloud-migration-bridges/issues/147",
+    "https://github.com/mega-yfue/eufy-sdk/issues/906": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/mega-yfue/eufy-sdk/issues/906",
       "status": "NEEDS_REVIEW",
-      "title": "[Bug][PUB-09c]: GenAI bridge strips AWS Bedrock us./eu./apac. geo-residency prefixes and hardcodes Location: \"global\""
+      "title": "[BUG] Eufy Video Doorbell E340 – Significant battery drain after eufy-bridge update"
     },
-    "https://github.com/mergepay/mergepay-web/issues/1056": {
-      "first_seen": "2026-12-21T06:08:09+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/mergepay/mergepay-web/issues/1056",
+    "https://github.com/mines-of-morja/ucmd-engine/issues/14": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/mines-of-morja/ucmd-engine/issues/14",
       "status": "NEEDS_REVIEW",
-      "title": "Implement persistent session state storage and auto-reconnect helper for Freighter wallet"
+      "title": "bridge: the emergency checkpoint can hold the start state, and without a checkpoint table a stop saves nothing"
+    },
+    "https://github.com/mines-of-morja/ucmd-engine/issues/17": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/mines-of-morja/ucmd-engine/issues/17",
+      "status": "NEEDS_REVIEW",
+      "title": "bridge: the centre-of-mass drift of package velocities is kept"
+    },
+    "https://github.com/mines-of-morja/ucmd-engine/issues/18": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/mines-of-morja/ucmd-engine/issues/18",
+      "status": "NEEDS_REVIEW",
+      "title": "bridge: NaN passes the conformance check"
     },
     "https://github.com/moses-25/M-Entry/issues/225": {
       "first_seen": "2026-12-23T12:19:03+00:00",
@@ -815,17 +801,24 @@
     },
     "https://github.com/openminion/openminion/issues/1045": {
       "first_seen": "2026-12-10T06:59:08+00:00",
-      "last_seen": "2026-12-26T11:41:14+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
       "source_url": "https://github.com/openminion/openminion/issues/1045",
       "status": "NEEDS_REVIEW",
       "title": "tools(blockchain): request_public_https allows CGNAT 100.64.0.0/10, rewrites port :0 to 443, and leaks ValueError on NaN/inf timeouts"
     },
-    "https://github.com/openwrt/openwrt/issues/27688": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/openwrt/openwrt/issues/27688",
+    "https://github.com/openwrt/openwrt/issues/15381": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/openwrt/openwrt/issues/15381",
       "status": "NEEDS_REVIEW",
-      "title": "bridger: backport PPE offload fix to openwrt-25.12"
+      "title": "ipq40xx: VLAN Bridging Fails After \"generic: 6.1: backport various qca8k fixes patch\" on EA3800"
+    },
+    "https://github.com/postcryptum-research/tee-signer/issues/126": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/postcryptum-research/tee-signer/issues/126",
+      "status": "NEEDS_REVIEW",
+      "title": "Co-signer in a Bitcoin multisig wallet: recorded direction, no development for now"
     },
     "https://github.com/pulsatrixtechnologies/sagax/issues/10871": {
       "first_seen": "2026-12-26T11:41:15+00:00",
@@ -876,12 +869,12 @@
       "status": "NEEDS_REVIEW",
       "title": "Nightly Falcor bridge fails 3 of the last 4 nights (12-18/12-20/12-21): two failure eras, same-head repeat reds at c653184d2"
     },
-    "https://github.com/shepherd-io/shepherd-flow/issues/316": {
-      "first_seen": "2026-12-21T06:08:09+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/shepherd-io/shepherd-flow/issues/316",
+    "https://github.com/shakogegia/espnow2mqtt/issues/474": {
+      "first_seen": "2026-12-27T11:48:05+00:00",
+      "last_seen": "2026-12-27T11:48:05+00:00",
+      "source_url": "https://github.com/shakogegia/espnow2mqtt/issues/474",
       "status": "NEEDS_REVIEW",
-      "title": "[Bug]: notify bridge — 3 of 5 default recipient rules never match (wrong payload keys / task looked up by delivery id), and `once --dry-run` advances the cursor"
+      "title": "The update of a bridge on USB stays unknown, and its old Wi-Fi entry stays in ESPHome"
     },
     "https://github.com/shopstr-eng/shopstr/issues/1028": {
       "first_seen": "2026-12-25T12:13:58+00:00",
@@ -890,19 +883,19 @@
       "status": "NEEDS_REVIEW",
       "title": "[FEATURE] Add transaction type filter, summary totals, empty state, and CSV export to Wallet Transactions"
     },
+    "https://github.com/sohail-adnan/sweeproute-node/issues/19": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/sohail-adnan/sweeproute-node/issues/19",
+      "status": "NEEDS_REVIEW",
+      "title": "P1 Wallets: Fee collector signature proof before activation"
+    },
     "https://github.com/stnjs/wen365/issues/47": {
       "first_seen": "2026-12-26T11:41:15+00:00",
       "last_seen": "2026-12-26T11:41:15+00:00",
       "source_url": "https://github.com/stnjs/wen365/issues/47",
       "status": "NEEDS_REVIEW",
       "title": "Track multiple wallets"
-    },
-    "https://github.com/tangency-labs/solidcraft/issues/35747": {
-      "first_seen": "2026-12-21T06:08:09+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/tangency-labs/solidcraft/issues/35747",
-      "status": "NEEDS_REVIEW",
-      "title": "Shell: a box with a cylinder joined centred on its side face, around a corner, is refused (\"a bridge across a gap in its offset's loops is not certified\")"
     },
     "https://github.com/tanishq-kumar/voyager/issues/647": {
       "first_seen": "2026-12-22T12:42:08+00:00",
@@ -924,13 +917,6 @@
       "source_url": "https://github.com/taugoust/paseo-bridge-pi/issues/108",
       "status": "NEEDS_REVIEW",
       "title": "Reload keeps serving bridge endpoints from the old module"
-    },
-    "https://github.com/tella-cash/S_tella_R/issues/217": {
-      "first_seen": "2026-12-20T05:44:55+00:00",
-      "last_seen": "2026-12-21T06:08:09+00:00",
-      "source_url": "https://github.com/tella-cash/S_tella_R/issues/217",
-      "status": "NEEDS_REVIEW",
-      "title": "feat(telegram): add /status command showing live Stellar network, user wallet activation state, and freeze status"
     },
     "https://github.com/tensorpass/aiconnect/issues/1174": {
       "first_seen": "2026-12-24T12:28:01+00:00",
@@ -973,6 +959,13 @@
       "source_url": "https://github.com/tensorpass/aiconnect/issues/1506",
       "status": "NEEDS_REVIEW",
       "title": "Chat module: show the wallet's pending approval instead of \"Connect your AI\""
+    },
+    "https://github.com/tensorpass/aiconnect/issues/1648": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/tensorpass/aiconnect/issues/1648",
+      "status": "NEEDS_REVIEW",
+      "title": "README — Clarify when a visitor needs AI Wallet to try the React example"
     },
     "https://github.com/tensorpass/aiconnect/issues/413": {
       "first_seen": "2026-12-24T12:28:01+00:00",
@@ -1037,12 +1030,19 @@
       "status": "NEEDS_REVIEW",
       "title": "CI: the bridge build pastes its ABI list into the shell"
     },
-    "https://github.com/windsorcli/home/issues/140": {
-      "first_seen": "2026-12-20T05:44:56+00:00",
-      "last_seen": "2026-12-20T05:44:56+00:00",
-      "source_url": "https://github.com/windsorcli/home/issues/140",
+    "https://github.com/wkrzywiec/mankkoo/issues/161": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/wkrzywiec/mankkoo/issues/161",
       "status": "NEEDS_REVIEW",
-      "title": "Keep routines away from Zigbee locks and bridge requests"
+      "title": "Rebuild the Investments page as a wallet rail with a detail pane"
+    },
+    "https://github.com/ygorlima-py/sojacoin-SmartContract/issues/11": {
+      "first_seen": "2026-12-27T11:48:04+00:00",
+      "last_seen": "2026-12-27T11:48:04+00:00",
+      "source_url": "https://github.com/ygorlima-py/sojacoin-SmartContract/issues/11",
+      "status": "NEEDS_REVIEW",
+      "title": "[Stage 4] SJC Legacy Cleanup and Abstracted Blockchain (Platform Wallet)"
     },
     "https://github.com/yusong652/yade-mcp/issues/166": {
       "first_seen": "2026-12-22T12:42:08+00:00",
@@ -1968,6 +1968,23 @@
             "simulation"
           ],
           "id": "onchain-risk"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
+    "solana:9oijxk7s89vrbbqycxxy8znhvyjdmjqco32grh8spump": {
+      "chain": "solana",
+      "contract": "9oijxK7S89VrbbqycxxY8ZNHvyJDmJQco32grH8Spump",
+      "description_excerpt": "💵 $1 ZOLLAR — The dollar with a privacy twist.\n\nHold $ZOLLAR. Earn $ZEC. Combining meme culture with the Zcash privacy narrative and holder rewards.\n\nOne Zollar. Endless ambition. 🔥",
+      "first_seen": "2026-12-27T11:48:03+00:00",
+      "last_seen": "2026-12-27T11:48:03+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "privacy"
+          ],
+          "id": "privacy-compliance"
         }
       ],
       "source": "DexScreener latest profile",
