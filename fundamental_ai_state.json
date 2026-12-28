@@ -878,6 +878,71 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "anondevnet/prompt-swap": {
+      "analyzed_at_utc": "2026-12-28T14:17:44+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Anondevnet/prompt-swap"
+            ],
+            "missing_evidence": "User statistics, mainnet deployment proof, or third‑party usage reports",
+            "rationale": "Repository shows zero stars, forks, no tests, and no external usage evidence; adoption cannot be confirmed.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/AcalaNetwork/Acala",
+              "https://github.com/shentufoundation/shentu",
+              "https://github.com/irisnet/irishub",
+              "https://github.com/anyswap/CrossChain-Bridge",
+              "https://github.com/omni/tokenbridge"
+            ],
+            "missing_evidence": "Side‑by‑side feature/metric comparison with competitors",
+            "rationale": "Project lists potential competitors but provides no comparative analysis or data.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Anondevnet/prompt-swap#readme"
+            ],
+            "missing_evidence": "Independent performance/security audits and benchmark results",
+            "rationale": "No third‑party benchmarks, audits, or performance data validate the AI or cross‑chain capabilities.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Anondevnet/prompt-swap#readme"
+            ],
+            "missing_evidence": "Token contract address, tokenomics documentation, and economic analysis",
+            "rationale": "No token contract, economics, or revenue model is presented or verified independently.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Anondevnet/prompt-swap#readme"
+            ],
+            "missing_evidence": "Market research or user pain‑point analysis",
+            "rationale": "No independent data confirming a market problem or user need for the claimed features.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "PromptSwap claims AI‑powered DEX, cross‑chain bridge and future AI wallet, yet no independent evidence supports the problem addressed, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Anondevnet/prompt-swap",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "apelevel/whisper": {
       "analyzed_at_utc": "2026-12-21T06:09:01+00:00",
       "assessment": {
@@ -2514,6 +2579,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "dongsheng123132/moneyswitch",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "eaudoon/stable-desk": {
+      "analyzed_at_utc": "2026-12-28T14:17:44+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/EauDoon/stable-desk#readme"
+            ],
+            "missing_evidence": "Independent usage statistics, testimonials, or case studies from external entities.",
+            "rationale": "No evidence of real users, deployments, or integration with stablecoin issuers beyond a demo site; adoption claims are unverified.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/EauDoon/stable-desk#readme",
+              "https://github.com/lawmaster10/howcryptoworksbook",
+              "https://github.com/sky-ecosystem/dss",
+              "https://github.com/circlefin/stablecoin-evm",
+              "https://github.com/AcalaNetwork/Acala"
+            ],
+            "missing_evidence": "Independent comparative study or feature matrix contrasting Stable Desk with peer tools.",
+            "rationale": "Only a list of unrelated GitHub projects is given; there is no systematic comparison of features, usability, or coverage with competitors.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/EauDoon/stable-desk#readme"
+            ],
+            "missing_evidence": "Third‑party performance evaluations, code audits, or comparative technical analyses.",
+            "rationale": "No independent benchmarks, performance data, or peer reviews are provided to substantiate any technical advantage over existing solutions.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/EauDoon/stable-desk#readme"
+            ],
+            "missing_evidence": "Documentation of tokenomics, revenue model, or financial incentives, verified by external sources.",
+            "rationale": "Project does not describe a token or economic model; any claim of value capture is unsubstantiated.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/EauDoon/stable-desk#readme"
+            ],
+            "missing_evidence": "Independent market research or user surveys demonstrating a gap in stablecoin due‑diligence tools.",
+            "rationale": "Repository only asserts a need for a stablecoin research desk; no external data or third‑party analysis shows the problem is unmet.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Stable Desk claims to be a browser‑based stablecoin research tool, but no independent evidence confirms the problem it solves, technical edge, competition, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "EauDoon/stable-desk",
       "source_readme_available": true,
       "token_contract_verified": false
     },
