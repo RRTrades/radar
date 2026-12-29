@@ -1070,6 +1070,23 @@
       "source": "DexScreener latest profile",
       "status": "UNVERIFIED_DISCOVERY"
     },
+    "base:0x95fa3fa511ef8dd9e48453eae76b241d1c1ac651": {
+      "chain": "base",
+      "contract": "0x95fa3FA511Ef8DD9e48453eaE76b241D1c1AC651",
+      "description_excerpt": "Fountain URM (fURM) is the yield-bearing version of URM, the Ultra Round Money stablecoin on Base. Deposit URM in the Fountain vault to receive fURM. As yield accrues, each fURM can be redeemed for more URM, with no staking or claiming needed. The yield rate varies with borrowing demand for URM. fURM is a standard ERC-4626 vault token, so it can be",
+      "first_seen": "2026-12-29T20:42:27+00:00",
+      "last_seen": "2026-12-29T20:42:27+00:00",
+      "matched_problems": [
+        {
+          "hits": [
+            "stablecoin"
+          ],
+          "id": "stablecoin-resilience"
+        }
+      ],
+      "source": "DexScreener latest profile",
+      "status": "UNVERIFIED_DISCOVERY"
+    },
     "base:0x9f4c76f421f47b3c234f841f477897f1d895177d": {
       "chain": "base",
       "contract": "0x9f4c76F421f47b3C234f841F477897f1D895177D",
