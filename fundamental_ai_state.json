@@ -818,51 +818,51 @@
       "token_contract_verified": false
     },
     "anirban4ru/govease": {
-      "analyzed_at_utc": "2026-12-15T06:51:23+00:00",
+      "analyzed_at_utc": "2026-12-29T13:32:01+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
-              "https://github.com/Anirban4ru/GovEase#readme"
+              "https://github.com/Anirban4ru/GovEase"
             ],
-            "missing_evidence": "Independent usage statistics, user testimonials, or third‑party adoption reports.",
-            "rationale": "Adoption metrics are absent; claims of user benefit are unverified by external sources.",
+            "missing_evidence": "Third‑party usage statistics, user studies, or adoption reports",
+            "rationale": "No independent user metrics, testimonials, or adoption data are presented",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
-              "https://github.com/Anirban4ru/GovEase#readme"
+              "https://github.com/Anirban4ru/GovEase"
             ],
-            "missing_evidence": "Comparative study against similar platforms (e.g., government portals aggregators) showing unique value.",
-            "rationale": "No independent analysis comparing GovEase to existing civic navigation tools; listed competitors are unrelated blockchain projects.",
+            "missing_evidence": "Objective comparison to similar projects or market analysis",
+            "rationale": "No comparative analysis with existing civic navigation tools is provided",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
-              "https://github.com/Anirban4ru/GovEase#readme"
+              "https://github.com/Anirban4ru/GovEase/commit/4f482467e24486ec9f5f9b18b7196408b302dec9"
             ],
-            "missing_evidence": "Independent benchmarks, security audits, or code reviews confirming zero‑knowledge claims and search accuracy.",
-            "rationale": "Performance, privacy, and offline capabilities are asserted without third‑party verification or audits.",
+            "missing_evidence": "Independent benchmarks, security audits, or third‑party code reviews",
+            "rationale": "Performance, privacy, and offline capabilities are asserted without external validation",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
             "citations": [
-              "https://github.com/Anirban4ru/GovEase#readme"
+              "https://github.com/Anirban4ru/GovEase"
             ],
-            "missing_evidence": "Evidence of a token contract, tokenomics, or revenue model.",
-            "rationale": "Project provides no token, economic model, or value‑capture mechanism, contradicting any token‑related claim.",
-            "status": "CONTRADICTED"
+            "missing_evidence": "Evidence of a token contract, economic design, or market activity",
+            "rationale": "Project does not reference any token or economic model to assess value capture",
+            "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/Anirban4ru/GovEase#readme"
             ],
-            "missing_evidence": "Independent studies or surveys showing citizen difficulty accessing Indian government services.",
-            "rationale": "Problem description relies solely on project claims; no external data on portal fragmentation or user need.",
+            "missing_evidence": "Independent studies or reports on Indian civic portal usability and privacy concerns",
+            "rationale": "No third‑party data confirming the alleged fragmentation and privacy issues in Indian public services",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "GovEase claims to be an India‑first zero‑knowledge civic navigation PWA, but no independent evidence confirms the problem, technical edge, competition, token economics, or real adoption."
+        "summary": "GovEase claims to be an India‑first zero‑knowledge civic navigation PWA, but independent evidence for problem relevance, technical edge, competition, token economics, or real adoption is lacking."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -2771,6 +2771,67 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "Ekenmisireyakakum/Anagu",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "eleven-smg/payperpage": {
+      "analyzed_at_utc": "2026-12-29T13:32:01+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/eleven-smg/payperpage#readme"
+            ],
+            "missing_evidence": "Independent user statistics, case studies, or third‑party adoption reports.",
+            "rationale": "Only demo articles and local testing are shown; no independent proof of external publishers or users adopting the system.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/eleven-smg/payperpage#readme"
+            ],
+            "missing_evidence": "Third‑party evaluations or market analyses contrasting PayPerPage with alternatives.",
+            "rationale": "No external comparison to ads, subscriptions, or other micropayment systems is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/eleven-smg/payperpage#readme"
+            ],
+            "missing_evidence": "Independent performance measurements or comparative studies with other payment solutions.",
+            "rationale": "Performance and fee‑sponsorship claims are not corroborated by external benchmarks.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/eleven-smg/payperpage#readme"
+            ],
+            "missing_evidence": "Evidence of real‑world token economics or value‑capture mechanisms.",
+            "rationale": "The project explicitly operates on Stellar testnet with a test USDC asset, meaning no real token value is captured.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/eleven-smg/payperpage#readme"
+            ],
+            "missing_evidence": "Market research or third‑party analysis of publisher revenue challenges.",
+            "rationale": "No independent data shows publishers need per‑page micropayments or that current models are insufficient.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "PayPerPage is a testnet‑only Stellar x402 micropayment toolkit; its claims about solving publisher revenue problems, technical superiority, competitive edge, token economics, and real adoption lack independent verification."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "eleven-smg/payperpage",
       "source_readme_available": true,
       "token_contract_verified": false
     },
