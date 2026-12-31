@@ -2070,6 +2070,67 @@
       "source_readme_available": true,
       "token_contract_verified": false
     },
+    "choewonwoo1817/sorofence": {
+      "analyzed_at_utc": "2026-12-31T13:07:31+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/choewonwoo1817/sorofence#readme"
+            ],
+            "missing_evidence": "Independent usage statistics, third‑party testimonials, or production‑grade deployments.",
+            "rationale": "User adoption claims rely solely on internal demos and testnet runs without external verification.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/choewonwoo1817/sorofence#readme"
+            ],
+            "missing_evidence": "Third‑party comparative studies or feature‑by‑feature evaluations against identified competitors.",
+            "rationale": "Only unverified search matches are listed; no objective comparison to alternatives is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/choewonwoo1817/sorofence#readme"
+            ],
+            "missing_evidence": "Independent security audits, performance benchmarks, or comparative technical analyses.",
+            "rationale": "Claims of unique on‑chain checks and single‑use permissions lack external validation or benchmarks.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/choewonwoo1817/sorofence#readme"
+            ],
+            "missing_evidence": "Tokenomics documentation, on‑chain token data, or independent financial analysis.",
+            "rationale": "No token contract or economic model is presented; any value capture claim is unsubstantiated.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/choewonwoo1817/sorofence#readme"
+            ],
+            "missing_evidence": "Independent market research or user surveys showing the problem.",
+            "rationale": "No third‑party data verifies the existence or magnitude of the claimed payment‑authorization problem.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "SoroFence claims to enable single‑API purchase authorization and Stellar agent payments, but no independent evidence confirms its problem relevance, technical edge, competitor standing, token value capture, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "choewonwoo1817/sorofence",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "choiwjun/orbit-ledger": {
       "analyzed_at_utc": "2026-12-19T05:47:00+00:00",
       "assessment": {

@@ -1,8 +1,8 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2026-12-30T12:51:07+00:00",
-  "audited_count": 11,
+  "audited_at_utc": "2026-12-31T13:07:19+00:00",
+  "audited_count": 10,
   "entries": [
     {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
@@ -2521,6 +2521,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/choewonwoo1817/sorofence",
+        "https://github.com/choewonwoo1817/sorofence/commit/2c53367dd74e5b3ae09101f0101cc39fb98dfbfd",
+        "https://github.com/choewonwoo1817/sorofence/commit/235c6e25f9f4550700c4f6d6a07d4b779669de59",
+        "https://github.com/choewonwoo1817/sorofence/commit/12071186f70448fa55703355f794f697d5427933"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "choewonwoo1817/sorofence",
+      "repository_url": "https://github.com/choewonwoo1817/sorofence",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-19T05:46:48+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -3380,13 +3415,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-09T06:52:47+00:00",
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/djshellshoxxx/CipherRep",
-        "https://github.com/djshellshoxxx/CipherRep/commit/7437a27cc3cffcee42ad8b8945a46de5f34a063c",
-        "https://github.com/djshellshoxxx/CipherRep/commit/6acd21796a42fe4b865378bfdfb10fb0c9982309",
-        "https://github.com/djshellshoxxx/CipherRep/commit/9932b2432b9b7c3e830436e688cecd0655c10cae"
+        "https://github.com/djshellshoxxx/CipherRep/commit/c17c4dd8e9fcecdcab512d052f03bef6b5edd32f",
+        "https://github.com/djshellshoxxx/CipherRep/commit/c0753dad912f8f3fc8ce673773ff5045f2abe041",
+        "https://github.com/djshellshoxxx/CipherRep/commit/07146a7b88a45990f91ed45db5ba84cce11cf9d8"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -3401,7 +3436,7 @@
         "fork": false,
         "github_forks_public": 0,
         "github_stars_public": 0,
-        "has_build_manifest_at_root": false,
+        "has_build_manifest_at_root": true,
         "has_ci_directory_or_config_at_root": true,
         "has_license_at_root": false,
         "has_readme_at_root": true,
@@ -3514,6 +3549,75 @@
       },
       "repository": "DrianOps/BinaryLiquid",
       "repository_url": "https://github.com/DrianOps/BinaryLiquid",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/DTA563/Locus",
+        "https://github.com/DTA563/Locus/commit/45fff965b82eb72f457cf3757e25fc701479a7f4",
+        "https://github.com/DTA563/Locus/commit/7d2f02c45623d37ce25b7a83ade8a81926a18484",
+        "https://github.com/DTA563/Locus/commit/65b8205b43d883fc5bf73b774cc171b30acb2a5f"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "DTA563/Locus",
+      "repository_url": "https://github.com/DTA563/Locus",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/duongynhi000006-tech/leoguard-mcp",
+        "https://github.com/duongynhi000006-tech/leoguard-mcp/commit/1abc17b314b372c0ef3725171af911e0e25d147b",
+        "https://github.com/duongynhi000006-tech/leoguard-mcp/commit/0f5d500b2b4d30f8a24b324949dd46ae4dc9df50"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "duongynhi000006-tech/leoguard-mcp",
+      "repository_url": "https://github.com/duongynhi000006-tech/leoguard-mcp",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -5589,6 +5693,39 @@
       },
       "repository": "huntersenseirope/vdebbu",
       "repository_url": "https://github.com/huntersenseirope/vdebbu",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/HuseynDeveloper/Kairo",
+        "https://github.com/HuseynDeveloper/Kairo/commit/d8d2be52a75a28393af8d2c4a443598fe8753345"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 1,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "HuseynDeveloper/Kairo",
+      "repository_url": "https://github.com/HuseynDeveloper/Kairo",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -7673,6 +7810,40 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/liuzhiguo101/payloadgate",
+        "https://github.com/liuzhiguo101/payloadgate/commit/cd6cf1135d41381ea2fc4716f879b2c855d857b7",
+        "https://github.com/liuzhiguo101/payloadgate/commit/c440f62f35679ad03afcf4696ca7d3b768a4c059"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "liuzhiguo101/payloadgate",
+      "repository_url": "https://github.com/liuzhiguo101/payloadgate",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-06T06:08:26+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -9126,6 +9297,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/nexbridge-xyz/agent-gateway-arbitrum",
+        "https://github.com/nexbridge-xyz/agent-gateway-arbitrum/commit/804ea6ecd100bcd134cccba0883cf6f5110a8053",
+        "https://github.com/nexbridge-xyz/agent-gateway-arbitrum/commit/a3b5c24964ab2d1841439b38631b2be28287124b",
+        "https://github.com/nexbridge-xyz/agent-gateway-arbitrum/commit/0ecb3c81c6b21b3dc5782e93ee94c64d46070d15"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "nexbridge-xyz/agent-gateway-arbitrum",
+      "repository_url": "https://github.com/nexbridge-xyz/agent-gateway-arbitrum",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-26T11:41:54+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -9715,6 +9921,41 @@
       },
       "repository": "OmLanke/Ghost",
       "repository_url": "https://github.com/OmLanke/Ghost",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Opuni-King/parmint",
+        "https://github.com/Opuni-King/parmint/commit/0fb935c9396c080b67e76ac53ea6511c01b7aa25",
+        "https://github.com/Opuni-King/parmint/commit/613757570caf568d88677ede1f84ba8bdea40220",
+        "https://github.com/Opuni-King/parmint/commit/b6fd6cf6ae550e37104779b8c562b29cd5cb05a6"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Opuni-King/parmint",
+      "repository_url": "https://github.com/Opuni-King/parmint",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -10788,13 +11029,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-08T06:13:16+00:00",
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/robertolocatelli81-dev/agent-payment-chain",
-        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/9a7d07f37ccc3c15356cdbf9a5e8c4c46d4aa410",
-        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/e65dd08630602e21a1fe89c18f4bee7b23ce6a86",
-        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/4d9ebb5974178a5c4981ba0bda659ef019b5e2ce"
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/a3d105e096ba68c7998a65122bf3735e99d6af83",
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/29238742adf4338c6d5e497380c55dbee7c54848",
+        "https://github.com/robertolocatelli81-dev/agent-payment-chain/commit/3d284b6d05218a418091be77a66dd5997c580b46"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -12490,6 +12731,41 @@
       },
       "repository": "tdemir1407-bit/blockchain-oracle-tcmb",
       "repository_url": "https://github.com/tdemir1407-bit/blockchain-oracle-tcmb",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2026-12-31T13:07:19+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Tejanadh/audit-portfolio",
+        "https://github.com/Tejanadh/audit-portfolio/commit/965225bf1a85af7775a7efb021ca2ecf550a8da2",
+        "https://github.com/Tejanadh/audit-portfolio/commit/b9e0d6f388f98e2c37a991d286fd9cdca9438491",
+        "https://github.com/Tejanadh/audit-portfolio/commit/18a95b0d93e494557e3ef91fbcacdc02fc51bfbd"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Tejanadh/audit-portfolio",
+      "repository_url": "https://github.com/Tejanadh/audit-portfolio",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -14263,16 +14539,21 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     }
   ],
-  "error_count": 1,
+  "error_count": 2,
   "errors": [
+    {
+      "detail": "GitHub API request failed: HTTPError",
+      "reason": "RuntimeError",
+      "repository": "Tanmay4554/smart-contract-auditor-tanmay"
+    },
     {
       "detail": "GitHub API request failed: HTTPError",
       "reason": "RuntimeError",
       "repository": "vergeseniorshack/vjvwfm"
     }
   ],
-  "remaining_unaudited_priority": 1,
+  "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 412
+  "total_audited_unique": 420
 }
