@@ -377,6 +377,69 @@
       "source_readme_available": false,
       "token_contract_verified": false
     },
+    "abba073/tholos-main-soroban": {
+      "analyzed_at_utc": "2027-01-01T13:40:31+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Abba073/tholos-main-Soroban#readme"
+            ],
+            "missing_evidence": "Independent evidence of real‑world deployments, user counts, or on‑chain transaction data.",
+            "rationale": "No external usage metrics, on‑chain activity, or third‑party endorsements are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/Abba073/tholos-main-Soroban#readme",
+              "https://github.com/tacoinfra/harbinger",
+              "https://github.com/decentralizedlabs/uniswap-v3-price-feed"
+            ],
+            "missing_evidence": "Independent analysis contrasting features, security, and adoption with other oracle solutions.",
+            "rationale": "Only unverified competitor links are listed; no objective comparison provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Abba073/tholos-main-Soroban#readme"
+            ],
+            "missing_evidence": "Third‑party security audits, performance benchmarks, or comparative studies.",
+            "rationale": "No external benchmarks, audits, or performance data to substantiate superiority claims.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Abba073/tholos-main-Soroban#readme"
+            ],
+            "missing_evidence": "Verified token model, market price/history, and economic incentive analysis.",
+            "rationale": "No tokenomics, market data, or economic analysis are presented beyond internal description.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Abba073/tholos-main-Soroban#readme"
+            ],
+            "missing_evidence": "Independent market analysis or research confirming the need for this oracle model.",
+            "rationale": "Repo only states the problem; no third‑party validation of an unmet oracle need.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Tholos claims to be a bonded oracle on Stellar, but no independent evidence is provided for the problem it solves, technical edge, competitor standing, token value capture, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Abba073/tholos-main-Soroban",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
     "abdulwalidal/secure-backup": {
       "analyzed_at_utc": "2026-12-24T12:28:56+00:00",
       "assessment": {
@@ -2640,6 +2703,68 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "dongsheng123132/moneyswitch",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "duongynhi000006-tech/leoguard-mcp": {
+      "analyzed_at_utc": "2027-01-01T13:40:31+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/duongynhi000006-tech/leoguard-mcp#readme",
+              "https://github.com/duongynhi000006-tech/leoguard-mcp/commit/0f5d500b2b4d30f8a24b324949dd46ae4dc9df50"
+            ],
+            "missing_evidence": "External traffic analytics, user testimonials, or independent audits.",
+            "rationale": "Live endpoint URLs are listed, but there is no third‑party verification of usage, users, or integration.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/ConsenSysDiligence/smart-contract-best-practices",
+              "https://github.com/ConsenSysDiligence/mythril"
+            ],
+            "missing_evidence": "Independent comparison of detection coverage, false‑positive rates, or ecosystem relevance.",
+            "rationale": "Only a list of unrelated smart‑contract tooling repos is provided; no side‑by‑side evaluation is shown.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/duongynhi000006-tech/leoguard-mcp#readme",
+              "https://github.com/duongynhi000006-tech/leoguard-mcp/commit/1abc17b314b372c0ef3725171af911e0e25d147b"
+            ],
+            "missing_evidence": "External performance tests, code‑quality audits, or comparative benchmarks.",
+            "rationale": "Claims of zero dependencies, 16 detection rules, and SARIF output lack independent benchmarking or peer review.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [],
+            "missing_evidence": "Any token contract, economic whitepaper, or revenue model.",
+            "rationale": "No token, monetary model, or value‑capture mechanism is described in the repository.",
+            "status": "CONTRADICTED"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/duongynhi000006-tech/leoguard-mcp#readme"
+            ],
+            "missing_evidence": "Third‑party analysis of Aleo Leo security issues or market demand.",
+            "rationale": "Project asserts a security need for Aleo Leo contracts, yet no external sources verify such a gap or demand.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "LeoGuard-MCP claims a zero‑dependency static analyzer for Aleo Leo 2.x with 16 rules and a hosted MCP server, but no independent evidence confirms the problem addressed, technical edge, adoption, or any token economics."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "duongynhi000006-tech/leoguard-mcp",
       "source_readme_available": true,
       "token_contract_verified": false
     },
