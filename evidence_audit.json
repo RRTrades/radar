@@ -1,8 +1,8 @@
 {
   "approved_for_buy": 0,
   "audit_scope": "GitHub repository existence, root file names and recent commit links only",
-  "audited_at_utc": "2027-01-01T13:40:18+00:00",
-  "audited_count": 11,
+  "audited_at_utc": "2027-01-02T12:14:58+00:00",
+  "audited_count": 10,
   "entries": [
     {
       "audited_at_utc": "2026-12-07T06:31:35+00:00",
@@ -1489,6 +1489,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/ASCEUR-official/asceur-contracts",
+        "https://github.com/ASCEUR-official/asceur-contracts/commit/0e564e419bf543835c071504cd8b7c9ff56f14b0"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "ASCEUR-official/asceur-contracts",
+      "repository_url": "https://github.com/ASCEUR-official/asceur-contracts",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-27T06:13:17+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -2904,6 +2937,40 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Congruency-Project-Development/agent-payment-inspector",
+        "https://github.com/Congruency-Project-Development/agent-payment-inspector/commit/0e37eedc0f58c6401bb84e138e66b360fde883ed",
+        "https://github.com/Congruency-Project-Development/agent-payment-inspector/commit/0e29cbebecdebd1d6ed5f283bf933b63d9549927"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "Congruency-Project-Development/agent-payment-inspector",
+      "repository_url": "https://github.com/Congruency-Project-Development/agent-payment-inspector",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-27T11:48:43+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -4247,13 +4314,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-09T06:52:47+00:00",
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/envoy1084/devnet",
-        "https://github.com/envoy1084/devnet/commit/e273f2f137d9258c32bd41625e8befa421752414",
-        "https://github.com/envoy1084/devnet/commit/dcdedb4bdb040bf4b2d588d4114eea276fc085c9",
-        "https://github.com/envoy1084/devnet/commit/0b6b923c4d06ff6e2c9fe3d4707641b4606dea42"
+        "https://github.com/envoy1084/devnet/commit/f6f4745a97cbc237a20fedd1ae618866d5576362",
+        "https://github.com/envoy1084/devnet/commit/d56cc2cb4c53381f1735f2fea29c6282d62b58ba",
+        "https://github.com/envoy1084/devnet/commit/be05d68d39402c007459f5e948bdeeb8df389efd"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -6950,6 +7017,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/kelsenlima/oci-adb-ai-governance-itops",
+        "https://github.com/kelsenlima/oci-adb-ai-governance-itops/commit/7d2ed6548c0a57a64b31bcc0cf22d4e0d3bf2af4",
+        "https://github.com/kelsenlima/oci-adb-ai-governance-itops/commit/9a43194bc4dd23355f4edfa818a0943d0db7dced",
+        "https://github.com/kelsenlima/oci-adb-ai-governance-itops/commit/8c3e95235819334cb5a28c5705c9c826c960e6ca"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "kelsenlima/oci-adb-ai-governance-itops",
+      "repository_url": "https://github.com/kelsenlima/oci-adb-ai-governance-itops",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-11-20T22:59:41+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8332,6 +8434,41 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer",
+        "https://github.com/Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer/commit/9a249c8644002fe53b7f38bc4bff084c60271b6b",
+        "https://github.com/Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer/commit/8584f5be32eb2120c14d755eca759227d7cb4031",
+        "https://github.com/Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer/commit/9d9d0858e87690904a95f99434314e09af669d6c"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": true,
+        "has_license_at_root": false,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 3
+      },
+      "repository": "Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer",
+      "repository_url": "https://github.com/Mahmoud-Mourad-Dev/Smart-Contract-Security-Engineer",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-20T05:45:35+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -8363,6 +8500,40 @@
       },
       "repository": "Mahmoud514/Mahmoud514",
       "repository_url": "https://github.com/Mahmoud514/Mahmoud514",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/mahofmahof/web3-security-reviews",
+        "https://github.com/mahofmahof/web3-security-reviews/commit/efa954806d08341e87a44b988c24a66af82b069f",
+        "https://github.com/mahofmahof/web3-security-reviews/commit/dd992376337290fdf91babcce5a8c2fbf1be5b62"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 3,
+        "has_build_manifest_at_root": false,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": false,
+        "has_tests_directory_at_root": false,
+        "recent_commit_objects_returned": 2
+      },
+      "repository": "mahofmahof/web3-security-reviews",
+      "repository_url": "https://github.com/mahofmahof/web3-security-reviews",
       "token_contract_verified": false,
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
@@ -8507,13 +8678,13 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-09T06:52:47+00:00",
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/maya-thorne/github-org-map",
-        "https://github.com/maya-thorne/github-org-map/commit/9baa61f259fbae0dfde8ee2c91f8db32db7255fa",
-        "https://github.com/maya-thorne/github-org-map/commit/6825ba1f850c811c9669edbd9893e20f5cb0df61",
-        "https://github.com/maya-thorne/github-org-map/commit/885c8c27d9e8ef96a0d58a1a850aa305b2727e1f"
+        "https://github.com/maya-thorne/github-org-map/commit/46395e1e1046d763fc94faa35454c30232c2c920",
+        "https://github.com/maya-thorne/github-org-map/commit/c48e6e8e5a65a12e40a7f0f4f559005dd1a5b0bc",
+        "https://github.com/maya-thorne/github-org-map/commit/0e21a22eb1245a09ba6ca39401fa5bd518c8956f"
       ],
       "fundamental_proofs": {
         "authentic_adoption": "NOT_VERIFIED",
@@ -12351,7 +12522,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-09T06:52:47+00:00",
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/sparkx313/blockchain-defi-yield-optimizer",
@@ -13292,7 +13463,7 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
-      "audited_at_utc": "2026-12-09T06:52:47+00:00",
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
       "buy_approved": false,
       "evidence_links": [
         "https://github.com/Thanushree-Sibbal/PQ-BADS",
@@ -14470,6 +14641,39 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     },
     {
+      "audited_at_utc": "2027-01-02T12:14:58+00:00",
+      "buy_approved": false,
+      "evidence_links": [
+        "https://github.com/xanguard-tech/xanguard-x402-client",
+        "https://github.com/xanguard-tech/xanguard-x402-client/commit/5ebb245a26903a6cab605d5e295d15e1d618ee89"
+      ],
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "limitations": "Root-level presence tests only. Does not inspect code quality, run tests, validate an external product, infer token existence, or prove user adoption.",
+      "observables": {
+        "archived": false,
+        "fork": false,
+        "github_forks_public": 0,
+        "github_stars_public": 0,
+        "has_build_manifest_at_root": true,
+        "has_ci_directory_or_config_at_root": false,
+        "has_license_at_root": true,
+        "has_readme_at_root": true,
+        "has_source_directory_at_root": true,
+        "has_tests_directory_at_root": true,
+        "recent_commit_objects_returned": 1
+      },
+      "repository": "xanguard-tech/xanguard-x402-client",
+      "repository_url": "https://github.com/xanguard-tech/xanguard-x402-client",
+      "token_contract_verified": false,
+      "verdict": "METADATA_EVIDENCE_ONLY"
+    },
+    {
       "audited_at_utc": "2026-12-03T07:36:40+00:00",
       "buy_approved": false,
       "evidence_links": [
@@ -14921,16 +15125,21 @@
       "verdict": "METADATA_EVIDENCE_ONLY"
     }
   ],
-  "error_count": 1,
+  "error_count": 2,
   "errors": [
     {
       "detail": "GitHub API request failed: HTTPError",
       "reason": "RuntimeError",
       "repository": "Tanmay4554/smart-contract-auditor-tanmay"
+    },
+    {
+      "detail": "GitHub API request failed: HTTPError",
+      "reason": "RuntimeError",
+      "repository": "vergeseniorshack/vjvwfm"
     }
   ],
   "remaining_unaudited_priority": 2,
   "schema_version": 2,
   "selected_count": 12,
-  "total_audited_unique": 431
+  "total_audited_unique": 437
 }

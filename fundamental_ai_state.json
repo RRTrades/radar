@@ -2195,53 +2195,52 @@
       "token_contract_verified": false
     },
     "choiwjun/orbit-ledger": {
-      "analyzed_at_utc": "2026-12-19T05:47:00+00:00",
+      "analyzed_at_utc": "2027-01-02T12:15:10+00:00",
       "assessment": {
         "gates": {
           "authentic_adoption": {
             "citations": [
               "https://github.com/choiwjun/orbit-ledger#readme"
             ],
-            "missing_evidence": "Third‑party usage statistics, testimonials, or integration reports.",
-            "rationale": "Only internal demo and testnet runs are mentioned; no external user metrics, endorsements, or adoption data are provided.",
+            "missing_evidence": "Independent usage statistics, audits, or third‑party reports confirming adoption",
+            "rationale": "User numbers and channel counts are self‑reported without external verification or audit.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "competitor_comparison": {
             "citations": [
-              "https://github.com/alsk1992/CloddsBot",
-              "https://github.com/FinAegis/core-banking-prototype-laravel",
-              "https://github.com/wevm/mppx",
-              "https://github.com/tempoxyz/mpp",
-              "https://github.com/tempoxyz/mpp-specs"
+              "https://github.com/choiwjun/orbit-ledger#readme",
+              "https://github.com/wevm/mppx"
             ],
-            "missing_evidence": "Independent side‑by‑side evaluations or feature/metric comparisons.",
-            "rationale": "Potential competitors are listed, but no comparative analysis or evidence shows orbit‑ledger is better or different.",
+            "missing_evidence": "Objective comparison metrics between orbit‑ledger and listed competitors",
+            "rationale": "Only a list of loosely related projects is provided; no evidence shows orbit‑ledger is better or distinct.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "technical_superiority": {
             "citations": [
               "https://github.com/choiwjun/orbit-ledger#readme"
             ],
-            "missing_evidence": "External performance tests, security audits, or peer reviews.",
-            "rationale": "Claims of real‑time warnings and accurate x402 counting lack third‑party benchmarks, audits, or performance validation.",
+            "missing_evidence": "Independent performance or feature comparison with alternative Stellar monitoring solutions",
+            "rationale": "Claims of unique warning and counting features lack external benchmarks or validation against other tools.",
             "status": "INSUFFICIENT_EVIDENCE"
           },
           "token_value_capture": {
-            "citations": [],
-            "missing_evidence": "Token contract, whitepaper, or economic analysis showing value capture.",
-            "rationale": "The project does not define any token, economic model, or mechanism for capturing token value, contradicting any implied token‑value claim.",
-            "status": "CONTRADICTED"
+            "citations": [
+              "https://github.com/choiwjun/orbit-ledger#readme"
+            ],
+            "missing_evidence": "Details of any token economics, revenue model, or proven capture of transaction value",
+            "rationale": "No token or economic model is described; claims about USDC/XLM volumes are unverified and do not demonstrate value capture.",
+            "status": "INSUFFICIENT_EVIDENCE"
           },
           "unresolved_problem": {
             "citations": [
               "https://github.com/choiwjun/orbit-ledger#readme"
             ],
-            "missing_evidence": "Independent research or industry reports on MPP channel refund risk.",
-            "rationale": "The README asserts a problem with unclaimed funds in MPP channels, but no external analysis or data confirms this issue exists or is significant.",
+            "missing_evidence": "Third‑party analysis of MPP channel closures and seller impact",
+            "rationale": "No independent sources verify that sellers face a significant, unaddressed risk needing this warning system.",
             "status": "INSUFFICIENT_EVIDENCE"
           }
         },
-        "summary": "Orbit-ledger claims to warn sellers of MPP channel refunds and count x402 payments, but no independent evidence supports problem relevance, technical edge, competition, token economics, or real adoption."
+        "summary": "Orbit‑ledger claims to warn sellers of at‑risk Stellar MPP channels and tally x402 payments, but no independent evidence confirms the problem, technical edge, competitor standing, token capture, or real adoption."
       },
       "buy_approved": false,
       "decision": "RESEARCH_ONLY_UNVERIFIED",
@@ -2319,6 +2318,71 @@
       },
       "model": "openai/gpt-oss-120b",
       "repository": "codeswithroh/aevum-clearing-house",
+      "source_readme_available": true,
+      "token_contract_verified": false
+    },
+    "congruency-project-development/agent-payment-inspector": {
+      "analyzed_at_utc": "2027-01-02T12:15:10+00:00",
+      "assessment": {
+        "gates": {
+          "authentic_adoption": {
+            "citations": [
+              "https://github.com/Congruency-Project-Development/agent-payment-inspector#readme"
+            ],
+            "missing_evidence": "Independent adoption data such as downloads, user testimonials, or integration case studies.",
+            "rationale": "No external usage metrics, testimonials, or third‑party integrations are provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "competitor_comparison": {
+            "citations": [
+              "https://github.com/alsk1992/CloddsBot",
+              "https://github.com/FinAegis/core-banking-prototype-laravel",
+              "https://github.com/wevm/mppx",
+              "https://github.com/tempoxyz/mpp",
+              "https://github.com/tempoxyz/mpp-specs"
+            ],
+            "missing_evidence": "Independent evaluation of how this project differs from or outperforms listed alternatives.",
+            "rationale": "Only unverified search matches are listed; no objective comparison is provided.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "technical_superiority": {
+            "citations": [
+              "https://github.com/Congruency-Project-Development/agent-payment-inspector#readme"
+            ],
+            "missing_evidence": "Performance tests, security audits, or comparative feature matrices versus similar tools.",
+            "rationale": "No independent benchmarks or audits substantiate claimed technical advantages.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "token_value_capture": {
+            "citations": [
+              "https://github.com/Congruency-Project-Development/agent-payment-inspector#readme"
+            ],
+            "missing_evidence": "Evidence of a token, its distribution, utility, or market value.",
+            "rationale": "The repository contains no token or economic model; any claim of value capture is unsubstantiated.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          },
+          "unresolved_problem": {
+            "citations": [
+              "https://github.com/Congruency-Project-Development/agent-payment-inspector#readme"
+            ],
+            "missing_evidence": "Third‑party analysis or market research showing demand for such a tool.",
+            "rationale": "Project asserts a need for offline x402 payment checks without external validation.",
+            "status": "INSUFFICIENT_EVIDENCE"
+          }
+        },
+        "summary": "Agent Payment Inspector claims to offline‑validate x402 payments, but no independent evidence confirms the problem, technical edge, competitor standing, token economics, or real adoption."
+      },
+      "buy_approved": false,
+      "decision": "RESEARCH_ONLY_UNVERIFIED",
+      "fundamental_proofs": {
+        "authentic_adoption": "NOT_VERIFIED",
+        "competitor_comparison": "NOT_VERIFIED",
+        "technical_superiority": "NOT_VERIFIED",
+        "token_value_capture": "NOT_VERIFIED",
+        "unresolved_problem": "NOT_VERIFIED"
+      },
+      "model": "openai/gpt-oss-120b",
+      "repository": "Congruency-Project-Development/agent-payment-inspector",
       "source_readme_available": true,
       "token_contract_verified": false
     },
